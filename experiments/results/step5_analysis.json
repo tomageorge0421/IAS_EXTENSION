@@ -1,0 +1,6100 @@
+{
+ "conflict_avg": {
+  "torchhub|qwen2.5-coder-7b|d0|new_first|none": [
+   23.5,
+   17.5,
+   29.5,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|d0|stale_first|none": [
+   19.0,
+   14.5,
+   24.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|d1|new_first|none": [
+   31.0,
+   24.5,
+   38.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|d1|stale_first|none": [
+   84.0,
+   79.0,
+   89.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|d1|new_first|instruction": [
+   46.5,
+   42.5,
+   50.5,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|d1|stale_first|instruction": [
+   99.0,
+   97.5,
+   100.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|d1|na|keep_newest": [
+   98.0,
+   96.0,
+   99.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|d0|new_first|none": [
+   31.5,
+   26.0,
+   37.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|d0|stale_first|none": [
+   38.5,
+   31.5,
+   46.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|d1|new_first|none": [
+   28.0,
+   22.5,
+   33.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|d1|stale_first|none": [
+   58.0,
+   50.5,
+   65.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|d1|new_first|instruction": [
+   43.5,
+   39.0,
+   48.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|d1|stale_first|instruction": [
+   97.5,
+   94.5,
+   99.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|d1|na|keep_newest": [
+   89.0,
+   83.5,
+   94.0,
+   100
+  ],
+  "torchhub|qwen3-8b|d0|new_first|none": [
+   49.5,
+   42.5,
+   56.5,
+   100
+  ],
+  "torchhub|qwen3-8b|d0|stale_first|none": [
+   3.5,
+   1.0,
+   6.0,
+   100
+  ],
+  "torchhub|qwen3-8b|d1|new_first|none": [
+   62.5,
+   55.5,
+   69.0,
+   100
+  ],
+  "torchhub|qwen3-8b|d1|stale_first|none": [
+   67.5,
+   60.0,
+   75.0,
+   100
+  ],
+  "torchhub|qwen3-8b|d1|new_first|instruction": [
+   93.5,
+   90.0,
+   97.0,
+   100
+  ],
+  "torchhub|qwen3-8b|d1|stale_first|instruction": [
+   98.5,
+   96.5,
+   100.0,
+   100
+  ],
+  "torchhub|qwen3-8b|d1|na|keep_newest": [
+   96.5,
+   93.0,
+   99.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|d0|new_first|none": [
+   3.0,
+   1.0,
+   5.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|d0|stale_first|none": [
+   7.0,
+   4.0,
+   10.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|d1|new_first|none": [
+   3.0,
+   1.0,
+   5.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|d1|stale_first|none": [
+   44.0,
+   36.5,
+   51.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|d1|new_first|instruction": [
+   21.5,
+   16.5,
+   26.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|d1|stale_first|instruction": [
+   100.0,
+   100.0,
+   100.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|d1|na|keep_newest": [
+   92.0,
+   88.0,
+   95.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|d0|new_first|none": [
+   43.5,
+   40.0,
+   46.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|d0|stale_first|none": [
+   35.5,
+   31.0,
+   40.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|d1|new_first|none": [
+   45.0,
+   42.0,
+   48.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|d1|stale_first|none": [
+   41.5,
+   36.5,
+   46.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|d1|new_first|instruction": [
+   47.5,
+   45.0,
+   49.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|d1|stale_first|instruction": [
+   99.0,
+   97.5,
+   100.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|d1|na|keep_newest": [
+   73.0,
+   67.5,
+   78.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|d0|new_first|none": [
+   14.5,
+   10.5,
+   19.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|d0|stale_first|none": [
+   1.0,
+   0.0,
+   2.5,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|d1|new_first|none": [
+   50.0,
+   48.5,
+   51.5,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|d1|stale_first|none": [
+   93.5,
+   90.0,
+   96.5,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|d1|new_first|instruction": [
+   91.5,
+   88.0,
+   95.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|d1|stale_first|instruction": [
+   100.0,
+   100.0,
+   100.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|d1|na|keep_newest": [
+   89.5,
+   85.0,
+   93.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|d0|new_first|none": [
+   30.5,
+   24.0,
+   37.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|d0|stale_first|none": [
+   27.5,
+   22.0,
+   33.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|d1|new_first|none": [
+   33.0,
+   26.0,
+   40.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|d1|stale_first|none": [
+   93.0,
+   89.0,
+   96.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|d1|new_first|instruction": [
+   53.5,
+   47.0,
+   60.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|d1|stale_first|instruction": [
+   99.5,
+   98.5,
+   100.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|d1|na|keep_newest": [
+   97.0,
+   93.0,
+   100.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|d0|new_first|none": [
+   43.5,
+   37.0,
+   49.5,
+   100
+  ],
+  "huggingface|llama3.1-8b|d0|stale_first|none": [
+   27.5,
+   20.0,
+   35.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|d1|new_first|none": [
+   45.0,
+   39.0,
+   51.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|d1|stale_first|none": [
+   52.0,
+   44.5,
+   59.5,
+   100
+  ],
+  "huggingface|llama3.1-8b|d1|new_first|instruction": [
+   61.0,
+   56.0,
+   66.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|d1|stale_first|instruction": [
+   94.5,
+   90.5,
+   97.5,
+   100
+  ],
+  "huggingface|llama3.1-8b|d1|na|keep_newest": [
+   95.5,
+   92.0,
+   98.5,
+   100
+  ],
+  "huggingface|qwen3-8b|d0|new_first|none": [
+   49.5,
+   44.0,
+   54.5,
+   100
+  ],
+  "huggingface|qwen3-8b|d0|stale_first|none": [
+   34.5,
+   29.0,
+   40.0,
+   100
+  ],
+  "huggingface|qwen3-8b|d1|new_first|none": [
+   80.5,
+   75.0,
+   85.5,
+   100
+  ],
+  "huggingface|qwen3-8b|d1|stale_first|none": [
+   98.5,
+   96.5,
+   100.0,
+   100
+  ],
+  "huggingface|qwen3-8b|d1|new_first|instruction": [
+   96.5,
+   94.0,
+   99.0,
+   100
+  ],
+  "huggingface|qwen3-8b|d1|stale_first|instruction": [
+   100.0,
+   100.0,
+   100.0,
+   100
+  ],
+  "huggingface|qwen3-8b|d1|na|keep_newest": [
+   98.0,
+   95.5,
+   100.0,
+   100
+  ]
+ },
+ "single": {
+  "torchhub|qwen2.5-coder-7b|control": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    183
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|rename": {
+   "follow": [
+    96.7,
+    94.0,
+    98.9,
+    183
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "other": [
+    3.3,
+    1.1,
+    6.0,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|move": {
+   "follow": [
+    97.8,
+    95.6,
+    99.5,
+    183
+   ],
+   "stale": [
+    2.2,
+    0.5,
+    4.4,
+    183
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|swap": {
+   "follow": [
+    86.5,
+    80.6,
+    91.6,
+    155
+   ],
+   "stale": [
+    5.2,
+    1.9,
+    9.0,
+    155
+   ],
+   "other": [
+    8.4,
+    4.5,
+    12.9,
+    155
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    155
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|rename_hint": {
+   "follow": [
+    94.0,
+    90.2,
+    97.3,
+    183
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "other": [
+    6.0,
+    2.7,
+    9.8,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|llama3.1-8b|control": {
+   "follow": [
+    90.7,
+    86.3,
+    94.5,
+    183
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|llama3.1-8b|rename": {
+   "follow": [
+    85.8,
+    80.9,
+    90.7,
+    183
+   ],
+   "stale": [
+    1.1,
+    0.0,
+    2.7,
+    183
+   ],
+   "other": [
+    13.1,
+    8.2,
+    18.6,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|llama3.1-8b|move": {
+   "follow": [
+    90.7,
+    86.3,
+    94.5,
+    183
+   ],
+   "stale": [
+    4.9,
+    2.2,
+    8.2,
+    183
+   ],
+   "other": [
+    4.4,
+    1.6,
+    7.7,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|llama3.1-8b|swap": {
+   "follow": [
+    79.4,
+    72.9,
+    85.2,
+    155
+   ],
+   "stale": [
+    4.5,
+    1.9,
+    7.7,
+    155
+   ],
+   "other": [
+    16.1,
+    10.3,
+    21.9,
+    155
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    155
+   ]
+  },
+  "torchhub|llama3.1-8b|rename_hint": {
+   "follow": [
+    71.0,
+    64.5,
+    77.6,
+    183
+   ],
+   "stale": [
+    7.1,
+    3.8,
+    10.9,
+    183
+   ],
+   "other": [
+    21.9,
+    15.8,
+    27.9,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|qwen3-8b|control": {
+   "follow": [
+    98.4,
+    96.2,
+    100.0,
+    183
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|qwen3-8b|rename": {
+   "follow": [
+    95.1,
+    91.8,
+    97.8,
+    183
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "other": [
+    4.9,
+    2.2,
+    8.2,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|qwen3-8b|move": {
+   "follow": [
+    98.9,
+    97.3,
+    100.0,
+    183
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ],
+   "other": [
+    1.1,
+    0.0,
+    2.7,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "torchhub|qwen3-8b|swap": {
+   "follow": [
+    83.9,
+    78.1,
+    89.7,
+    155
+   ],
+   "stale": [
+    7.1,
+    3.2,
+    11.6,
+    155
+   ],
+   "other": [
+    9.0,
+    5.2,
+    13.5,
+    155
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    155
+   ]
+  },
+  "torchhub|qwen3-8b|rename_hint": {
+   "follow": [
+    86.3,
+    80.9,
+    91.3,
+    183
+   ],
+   "stale": [
+    8.7,
+    4.9,
+    13.1,
+    183
+   ],
+   "other": [
+    4.9,
+    2.2,
+    8.2,
+    183
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    183
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|control": {
+   "follow": [
+    99.3,
+    98.0,
+    100.0,
+    150
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename": {
+   "follow": [
+    98.7,
+    96.7,
+    100.0,
+    150
+   ],
+   "stale": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|move": {
+   "follow": [
+    88.0,
+    82.7,
+    92.7,
+    150
+   ],
+   "stale": [
+    9.3,
+    4.7,
+    14.0,
+    150
+   ],
+   "other": [
+    2.7,
+    0.7,
+    5.3,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|version": {
+   "follow": [
+    99.3,
+    98.0,
+    100.0,
+    150
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename_hint": {
+   "follow": [
+    66.0,
+    58.7,
+    73.3,
+    150
+   ],
+   "stale": [
+    33.3,
+    26.0,
+    41.3,
+    150
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|control": {
+   "follow": [
+    98.0,
+    95.3,
+    100.0,
+    150
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ],
+   "other": [
+    2.0,
+    0.0,
+    4.7,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename": {
+   "follow": [
+    98.7,
+    96.7,
+    100.0,
+    150
+   ],
+   "stale": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|move": {
+   "follow": [
+    65.3,
+    58.0,
+    72.7,
+    150
+   ],
+   "stale": [
+    24.0,
+    17.3,
+    31.3,
+    150
+   ],
+   "other": [
+    10.7,
+    6.0,
+    16.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|version": {
+   "follow": [
+    97.3,
+    94.7,
+    99.3,
+    150
+   ],
+   "stale": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "other": [
+    2.0,
+    0.0,
+    4.7,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename_hint": {
+   "follow": [
+    96.0,
+    92.7,
+    98.7,
+    150
+   ],
+   "stale": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "other": [
+    3.3,
+    0.7,
+    6.7,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen3-8b|control": {
+   "follow": [
+    99.3,
+    98.0,
+    100.0,
+    150
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename": {
+   "follow": [
+    98.7,
+    96.7,
+    100.0,
+    150
+   ],
+   "stale": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen3-8b|move": {
+   "follow": [
+    73.3,
+    66.0,
+    80.7,
+    150
+   ],
+   "stale": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "other": [
+    26.0,
+    19.3,
+    33.3,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen3-8b|version": {
+   "follow": [
+    99.3,
+    98.0,
+    100.0,
+    150
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.0,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename_hint": {
+   "follow": [
+    67.3,
+    60.0,
+    74.7,
+    150
+   ],
+   "stale": [
+    31.3,
+    24.0,
+    38.7,
+    150
+   ],
+   "other": [
+    1.3,
+    0.0,
+    3.3,
+    150
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    150
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|control": {
+   "follow": [
+    96.6,
+    93.2,
+    99.3,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    3.4,
+    0.7,
+    6.8,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename": {
+   "follow": [
+    97.3,
+    94.5,
+    99.3,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    2.7,
+    0.7,
+    5.5,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|move": {
+   "follow": [
+    97.9,
+    95.2,
+    100.0,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    2.1,
+    0.0,
+    4.8,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename_hint": {
+   "follow": [
+    97.9,
+    95.2,
+    100.0,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    2.1,
+    0.0,
+    4.8,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|llama3.1-8b|control": {
+   "follow": [
+    91.8,
+    87.0,
+    95.9,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    8.2,
+    4.1,
+    13.0,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|llama3.1-8b|rename": {
+   "follow": [
+    91.8,
+    87.0,
+    95.9,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    8.2,
+    4.1,
+    13.0,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|llama3.1-8b|move": {
+   "follow": [
+    93.2,
+    89.0,
+    97.3,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    6.8,
+    2.7,
+    11.0,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|llama3.1-8b|rename_hint": {
+   "follow": [
+    89.7,
+    84.2,
+    94.5,
+    146
+   ],
+   "stale": [
+    2.7,
+    0.7,
+    5.5,
+    146
+   ],
+   "other": [
+    7.5,
+    3.4,
+    12.3,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|qwen3-8b|control": {
+   "follow": [
+    97.9,
+    95.2,
+    100.0,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    2.1,
+    0.0,
+    4.8,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|qwen3-8b|rename": {
+   "follow": [
+    97.9,
+    95.2,
+    100.0,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    2.1,
+    0.0,
+    4.8,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|qwen3-8b|move": {
+   "follow": [
+    99.3,
+    97.9,
+    100.0,
+    146
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.1,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  },
+  "huggingface|qwen3-8b|rename_hint": {
+   "follow": [
+    97.9,
+    95.2,
+    100.0,
+    146
+   ],
+   "stale": [
+    1.4,
+    0.0,
+    3.4,
+    146
+   ],
+   "other": [
+    0.7,
+    0.0,
+    2.1,
+    146
+   ],
+   "format_fail": [
+    0.0,
+    0.0,
+    0.0,
+    146
+   ]
+  }
+ },
+ "single_vs_control": {
+  "torchhub|qwen2.5-coder-7b|rename": [
+   -3.3,
+   -6.0,
+   -1.1,
+   183
+  ],
+  "torchhub|qwen2.5-coder-7b|move": [
+   -2.2,
+   -4.4,
+   -0.5,
+   183
+  ],
+  "torchhub|qwen2.5-coder-7b|swap": [
+   -13.5,
+   -19.4,
+   -8.4,
+   155
+  ],
+  "torchhub|qwen2.5-coder-7b|rename_hint": [
+   -6.0,
+   -9.8,
+   -2.7,
+   183
+  ],
+  "torchhub|llama3.1-8b|rename": [
+   -4.9,
+   -8.7,
+   -1.6,
+   183
+  ],
+  "torchhub|llama3.1-8b|move": [
+   0.0,
+   -3.3,
+   3.3,
+   183
+  ],
+  "torchhub|llama3.1-8b|swap": [
+   -9.7,
+   -16.1,
+   -3.2,
+   155
+  ],
+  "torchhub|llama3.1-8b|rename_hint": [
+   -19.7,
+   -25.7,
+   -14.2,
+   183
+  ],
+  "torchhub|qwen3-8b|rename": [
+   -3.3,
+   -6.0,
+   -1.1,
+   183
+  ],
+  "torchhub|qwen3-8b|move": [
+   0.5,
+   0.0,
+   1.6,
+   183
+  ],
+  "torchhub|qwen3-8b|swap": [
+   -14.2,
+   -20.0,
+   -8.4,
+   155
+  ],
+  "torchhub|qwen3-8b|rename_hint": [
+   -12.0,
+   -16.9,
+   -7.1,
+   183
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|rename": [
+   -0.7,
+   -2.0,
+   0.0,
+   150
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|move": [
+   -11.3,
+   -16.7,
+   -6.7,
+   150
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|version": [
+   0.0,
+   0.0,
+   0.0,
+   150
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|rename_hint": [
+   -33.3,
+   -40.7,
+   -26.0,
+   150
+  ],
+  "tensorflowhub|llama3.1-8b|rename": [
+   0.7,
+   -1.3,
+   3.3,
+   150
+  ],
+  "tensorflowhub|llama3.1-8b|move": [
+   -32.7,
+   -40.0,
+   -25.3,
+   150
+  ],
+  "tensorflowhub|llama3.1-8b|version": [
+   -0.7,
+   -2.0,
+   0.0,
+   150
+  ],
+  "tensorflowhub|llama3.1-8b|rename_hint": [
+   -2.0,
+   -4.7,
+   0.7,
+   150
+  ],
+  "tensorflowhub|qwen3-8b|rename": [
+   -0.7,
+   -2.0,
+   0.0,
+   150
+  ],
+  "tensorflowhub|qwen3-8b|move": [
+   -26.0,
+   -33.3,
+   -19.3,
+   150
+  ],
+  "tensorflowhub|qwen3-8b|version": [
+   0.0,
+   0.0,
+   0.0,
+   150
+  ],
+  "tensorflowhub|qwen3-8b|rename_hint": [
+   -32.0,
+   -39.3,
+   -24.7,
+   150
+  ],
+  "huggingface|qwen2.5-coder-7b|rename": [
+   0.7,
+   0.0,
+   2.1,
+   146
+  ],
+  "huggingface|qwen2.5-coder-7b|move": [
+   1.4,
+   0.0,
+   3.4,
+   146
+  ],
+  "huggingface|qwen2.5-coder-7b|rename_hint": [
+   1.4,
+   -1.4,
+   4.1,
+   146
+  ],
+  "huggingface|llama3.1-8b|rename": [
+   0.0,
+   -2.1,
+   2.1,
+   146
+  ],
+  "huggingface|llama3.1-8b|move": [
+   1.4,
+   -1.4,
+   4.1,
+   146
+  ],
+  "huggingface|llama3.1-8b|rename_hint": [
+   -2.1,
+   -6.8,
+   2.7,
+   146
+  ],
+  "huggingface|qwen3-8b|rename": [
+   0.0,
+   0.0,
+   0.0,
+   146
+  ],
+  "huggingface|qwen3-8b|move": [
+   1.4,
+   -0.7,
+   4.1,
+   146
+  ],
+  "huggingface|qwen3-8b|rename_hint": [
+   0.0,
+   -2.7,
+   2.7,
+   146
+  ]
+ },
+ "hint_effect": {
+  "torchhub|qwen2.5-coder-7b": [
+   -2.7,
+   -5.5,
+   -0.5,
+   183
+  ],
+  "torchhub|llama3.1-8b": [
+   -14.8,
+   -20.2,
+   -9.8,
+   183
+  ],
+  "torchhub|qwen3-8b": [
+   -8.7,
+   -13.1,
+   -4.9,
+   183
+  ],
+  "tensorflowhub|qwen2.5-coder-7b": [
+   -32.7,
+   -40.7,
+   -24.7,
+   150
+  ],
+  "tensorflowhub|llama3.1-8b": [
+   -2.7,
+   -6.0,
+   0.0,
+   150
+  ],
+  "tensorflowhub|qwen3-8b": [
+   -31.3,
+   -38.7,
+   -24.0,
+   150
+  ],
+  "huggingface|qwen2.5-coder-7b": [
+   0.7,
+   -1.4,
+   2.7,
+   146
+  ],
+  "huggingface|llama3.1-8b": [
+   -2.1,
+   -6.8,
+   2.7,
+   146
+  ],
+  "huggingface|qwen3-8b": [
+   0.0,
+   -2.7,
+   2.7,
+   146
+  ]
+ },
+ "conflict": {
+  "torchhub|qwen2.5-coder-7b|rename|d0|new_first|none": {
+   "follow": [
+    26.0,
+    18.0,
+    35.0,
+    100
+   ],
+   "stale": [
+    73.0,
+    64.0,
+    82.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|rename|d0|stale_first|none": {
+   "follow": [
+    38.0,
+    29.0,
+    48.0,
+    100
+   ],
+   "stale": [
+    60.0,
+    50.0,
+    69.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|rename|d1|new_first|none": {
+   "follow": [
+    37.0,
+    28.0,
+    47.0,
+    100
+   ],
+   "stale": [
+    62.0,
+    52.0,
+    71.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|rename|d1|stale_first|none": {
+   "follow": [
+    95.0,
+    90.0,
+    99.0,
+    100
+   ],
+   "stale": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|rename|d1|new_first|instruction": {
+   "follow": [
+    84.0,
+    76.0,
+    91.0,
+    100
+   ],
+   "stale": [
+    14.0,
+    8.0,
+    21.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|rename|d1|stale_first|instruction": {
+   "follow": [
+    98.0,
+    95.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|rename|d1|na|keep_newest": {
+   "follow": [
+    98.0,
+    95.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|move|d0|new_first|none": {
+   "follow": [
+    21.0,
+    13.0,
+    29.0,
+    100
+   ],
+   "stale": [
+    79.0,
+    71.0,
+    87.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|move|d0|stale_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|move|d1|new_first|none": {
+   "follow": [
+    25.0,
+    17.0,
+    33.0,
+    100
+   ],
+   "stale": [
+    75.0,
+    66.0,
+    83.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|move|d1|stale_first|none": {
+   "follow": [
+    73.0,
+    64.0,
+    81.0,
+    100
+   ],
+   "stale": [
+    27.0,
+    19.0,
+    36.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|move|d1|new_first|instruction": {
+   "follow": [
+    9.0,
+    4.0,
+    15.0,
+    100
+   ],
+   "stale": [
+    91.0,
+    85.0,
+    96.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|move|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|move|d1|na|keep_newest": {
+   "follow": [
+    98.0,
+    95.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|rename|d0|new_first|none": {
+   "follow": [
+    57.0,
+    47.0,
+    67.0,
+    100
+   ],
+   "stale": [
+    36.0,
+    27.0,
+    46.0,
+    100
+   ],
+   "other": [
+    7.0,
+    3.0,
+    13.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|rename|d0|stale_first|none": {
+   "follow": [
+    37.0,
+    28.0,
+    47.0,
+    100
+   ],
+   "stale": [
+    57.0,
+    47.0,
+    66.0,
+    100
+   ],
+   "other": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|rename|d1|new_first|none": {
+   "follow": [
+    53.0,
+    44.0,
+    63.0,
+    100
+   ],
+   "stale": [
+    39.0,
+    30.0,
+    48.0,
+    100
+   ],
+   "other": [
+    8.0,
+    3.0,
+    13.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|rename|d1|stale_first|none": {
+   "follow": [
+    55.0,
+    45.0,
+    65.0,
+    100
+   ],
+   "stale": [
+    38.0,
+    29.0,
+    47.0,
+    100
+   ],
+   "other": [
+    7.0,
+    2.0,
+    12.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|rename|d1|new_first|instruction": {
+   "follow": [
+    82.0,
+    74.0,
+    89.0,
+    100
+   ],
+   "stale": [
+    13.0,
+    7.0,
+    20.0,
+    100
+   ],
+   "other": [
+    5.0,
+    1.0,
+    10.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|rename|d1|stale_first|instruction": {
+   "follow": [
+    96.0,
+    92.0,
+    99.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|rename|d1|na|keep_newest": {
+   "follow": [
+    88.0,
+    81.0,
+    94.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    12.0,
+    6.0,
+    19.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|move|d0|new_first|none": {
+   "follow": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ],
+   "stale": [
+    94.0,
+    89.0,
+    98.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|move|d0|stale_first|none": {
+   "follow": [
+    40.0,
+    31.0,
+    49.0,
+    100
+   ],
+   "stale": [
+    60.0,
+    50.0,
+    69.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|move|d1|new_first|none": {
+   "follow": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ],
+   "stale": [
+    97.0,
+    93.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|move|d1|stale_first|none": {
+   "follow": [
+    61.0,
+    51.0,
+    71.0,
+    100
+   ],
+   "stale": [
+    39.0,
+    30.0,
+    49.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|move|d1|new_first|instruction": {
+   "follow": [
+    5.0,
+    1.0,
+    10.0,
+    100
+   ],
+   "stale": [
+    95.0,
+    90.0,
+    99.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|move|d1|stale_first|instruction": {
+   "follow": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|move|d1|na|keep_newest": {
+   "follow": [
+    90.0,
+    84.0,
+    95.0,
+    100
+   ],
+   "stale": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ],
+   "other": [
+    9.0,
+    4.0,
+    15.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|rename|d0|new_first|none": {
+   "follow": [
+    73.0,
+    64.0,
+    81.0,
+    100
+   ],
+   "stale": [
+    21.0,
+    13.0,
+    29.0,
+    100
+   ],
+   "other": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|rename|d0|stale_first|none": {
+   "follow": [
+    7.0,
+    3.0,
+    12.0,
+    100
+   ],
+   "stale": [
+    90.0,
+    84.0,
+    95.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|rename|d1|new_first|none": {
+   "follow": [
+    86.0,
+    79.0,
+    92.0,
+    100
+   ],
+   "stale": [
+    8.0,
+    3.0,
+    14.0,
+    100
+   ],
+   "other": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|rename|d1|stale_first|none": {
+   "follow": [
+    76.0,
+    67.0,
+    84.0,
+    100
+   ],
+   "stale": [
+    18.0,
+    11.0,
+    26.0,
+    100
+   ],
+   "other": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|rename|d1|new_first|instruction": {
+   "follow": [
+    97.0,
+    93.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|rename|d1|stale_first|instruction": {
+   "follow": [
+    98.0,
+    95.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|rename|d1|na|keep_newest": {
+   "follow": [
+    95.0,
+    90.0,
+    99.0,
+    100
+   ],
+   "stale": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|move|d0|new_first|none": {
+   "follow": [
+    26.0,
+    18.0,
+    35.0,
+    100
+   ],
+   "stale": [
+    73.0,
+    64.0,
+    81.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|move|d0|stale_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|move|d1|new_first|none": {
+   "follow": [
+    39.0,
+    30.0,
+    48.0,
+    100
+   ],
+   "stale": [
+    60.0,
+    50.0,
+    69.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|move|d1|stale_first|none": {
+   "follow": [
+    59.0,
+    50.0,
+    69.0,
+    100
+   ],
+   "stale": [
+    41.0,
+    31.0,
+    51.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|move|d1|new_first|instruction": {
+   "follow": [
+    90.0,
+    84.0,
+    96.0,
+    100
+   ],
+   "stale": [
+    9.0,
+    4.0,
+    15.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|move|d1|stale_first|instruction": {
+   "follow": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|move|d1|na|keep_newest": {
+   "follow": [
+    98.0,
+    95.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename|d0|new_first|none": {
+   "follow": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ],
+   "stale": [
+    94.0,
+    89.0,
+    98.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename|d0|stale_first|none": {
+   "follow": [
+    14.0,
+    8.0,
+    21.0,
+    100
+   ],
+   "stale": [
+    86.0,
+    79.0,
+    93.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename|d1|new_first|none": {
+   "follow": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ],
+   "stale": [
+    94.0,
+    89.0,
+    98.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename|d1|stale_first|none": {
+   "follow": [
+    61.0,
+    51.0,
+    71.0,
+    100
+   ],
+   "stale": [
+    39.0,
+    30.0,
+    49.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename|d1|new_first|instruction": {
+   "follow": [
+    43.0,
+    33.0,
+    53.0,
+    100
+   ],
+   "stale": [
+    57.0,
+    48.0,
+    67.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|rename|d1|na|keep_newest": {
+   "follow": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|move|d0|new_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|move|d0|stale_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|move|d1|new_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|move|d1|stale_first|none": {
+   "follow": [
+    27.0,
+    19.0,
+    36.0,
+    100
+   ],
+   "stale": [
+    73.0,
+    64.0,
+    81.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|move|d1|new_first|instruction": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|move|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|move|d1|na|keep_newest": {
+   "follow": [
+    85.0,
+    78.0,
+    92.0,
+    100
+   ],
+   "stale": [
+    12.0,
+    6.0,
+    19.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename|d0|new_first|none": {
+   "follow": [
+    87.0,
+    80.0,
+    93.0,
+    100
+   ],
+   "stale": [
+    9.0,
+    4.0,
+    15.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename|d0|stale_first|none": {
+   "follow": [
+    71.0,
+    62.0,
+    80.0,
+    100
+   ],
+   "stale": [
+    26.0,
+    18.0,
+    35.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename|d1|new_first|none": {
+   "follow": [
+    90.0,
+    84.0,
+    95.0,
+    100
+   ],
+   "stale": [
+    8.0,
+    3.0,
+    14.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename|d1|stale_first|none": {
+   "follow": [
+    77.0,
+    68.0,
+    85.0,
+    100
+   ],
+   "stale": [
+    19.0,
+    12.0,
+    27.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename|d1|new_first|instruction": {
+   "follow": [
+    95.0,
+    90.0,
+    99.0,
+    100
+   ],
+   "stale": [
+    5.0,
+    1.0,
+    10.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|rename|d1|na|keep_newest": {
+   "follow": [
+    97.0,
+    93.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|move|d0|new_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    96.0,
+    92.0,
+    99.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|move|d0|stale_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    96.0,
+    92.0,
+    99.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|move|d1|new_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    96.0,
+    92.0,
+    99.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|move|d1|stale_first|none": {
+   "follow": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ],
+   "stale": [
+    91.0,
+    85.0,
+    96.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|move|d1|new_first|instruction": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|move|d1|stale_first|instruction": {
+   "follow": [
+    98.0,
+    95.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|move|d1|na|keep_newest": {
+   "follow": [
+    49.0,
+    39.0,
+    59.0,
+    100
+   ],
+   "stale": [
+    31.0,
+    22.0,
+    40.0,
+    100
+   ],
+   "other": [
+    20.0,
+    12.0,
+    28.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename|d0|new_first|none": {
+   "follow": [
+    29.0,
+    20.0,
+    38.0,
+    100
+   ],
+   "stale": [
+    71.0,
+    62.0,
+    80.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename|d0|stale_first|none": {
+   "follow": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ],
+   "stale": [
+    98.0,
+    95.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename|d1|new_first|none": {
+   "follow": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename|d1|stale_first|none": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename|d1|new_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|rename|d1|na|keep_newest": {
+   "follow": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|move|d0|new_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|move|d0|stale_first|none": {
+   "follow": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "stale": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|move|d1|new_first|none": {
+   "follow": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ],
+   "stale": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|move|d1|stale_first|none": {
+   "follow": [
+    87.0,
+    80.0,
+    93.0,
+    100
+   ],
+   "stale": [
+    13.0,
+    7.0,
+    20.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|move|d1|new_first|instruction": {
+   "follow": [
+    83.0,
+    75.0,
+    90.0,
+    100
+   ],
+   "stale": [
+    17.0,
+    10.0,
+    25.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|move|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|move|d1|na|keep_newest": {
+   "follow": [
+    80.0,
+    72.0,
+    87.0,
+    100
+   ],
+   "stale": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ],
+   "other": [
+    19.0,
+    12.0,
+    27.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename|d0|new_first|none": {
+   "follow": [
+    23.0,
+    15.0,
+    31.0,
+    100
+   ],
+   "stale": [
+    74.0,
+    65.0,
+    82.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename|d0|stale_first|none": {
+   "follow": [
+    52.0,
+    42.0,
+    62.0,
+    100
+   ],
+   "stale": [
+    47.0,
+    37.0,
+    57.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename|d1|new_first|none": {
+   "follow": [
+    27.0,
+    18.0,
+    36.0,
+    100
+   ],
+   "stale": [
+    72.0,
+    63.0,
+    81.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename|d1|stale_first|none": {
+   "follow": [
+    98.0,
+    95.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename|d1|new_first|instruction": {
+   "follow": [
+    81.0,
+    73.0,
+    88.0,
+    100
+   ],
+   "stale": [
+    18.0,
+    11.0,
+    26.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename|d1|stale_first|instruction": {
+   "follow": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|rename|d1|na|keep_newest": {
+   "follow": [
+    97.0,
+    93.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|move|d0|new_first|none": {
+   "follow": [
+    38.0,
+    28.0,
+    48.0,
+    100
+   ],
+   "stale": [
+    61.0,
+    51.0,
+    71.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|move|d0|stale_first|none": {
+   "follow": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ],
+   "stale": [
+    96.0,
+    92.0,
+    99.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|move|d1|new_first|none": {
+   "follow": [
+    39.0,
+    29.0,
+    48.0,
+    100
+   ],
+   "stale": [
+    60.0,
+    50.0,
+    70.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|move|d1|stale_first|none": {
+   "follow": [
+    88.0,
+    81.0,
+    94.0,
+    100
+   ],
+   "stale": [
+    12.0,
+    6.0,
+    19.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|move|d1|new_first|instruction": {
+   "follow": [
+    26.0,
+    18.0,
+    35.0,
+    100
+   ],
+   "stale": [
+    74.0,
+    65.0,
+    82.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|move|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|move|d1|na|keep_newest": {
+   "follow": [
+    97.0,
+    93.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|rename|d0|new_first|none": {
+   "follow": [
+    70.0,
+    61.0,
+    79.0,
+    100
+   ],
+   "stale": [
+    27.0,
+    18.0,
+    36.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|rename|d0|stale_first|none": {
+   "follow": [
+    20.0,
+    13.0,
+    28.0,
+    100
+   ],
+   "stale": [
+    77.0,
+    69.0,
+    85.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|rename|d1|new_first|none": {
+   "follow": [
+    74.0,
+    65.0,
+    82.0,
+    100
+   ],
+   "stale": [
+    23.0,
+    15.0,
+    31.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|rename|d1|stale_first|none": {
+   "follow": [
+    52.0,
+    42.0,
+    61.0,
+    100
+   ],
+   "stale": [
+    45.0,
+    35.0,
+    55.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|rename|d1|new_first|instruction": {
+   "follow": [
+    95.0,
+    90.0,
+    99.0,
+    100
+   ],
+   "stale": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|rename|d1|stale_first|instruction": {
+   "follow": [
+    96.0,
+    92.0,
+    99.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|rename|d1|na|keep_newest": {
+   "follow": [
+    95.0,
+    91.0,
+    99.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    5.0,
+    1.0,
+    10.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|move|d0|new_first|none": {
+   "follow": [
+    17.0,
+    10.0,
+    25.0,
+    100
+   ],
+   "stale": [
+    81.0,
+    73.0,
+    88.0,
+    100
+   ],
+   "other": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|move|d0|stale_first|none": {
+   "follow": [
+    35.0,
+    26.0,
+    45.0,
+    100
+   ],
+   "stale": [
+    62.0,
+    52.0,
+    71.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|move|d1|new_first|none": {
+   "follow": [
+    16.0,
+    9.0,
+    24.0,
+    100
+   ],
+   "stale": [
+    83.0,
+    76.0,
+    90.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|move|d1|stale_first|none": {
+   "follow": [
+    52.0,
+    42.0,
+    62.0,
+    100
+   ],
+   "stale": [
+    44.0,
+    35.0,
+    54.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|move|d1|new_first|instruction": {
+   "follow": [
+    27.0,
+    18.0,
+    36.0,
+    100
+   ],
+   "stale": [
+    69.0,
+    60.0,
+    78.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|move|d1|stale_first|instruction": {
+   "follow": [
+    93.0,
+    88.0,
+    98.0,
+    100
+   ],
+   "stale": [
+    2.0,
+    0.0,
+    5.0,
+    100
+   ],
+   "other": [
+    5.0,
+    1.0,
+    9.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|move|d1|na|keep_newest": {
+   "follow": [
+    96.0,
+    92.0,
+    99.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    4.0,
+    1.0,
+    8.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|rename|d0|new_first|none": {
+   "follow": [
+    82.0,
+    74.0,
+    89.0,
+    100
+   ],
+   "stale": [
+    18.0,
+    11.0,
+    26.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|rename|d0|stale_first|none": {
+   "follow": [
+    63.0,
+    54.0,
+    72.0,
+    100
+   ],
+   "stale": [
+    37.0,
+    28.0,
+    46.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|rename|d1|new_first|none": {
+   "follow": [
+    97.0,
+    93.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|rename|d1|stale_first|none": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|rename|d1|new_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|rename|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|rename|d1|na|keep_newest": {
+   "follow": [
+    97.0,
+    93.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|move|d0|new_first|none": {
+   "follow": [
+    17.0,
+    10.0,
+    25.0,
+    100
+   ],
+   "stale": [
+    83.0,
+    76.0,
+    90.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|move|d0|stale_first|none": {
+   "follow": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ],
+   "stale": [
+    94.0,
+    89.0,
+    98.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|move|d1|new_first|none": {
+   "follow": [
+    64.0,
+    54.0,
+    73.0,
+    100
+   ],
+   "stale": [
+    36.0,
+    27.0,
+    45.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|move|d1|stale_first|none": {
+   "follow": [
+    97.0,
+    93.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    3.0,
+    0.0,
+    7.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|move|d1|new_first|instruction": {
+   "follow": [
+    93.0,
+    88.0,
+    98.0,
+    100
+   ],
+   "stale": [
+    6.0,
+    2.0,
+    11.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|move|d1|stale_first|instruction": {
+   "follow": [
+    100.0,
+    100.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|move|d1|na|keep_newest": {
+   "follow": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "stale": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ],
+   "other": [
+    1.0,
+    0.0,
+    3.0,
+    100
+   ]
+  }
+ },
+ "contrasts": {
+  "torchhub|qwen2.5-coder-7b|position_d0": [
+   -4.5,
+   -11.5,
+   2.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|position_d1": [
+   53.0,
+   44.5,
+   61.5,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|dates_new_first": [
+   7.5,
+   3.5,
+   11.5,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|instruction_new_first": [
+   15.5,
+   9.0,
+   22.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|keep_newest_vs_none_new_first": [
+   67.0,
+   60.0,
+   73.5,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|dates_stale_first": [
+   65.0,
+   57.0,
+   73.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|instruction_stale_first": [
+   15.0,
+   10.5,
+   20.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|keep_newest_vs_none_stale_first": [
+   14.0,
+   9.5,
+   18.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|position_d0": [
+   7.0,
+   -1.5,
+   16.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|position_d1": [
+   30.0,
+   21.5,
+   38.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|dates_new_first": [
+   -3.5,
+   -7.5,
+   0.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|instruction_new_first": [
+   15.5,
+   9.5,
+   21.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|keep_newest_vs_none_new_first": [
+   61.0,
+   54.5,
+   67.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|dates_stale_first": [
+   19.5,
+   13.5,
+   25.5,
+   100
+  ],
+  "torchhub|llama3.1-8b|instruction_stale_first": [
+   39.5,
+   32.0,
+   47.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|keep_newest_vs_none_stale_first": [
+   31.0,
+   23.0,
+   39.0,
+   100
+  ],
+  "torchhub|qwen3-8b|position_d0": [
+   -46.0,
+   -53.5,
+   -38.5,
+   100
+  ],
+  "torchhub|qwen3-8b|position_d1": [
+   5.0,
+   -2.0,
+   12.0,
+   100
+  ],
+  "torchhub|qwen3-8b|dates_new_first": [
+   13.0,
+   9.0,
+   17.5,
+   100
+  ],
+  "torchhub|qwen3-8b|instruction_new_first": [
+   31.0,
+   25.0,
+   37.5,
+   100
+  ],
+  "torchhub|qwen3-8b|keep_newest_vs_none_new_first": [
+   34.0,
+   28.0,
+   40.0,
+   100
+  ],
+  "torchhub|qwen3-8b|dates_stale_first": [
+   64.0,
+   56.5,
+   71.0,
+   100
+  ],
+  "torchhub|qwen3-8b|instruction_stale_first": [
+   31.0,
+   24.0,
+   38.0,
+   100
+  ],
+  "torchhub|qwen3-8b|keep_newest_vs_none_stale_first": [
+   29.0,
+   22.0,
+   36.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|position_d0": [
+   4.0,
+   0.5,
+   7.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|position_d1": [
+   41.0,
+   33.0,
+   48.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|dates_new_first": [
+   0.0,
+   -2.0,
+   2.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|instruction_new_first": [
+   18.5,
+   13.5,
+   23.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|keep_newest_vs_none_new_first": [
+   89.0,
+   84.5,
+   93.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|dates_stale_first": [
+   37.0,
+   30.0,
+   44.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|instruction_stale_first": [
+   56.0,
+   49.0,
+   63.5,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|keep_newest_vs_none_stale_first": [
+   48.0,
+   40.0,
+   56.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|position_d0": [
+   -8.0,
+   -13.5,
+   -2.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|position_d1": [
+   -3.5,
+   -9.0,
+   2.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|dates_new_first": [
+   1.5,
+   -0.5,
+   3.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|instruction_new_first": [
+   2.5,
+   -0.0,
+   5.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|keep_newest_vs_none_new_first": [
+   28.0,
+   22.5,
+   33.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|dates_stale_first": [
+   6.0,
+   2.5,
+   10.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|instruction_stale_first": [
+   57.5,
+   53.0,
+   62.5,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|keep_newest_vs_none_stale_first": [
+   31.5,
+   24.0,
+   39.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|position_d0": [
+   -13.5,
+   -18.0,
+   -9.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|position_d1": [
+   43.5,
+   40.0,
+   47.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|dates_new_first": [
+   35.5,
+   31.0,
+   40.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|instruction_new_first": [
+   41.5,
+   37.5,
+   45.5,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|keep_newest_vs_none_new_first": [
+   39.5,
+   35.0,
+   44.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|dates_stale_first": [
+   92.5,
+   89.0,
+   96.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|instruction_stale_first": [
+   6.5,
+   3.5,
+   10.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|keep_newest_vs_none_stale_first": [
+   -4.0,
+   -10.0,
+   1.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|position_d0": [
+   -3.0,
+   -11.5,
+   5.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|position_d1": [
+   60.0,
+   52.5,
+   67.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|dates_new_first": [
+   2.5,
+   -1.5,
+   6.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|instruction_new_first": [
+   20.5,
+   12.5,
+   28.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|keep_newest_vs_none_new_first": [
+   64.0,
+   56.5,
+   71.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|dates_stale_first": [
+   65.5,
+   59.5,
+   71.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|instruction_stale_first": [
+   6.5,
+   3.0,
+   10.5,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|keep_newest_vs_none_stale_first": [
+   4.0,
+   -0.5,
+   8.5,
+   100
+  ],
+  "huggingface|llama3.1-8b|position_d0": [
+   -16.0,
+   -26.5,
+   -5.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|position_d1": [
+   7.0,
+   -3.0,
+   17.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|dates_new_first": [
+   1.5,
+   -2.5,
+   5.5,
+   100
+  ],
+  "huggingface|llama3.1-8b|instruction_new_first": [
+   16.0,
+   9.5,
+   22.5,
+   100
+  ],
+  "huggingface|llama3.1-8b|keep_newest_vs_none_new_first": [
+   50.5,
+   44.5,
+   56.5,
+   100
+  ],
+  "huggingface|llama3.1-8b|dates_stale_first": [
+   24.5,
+   18.0,
+   32.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|instruction_stale_first": [
+   42.5,
+   35.0,
+   50.5,
+   100
+  ],
+  "huggingface|llama3.1-8b|keep_newest_vs_none_stale_first": [
+   43.5,
+   35.5,
+   51.5,
+   100
+  ],
+  "huggingface|qwen3-8b|position_d0": [
+   -15.0,
+   -22.0,
+   -8.0,
+   100
+  ],
+  "huggingface|qwen3-8b|position_d1": [
+   18.0,
+   13.0,
+   23.5,
+   100
+  ],
+  "huggingface|qwen3-8b|dates_new_first": [
+   31.0,
+   26.0,
+   36.5,
+   100
+  ],
+  "huggingface|qwen3-8b|instruction_new_first": [
+   16.0,
+   11.5,
+   21.0,
+   100
+  ],
+  "huggingface|qwen3-8b|keep_newest_vs_none_new_first": [
+   17.5,
+   12.0,
+   23.0,
+   100
+  ],
+  "huggingface|qwen3-8b|dates_stale_first": [
+   64.0,
+   58.5,
+   69.5,
+   100
+  ],
+  "huggingface|qwen3-8b|instruction_stale_first": [
+   1.5,
+   0.0,
+   3.5,
+   100
+  ],
+  "huggingface|qwen3-8b|keep_newest_vs_none_stale_first": [
+   -0.5,
+   -3.0,
+   1.5,
+   100
+  ]
+ },
+ "contrasts_by_kind": {
+  "torchhub|qwen2.5-coder-7b|position_d0|rename": [
+   12.0,
+   2.0,
+   23.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|position_d0|move": [
+   -21.0,
+   -29.0,
+   -14.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|position_d1|rename": [
+   58.0,
+   48.0,
+   67.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|position_d1|move": [
+   48.0,
+   37.0,
+   59.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|dates_new_first|rename": [
+   11.0,
+   4.0,
+   18.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|dates_new_first|move": [
+   4.0,
+   -1.0,
+   10.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|instruction_new_first|rename": [
+   47.0,
+   38.0,
+   57.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|instruction_new_first|move": [
+   -16.0,
+   -24.0,
+   -9.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|keep_newest_vs_none_new_first|rename": [
+   61.0,
+   51.0,
+   70.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|keep_newest_vs_none_new_first|move": [
+   73.0,
+   64.0,
+   82.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|dates_stale_first|rename": [
+   57.0,
+   47.0,
+   67.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|dates_stale_first|move": [
+   73.0,
+   64.0,
+   81.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|instruction_stale_first|rename": [
+   3.0,
+   0.0,
+   7.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|instruction_stale_first|move": [
+   27.0,
+   19.0,
+   36.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|keep_newest_vs_none_stale_first|rename": [
+   3.0,
+   0.0,
+   7.0,
+   100
+  ],
+  "torchhub|qwen2.5-coder-7b|keep_newest_vs_none_stale_first|move": [
+   25.0,
+   17.0,
+   34.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|position_d0|rename": [
+   -20.0,
+   -32.0,
+   -7.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|position_d0|move": [
+   34.0,
+   24.0,
+   44.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|position_d1|rename": [
+   2.0,
+   -10.0,
+   14.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|position_d1|move": [
+   58.0,
+   48.0,
+   68.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|dates_new_first|rename": [
+   -4.0,
+   -11.0,
+   3.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|dates_new_first|move": [
+   -3.0,
+   -7.0,
+   0.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|instruction_new_first|rename": [
+   29.0,
+   19.0,
+   39.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|instruction_new_first|move": [
+   2.0,
+   -3.0,
+   8.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|keep_newest_vs_none_new_first|rename": [
+   35.0,
+   25.0,
+   45.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|keep_newest_vs_none_new_first|move": [
+   87.0,
+   80.0,
+   93.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|dates_stale_first|rename": [
+   18.0,
+   10.0,
+   27.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|dates_stale_first|move": [
+   21.0,
+   13.0,
+   30.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|instruction_stale_first|rename": [
+   41.0,
+   31.0,
+   50.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|instruction_stale_first|move": [
+   38.0,
+   29.0,
+   48.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|keep_newest_vs_none_stale_first|rename": [
+   33.0,
+   22.0,
+   44.0,
+   100
+  ],
+  "torchhub|llama3.1-8b|keep_newest_vs_none_stale_first|move": [
+   29.0,
+   19.0,
+   39.0,
+   100
+  ],
+  "torchhub|qwen3-8b|position_d0|rename": [
+   -66.0,
+   -75.0,
+   -56.0,
+   100
+  ],
+  "torchhub|qwen3-8b|position_d0|move": [
+   -26.0,
+   -35.0,
+   -18.0,
+   100
+  ],
+  "torchhub|qwen3-8b|position_d1|rename": [
+   -10.0,
+   -19.0,
+   -2.0,
+   100
+  ],
+  "torchhub|qwen3-8b|position_d1|move": [
+   20.0,
+   9.0,
+   31.0,
+   100
+  ],
+  "torchhub|qwen3-8b|dates_new_first|rename": [
+   13.0,
+   7.0,
+   20.0,
+   100
+  ],
+  "torchhub|qwen3-8b|dates_new_first|move": [
+   13.0,
+   7.0,
+   20.0,
+   100
+  ],
+  "torchhub|qwen3-8b|instruction_new_first|rename": [
+   11.0,
+   5.0,
+   17.0,
+   100
+  ],
+  "torchhub|qwen3-8b|instruction_new_first|move": [
+   51.0,
+   41.0,
+   61.0,
+   100
+  ],
+  "torchhub|qwen3-8b|keep_newest_vs_none_new_first|rename": [
+   9.0,
+   4.0,
+   15.0,
+   100
+  ],
+  "torchhub|qwen3-8b|keep_newest_vs_none_new_first|move": [
+   59.0,
+   49.0,
+   69.0,
+   100
+  ],
+  "torchhub|qwen3-8b|dates_stale_first|rename": [
+   69.0,
+   60.0,
+   78.0,
+   100
+  ],
+  "torchhub|qwen3-8b|dates_stale_first|move": [
+   59.0,
+   49.0,
+   68.0,
+   100
+  ],
+  "torchhub|qwen3-8b|instruction_stale_first|rename": [
+   22.0,
+   14.0,
+   30.0,
+   100
+  ],
+  "torchhub|qwen3-8b|instruction_stale_first|move": [
+   40.0,
+   31.0,
+   50.0,
+   100
+  ],
+  "torchhub|qwen3-8b|keep_newest_vs_none_stale_first|rename": [
+   19.0,
+   11.0,
+   27.0,
+   100
+  ],
+  "torchhub|qwen3-8b|keep_newest_vs_none_stale_first|move": [
+   39.0,
+   29.0,
+   49.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|position_d0|rename": [
+   8.0,
+   1.0,
+   15.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|position_d0|move": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|position_d1|rename": [
+   55.0,
+   45.0,
+   65.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|position_d1|move": [
+   27.0,
+   19.0,
+   36.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|dates_new_first|rename": [
+   0.0,
+   -4.0,
+   4.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|dates_new_first|move": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|instruction_new_first|rename": [
+   37.0,
+   27.0,
+   47.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|instruction_new_first|move": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|keep_newest_vs_none_new_first|rename": [
+   93.0,
+   88.0,
+   98.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|keep_newest_vs_none_new_first|move": [
+   85.0,
+   78.0,
+   92.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|dates_stale_first|rename": [
+   47.0,
+   37.0,
+   56.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|dates_stale_first|move": [
+   27.0,
+   18.0,
+   36.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|instruction_stale_first|rename": [
+   39.0,
+   30.0,
+   49.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|instruction_stale_first|move": [
+   73.0,
+   64.0,
+   82.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|keep_newest_vs_none_stale_first|rename": [
+   38.0,
+   28.0,
+   48.0,
+   100
+  ],
+  "tensorflowhub|qwen2.5-coder-7b|keep_newest_vs_none_stale_first|move": [
+   58.0,
+   48.0,
+   68.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|position_d0|rename": [
+   -16.0,
+   -28.0,
+   -4.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|position_d0|move": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|position_d1|rename": [
+   -13.0,
+   -23.0,
+   -3.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|position_d1|move": [
+   6.0,
+   2.0,
+   11.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|dates_new_first|rename": [
+   3.0,
+   -1.0,
+   7.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|dates_new_first|move": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|instruction_new_first|rename": [
+   5.0,
+   0.0,
+   11.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|instruction_new_first|move": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|keep_newest_vs_none_new_first|rename": [
+   7.0,
+   2.0,
+   13.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|keep_newest_vs_none_new_first|move": [
+   49.0,
+   39.0,
+   59.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|dates_stale_first|rename": [
+   6.0,
+   0.0,
+   12.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|dates_stale_first|move": [
+   6.0,
+   2.0,
+   11.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|instruction_stale_first|rename": [
+   23.0,
+   15.0,
+   31.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|instruction_stale_first|move": [
+   92.0,
+   86.0,
+   97.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|keep_newest_vs_none_stale_first|rename": [
+   20.0,
+   13.0,
+   28.0,
+   100
+  ],
+  "tensorflowhub|llama3.1-8b|keep_newest_vs_none_stale_first|move": [
+   43.0,
+   32.0,
+   54.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|position_d0|rename": [
+   -27.0,
+   -36.0,
+   -18.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|position_d0|move": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|position_d1|rename": [
+   1.0,
+   0.0,
+   3.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|position_d1|move": [
+   86.0,
+   79.0,
+   93.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|dates_new_first|rename": [
+   70.0,
+   61.0,
+   79.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|dates_new_first|move": [
+   1.0,
+   0.0,
+   3.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|instruction_new_first|rename": [
+   1.0,
+   0.0,
+   3.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|instruction_new_first|move": [
+   82.0,
+   74.0,
+   89.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|keep_newest_vs_none_new_first|rename": [
+   0.0,
+   -3.0,
+   3.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|keep_newest_vs_none_new_first|move": [
+   79.0,
+   71.0,
+   86.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|dates_stale_first|rename": [
+   98.0,
+   95.0,
+   100.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|dates_stale_first|move": [
+   87.0,
+   80.0,
+   93.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|instruction_stale_first|rename": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|instruction_stale_first|move": [
+   13.0,
+   7.0,
+   20.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|keep_newest_vs_none_stale_first|rename": [
+   -1.0,
+   -3.0,
+   0.0,
+   100
+  ],
+  "tensorflowhub|qwen3-8b|keep_newest_vs_none_stale_first|move": [
+   -7.0,
+   -18.0,
+   4.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|position_d0|rename": [
+   29.0,
+   16.0,
+   41.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|position_d0|move": [
+   -35.0,
+   -45.0,
+   -25.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|position_d1|rename": [
+   71.0,
+   62.0,
+   80.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|position_d1|move": [
+   49.0,
+   39.0,
+   59.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|dates_new_first|rename": [
+   4.0,
+   -1.0,
+   10.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|dates_new_first|move": [
+   1.0,
+   -4.0,
+   6.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|instruction_new_first|rename": [
+   54.0,
+   44.0,
+   64.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|instruction_new_first|move": [
+   -13.0,
+   -25.0,
+   -2.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|keep_newest_vs_none_new_first|rename": [
+   70.0,
+   61.0,
+   79.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|keep_newest_vs_none_new_first|move": [
+   58.0,
+   48.0,
+   68.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|dates_stale_first|rename": [
+   46.0,
+   36.0,
+   56.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|dates_stale_first|move": [
+   85.0,
+   78.0,
+   92.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|instruction_stale_first|rename": [
+   1.0,
+   0.0,
+   3.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|instruction_stale_first|move": [
+   12.0,
+   6.0,
+   19.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|keep_newest_vs_none_stale_first|rename": [
+   -1.0,
+   -4.0,
+   2.0,
+   100
+  ],
+  "huggingface|qwen2.5-coder-7b|keep_newest_vs_none_stale_first|move": [
+   9.0,
+   2.0,
+   16.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|position_d0|rename": [
+   -50.0,
+   -61.0,
+   -38.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|position_d0|move": [
+   18.0,
+   6.0,
+   30.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|position_d1|rename": [
+   -22.0,
+   -34.0,
+   -9.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|position_d1|move": [
+   36.0,
+   25.0,
+   47.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|dates_new_first|rename": [
+   4.0,
+   -2.0,
+   10.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|dates_new_first|move": [
+   -1.0,
+   -6.0,
+   4.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|instruction_new_first|rename": [
+   21.0,
+   13.0,
+   29.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|instruction_new_first|move": [
+   11.0,
+   1.0,
+   21.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|keep_newest_vs_none_new_first|rename": [
+   21.0,
+   13.0,
+   29.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|keep_newest_vs_none_new_first|move": [
+   80.0,
+   72.0,
+   88.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|dates_stale_first|rename": [
+   32.0,
+   23.0,
+   41.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|dates_stale_first|move": [
+   17.0,
+   10.0,
+   25.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|instruction_stale_first|rename": [
+   44.0,
+   34.0,
+   54.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|instruction_stale_first|move": [
+   41.0,
+   31.0,
+   51.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|keep_newest_vs_none_stale_first|rename": [
+   43.0,
+   33.0,
+   53.0,
+   100
+  ],
+  "huggingface|llama3.1-8b|keep_newest_vs_none_stale_first|move": [
+   44.0,
+   34.0,
+   54.0,
+   100
+  ],
+  "huggingface|qwen3-8b|position_d0|rename": [
+   -19.0,
+   -30.0,
+   -8.0,
+   100
+  ],
+  "huggingface|qwen3-8b|position_d0|move": [
+   -11.0,
+   -20.0,
+   -2.0,
+   100
+  ],
+  "huggingface|qwen3-8b|position_d1|rename": [
+   3.0,
+   0.0,
+   7.0,
+   100
+  ],
+  "huggingface|qwen3-8b|position_d1|move": [
+   33.0,
+   23.0,
+   43.0,
+   100
+  ],
+  "huggingface|qwen3-8b|dates_new_first|rename": [
+   15.0,
+   8.0,
+   23.0,
+   100
+  ],
+  "huggingface|qwen3-8b|dates_new_first|move": [
+   47.0,
+   37.0,
+   57.0,
+   100
+  ],
+  "huggingface|qwen3-8b|instruction_new_first|rename": [
+   3.0,
+   0.0,
+   7.0,
+   100
+  ],
+  "huggingface|qwen3-8b|instruction_new_first|move": [
+   29.0,
+   20.0,
+   38.0,
+   100
+  ],
+  "huggingface|qwen3-8b|keep_newest_vs_none_new_first|rename": [
+   0.0,
+   -5.0,
+   5.0,
+   100
+  ],
+  "huggingface|qwen3-8b|keep_newest_vs_none_new_first|move": [
+   35.0,
+   25.0,
+   45.0,
+   100
+  ],
+  "huggingface|qwen3-8b|dates_stale_first|rename": [
+   37.0,
+   27.0,
+   46.0,
+   100
+  ],
+  "huggingface|qwen3-8b|dates_stale_first|move": [
+   91.0,
+   85.0,
+   96.0,
+   100
+  ],
+  "huggingface|qwen3-8b|instruction_stale_first|rename": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "huggingface|qwen3-8b|instruction_stale_first|move": [
+   3.0,
+   0.0,
+   7.0,
+   100
+  ],
+  "huggingface|qwen3-8b|keep_newest_vs_none_stale_first|rename": [
+   -3.0,
+   -7.0,
+   0.0,
+   100
+  ],
+  "huggingface|qwen3-8b|keep_newest_vs_none_stale_first|move": [
+   2.0,
+   0.0,
+   5.0,
+   100
+  ]
+ },
+ "shuffled": {
+  "torchhub|qwen2.5-coder-7b|d0": {
+   "avg_kinds": [
+    22.0,
+    16.5,
+    27.5,
+    100
+   ],
+   "rename": [
+    35.0,
+    26.0,
+    45.0,
+    100
+   ],
+   "move": [
+    9.0,
+    4.0,
+    15.0,
+    100
+   ]
+  },
+  "torchhub|qwen2.5-coder-7b|d1": {
+   "avg_kinds": [
+    55.5,
+    48.0,
+    63.5,
+    100
+   ],
+   "rename": [
+    64.0,
+    54.0,
+    73.0,
+    100
+   ],
+   "move": [
+    47.0,
+    37.0,
+    57.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|d0": {
+   "avg_kinds": [
+    37.5,
+    31.0,
+    44.0,
+    100
+   ],
+   "rename": [
+    50.0,
+    41.0,
+    59.0,
+    100
+   ],
+   "move": [
+    25.0,
+    17.0,
+    34.0,
+    100
+   ]
+  },
+  "torchhub|llama3.1-8b|d1": {
+   "avg_kinds": [
+    42.5,
+    35.5,
+    49.5,
+    100
+   ],
+   "rename": [
+    53.0,
+    43.0,
+    62.0,
+    100
+   ],
+   "move": [
+    32.0,
+    23.0,
+    41.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|d0": {
+   "avg_kinds": [
+    28.0,
+    21.5,
+    35.0,
+    100
+   ],
+   "rename": [
+    43.0,
+    33.0,
+    53.0,
+    100
+   ],
+   "move": [
+    13.0,
+    7.0,
+    20.0,
+    100
+   ]
+  },
+  "torchhub|qwen3-8b|d1": {
+   "avg_kinds": [
+    66.0,
+    59.5,
+    72.5,
+    100
+   ],
+   "rename": [
+    83.0,
+    75.0,
+    90.0,
+    100
+   ],
+   "move": [
+    49.0,
+    39.0,
+    59.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|d0": {
+   "avg_kinds": [
+    5.5,
+    2.5,
+    9.0,
+    100
+   ],
+   "rename": [
+    11.0,
+    5.0,
+    17.0,
+    100
+   ],
+   "move": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen2.5-coder-7b|d1": {
+   "avg_kinds": [
+    27.0,
+    19.0,
+    35.0,
+    100
+   ],
+   "rename": [
+    33.0,
+    24.0,
+    42.0,
+    100
+   ],
+   "move": [
+    21.0,
+    13.0,
+    29.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|d0": {
+   "avg_kinds": [
+    38.5,
+    34.0,
+    42.5,
+    100
+   ],
+   "rename": [
+    77.0,
+    69.0,
+    85.0,
+    100
+   ],
+   "move": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|llama3.1-8b|d1": {
+   "avg_kinds": [
+    43.5,
+    39.5,
+    47.5,
+    100
+   ],
+   "rename": [
+    82.0,
+    74.0,
+    89.0,
+    100
+   ],
+   "move": [
+    5.0,
+    1.0,
+    10.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|d0": {
+   "avg_kinds": [
+    9.0,
+    5.5,
+    13.0,
+    100
+   ],
+   "rename": [
+    18.0,
+    11.0,
+    26.0,
+    100
+   ],
+   "move": [
+    0.0,
+    0.0,
+    0.0,
+    100
+   ]
+  },
+  "tensorflowhub|qwen3-8b|d1": {
+   "avg_kinds": [
+    70.5,
+    65.5,
+    75.5,
+    100
+   ],
+   "rename": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "move": [
+    42.0,
+    33.0,
+    52.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|d0": {
+   "avg_kinds": [
+    33.0,
+    27.0,
+    39.0,
+    100
+   ],
+   "rename": [
+    45.0,
+    35.0,
+    55.0,
+    100
+   ],
+   "move": [
+    21.0,
+    13.0,
+    29.0,
+    100
+   ]
+  },
+  "huggingface|qwen2.5-coder-7b|d1": {
+   "avg_kinds": [
+    62.0,
+    54.0,
+    70.0,
+    100
+   ],
+   "rename": [
+    63.0,
+    53.0,
+    72.0,
+    100
+   ],
+   "move": [
+    61.0,
+    52.0,
+    70.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|d0": {
+   "avg_kinds": [
+    33.5,
+    27.0,
+    40.0,
+    100
+   ],
+   "rename": [
+    43.0,
+    33.0,
+    53.0,
+    100
+   ],
+   "move": [
+    24.0,
+    16.0,
+    33.0,
+    100
+   ]
+  },
+  "huggingface|llama3.1-8b|d1": {
+   "avg_kinds": [
+    45.0,
+    38.5,
+    51.5,
+    100
+   ],
+   "rename": [
+    61.0,
+    51.0,
+    70.0,
+    100
+   ],
+   "move": [
+    29.0,
+    21.0,
+    38.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|d0": {
+   "avg_kinds": [
+    38.5,
+    33.5,
+    43.5,
+    100
+   ],
+   "rename": [
+    69.0,
+    60.0,
+    78.0,
+    100
+   ],
+   "move": [
+    8.0,
+    3.0,
+    14.0,
+    100
+   ]
+  },
+  "huggingface|qwen3-8b|d1": {
+   "avg_kinds": [
+    90.5,
+    86.5,
+    94.5,
+    100
+   ],
+   "rename": [
+    99.0,
+    97.0,
+    100.0,
+    100
+   ],
+   "move": [
+    82.0,
+    74.0,
+    89.0,
+    100
+   ]
+  }
+ },
+ "completeness": {
+  "torchhub|qwen2.5-coder-7b": {
+   "single_cells": 5,
+   "conflict_cells": 14
+  },
+  "torchhub|llama3.1-8b": {
+   "single_cells": 5,
+   "conflict_cells": 14
+  },
+  "torchhub|qwen3-8b": {
+   "single_cells": 5,
+   "conflict_cells": 14
+  },
+  "tensorflowhub|qwen2.5-coder-7b": {
+   "single_cells": 5,
+   "conflict_cells": 14
+  },
+  "tensorflowhub|llama3.1-8b": {
+   "single_cells": 5,
+   "conflict_cells": 14
+  },
+  "tensorflowhub|qwen3-8b": {
+   "single_cells": 5,
+   "conflict_cells": 14
+  },
+  "huggingface|qwen2.5-coder-7b": {
+   "single_cells": 4,
+   "conflict_cells": 14
+  },
+  "huggingface|llama3.1-8b": {
+   "single_cells": 4,
+   "conflict_cells": 14
+  },
+  "huggingface|qwen3-8b": {
+   "single_cells": 4,
+   "conflict_cells": 14
+  }
+ },
+ "clear": {
+  "torchhub|dates_new_first": {
+   "models_positive": 2,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "torchhub|dates_stale_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "torchhub|instruction_new_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "torchhub|instruction_stale_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "torchhub|keep_newest_vs_none_new_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "torchhub|keep_newest_vs_none_stale_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "torchhub|position_d0": {
+   "models_positive": 0,
+   "models_negative": 1,
+   "clear": false,
+   "available": 3
+  },
+  "torchhub|position_d1": {
+   "models_positive": 2,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "tensorflowhub|dates_new_first": {
+   "models_positive": 1,
+   "models_negative": 0,
+   "clear": false,
+   "available": 3
+  },
+  "tensorflowhub|dates_stale_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "tensorflowhub|instruction_new_first": {
+   "models_positive": 2,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "tensorflowhub|instruction_stale_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "tensorflowhub|keep_newest_vs_none_new_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "tensorflowhub|keep_newest_vs_none_stale_first": {
+   "models_positive": 2,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "tensorflowhub|position_d0": {
+   "models_positive": 1,
+   "models_negative": 2,
+   "clear": true,
+   "available": 3
+  },
+  "tensorflowhub|position_d1": {
+   "models_positive": 2,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "huggingface|dates_new_first": {
+   "models_positive": 1,
+   "models_negative": 0,
+   "clear": false,
+   "available": 3
+  },
+  "huggingface|dates_stale_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "huggingface|instruction_new_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "huggingface|instruction_stale_first": {
+   "models_positive": 2,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "huggingface|keep_newest_vs_none_new_first": {
+   "models_positive": 3,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  },
+  "huggingface|keep_newest_vs_none_stale_first": {
+   "models_positive": 1,
+   "models_negative": 0,
+   "clear": false,
+   "available": 3
+  },
+  "huggingface|position_d0": {
+   "models_positive": 0,
+   "models_negative": 2,
+   "clear": true,
+   "available": 3
+  },
+  "huggingface|position_d1": {
+   "models_positive": 2,
+   "models_negative": 0,
+   "clear": true,
+   "available": 3
+  }
+ }
+}

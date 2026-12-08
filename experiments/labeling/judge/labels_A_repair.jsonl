@@ -1,0 +1,47 @@
+{"id": "j0378", "score": 1, "reason": "Open-domain chatbot fits, but BlenderBot is English-only; cannot support French communication."}
+{"id": "j0379", "score": 2, "reason": "Cityscapes semantic segmentation model labels objects in urban scenes."}
+{"id": "j0380", "score": 2, "reason": "ImageNet classifier built on LIF neurons, efficient with good accuracy."}
+{"id": "j0381", "score": 1, "reason": "Driving perception with drivable-area and lane segmentation only, not full cityscape semantic segmentation."}
+{"id": "j0382", "score": 0, "reason": "Titanic survival model uses unrelated features; cannot predict vacation success."}
+{"id": "j0383", "score": 2, "reason": "General COCO object detector performs the requested object detection on images."}
+{"id": "j0384", "score": 0, "reason": "Request asks for image classification; HybridNets does detection and segmentation."}
+{"id": "j0385", "score": 2, "reason": "HybridNets jointly does object detection, drivable area segmentation and lane detection."}
+{"id": "j0386", "score": 2, "reason": "COCO object detector identifies common indoor objects in a room photo."}
+{"id": "j0387", "score": 1, "reason": "News summarization is right, but the model is Italian-only; language not requested."}
+{"id": "j0388", "score": 0, "reason": "Image classifier cannot classify email text."}
+{"id": "j0389", "score": 1, "reason": "Summarization model, but trained on news text, not source code."}
+{"id": "j0390", "score": 2, "reason": "NVIDIA-optimised ImageNet classifier matching GPU/TensorRT requirement."}
+{"id": "j0391", "score": 2, "reason": "ImageNet classifier covers many animal and bird classes."}
+{"id": "j0392", "score": 1, "reason": "Document QA is right task, but base LayoutLM checkpoint needs QA fine-tuning."}
+{"id": "j0393", "score": 1, "reason": "Long-text summarizer tuned on books; transcripts differ and question generation is not covered."}
+{"id": "j0394", "score": 2, "reason": "Sentence embedding model directly supports sentence similarity scoring."}
+{"id": "j0395", "score": 1, "reason": "Semantic segmentation, but Pascal VOC classes lack roads, parks, buildings; needs fine-tuning."}
+{"id": "j0396", "score": 2, "reason": "ImageNet classifier includes aircraft classes; usable for aircraft presence."}
+{"id": "j0397", "score": 1, "reason": "COCO detector covers only a few food classes; limited for grocery products."}
+{"id": "j0398", "score": 1, "reason": "Single-label ImageNet classifier; weak fit for images with multiple objects."}
+{"id": "j0399", "score": 2, "reason": "Lightweight COCO detector identifies objects in phone photos."}
+{"id": "j0400", "score": 2, "reason": "COCO detector includes laptop class and returns bounding boxes."}
+{"id": "j0401", "score": 1, "reason": "Video classifier, but Kinetics action labels lack suspicious activity; needs fine-tuning."}
+{"id": "j0402", "score": 2, "reason": "T5 fine-tuned for news summarization matches the request."}
+{"id": "j0403", "score": 2, "reason": "High top-1 ImageNet classifier (85.4%) from weakly supervised pretraining."}
+{"id": "j0404", "score": 2, "reason": "French abstractive summarization model fits French news articles."}
+{"id": "j0405", "score": 1, "reason": "ImageNet classifier has few plant classes; poor for species identification."}
+{"id": "j0406", "score": 2, "reason": "Image feature vectors suit visual similarity for product recommendation."}
+{"id": "j0407", "score": 2, "reason": "ImageNet classifier includes about 120 dog breed classes."}
+{"id": "j0408", "score": 0, "reason": "Object detector outputs boxes, not image feature vectors for similarity."}
+{"id": "j0409", "score": 2, "reason": "Chinese CLIP does zero-shot cat/dog classification with Chinese labels."}
+{"id": "j0410", "score": 1, "reason": "Classification head rather than feature vector; logits usable but questionable for similarity."}
+{"id": "j0411", "score": 1, "reason": "Image classifier, but ImageNet labels lack brands or luxury level; needs fine-tuning."}
+{"id": "j0412", "score": 0, "reason": "Fixed dog-vs-food classifier; cannot locate objects from arbitrary text descriptions."}
+{"id": "j0413", "score": 1, "reason": "Text classifier predicts emotions, not positive/neutral/negative sentiment; mapping needed."}
+{"id": "j0414", "score": 0, "reason": "Depth estimation model, not object recognition."}
+{"id": "j0415", "score": 2, "reason": "General ImageNet classifier recognises objects in images."}
+{"id": "j0416", "score": 0, "reason": "Table QA model cannot translate a question into German."}
+{"id": "j0417", "score": 2, "reason": "Invoice-tuned LayoutLM document QA matches invoice question."}
+{"id": "j0418", "score": 0, "reason": "Speech recognition model, not voice conversion."}
+{"id": "j0419", "score": 0, "reason": "English news summarizer cannot handle the required French articles."}
+{"id": "j0420", "score": 2, "reason": "Inception V3 feature vector model extracts image features from paintings."}
+{"id": "j0421", "score": 2, "reason": "COCO detector includes car and person classes."}
+{"id": "j0422", "score": 0, "reason": "Unconditional generator produces only butterflies, not cartoon cats."}
+{"id": "j0423", "score": 2, "reason": "YOLOv8 trained specifically for CS:GO player detection."}
+{"id": "j0424", "score": 0, "reason": "Korean extractive QA model, not masked-word filling for health records."}

@@ -1,0 +1,300 @@
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 394, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite0/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 430, "call": "hub.KerasLayer('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 41, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 265, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', input_shape=[224, 224, 3], output_shape=[1280])"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 523, "call": "model_id = 'https://tfhub.dev/google/imagenet/inception_v3/classification/5'"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 497, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 414, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_feature_vector/4', trainable=False)"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 310, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 488, "call": "model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 366, "call": "model = hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 597, "call": "detector = hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2_fpnlite_640x640/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 223, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 516, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 142, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 288, "call": "hub.load('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 143, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 97, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 633, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 256, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 545, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', input_shape=[224, 224, 3], output_shape=[1280])"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 616, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 150, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 317, "call": "import tensorflow_hub as hub"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 101, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 75, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 338, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 483, "call": "hub.KerasLayer('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 573, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 103, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 362, "call": "model_id = 'https://tfhub.dev/google/universal-sentence-encoder/4'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 444, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 323, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 625, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 209, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 565, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 679, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 453, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/resnet_v2_50/classification/5')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 533, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 266, "call": "model_id = 'https://tfhub.dev/google/imagenet/inception_v3/classification/4'"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 63, "call": "hub.KerasLayer('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 561, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 14, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', input_shape=[224, 224, 3], output_shape=[1280])"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 95, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 408, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 640, "call": "model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 1, "call": "hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 626, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', input_shape=[224, 224, 3], output_shape=[1280])"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 505, "call": "hub.load('https://tfhub.dev/google/tf2-preview/nnlm-en-dim50/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 341, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 249, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 333, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 64, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 195, "call": "model = hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 581, "call": "hub.load('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 227, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2/classification/4', input_shape=(224, 224, 3))"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 244, "call": "hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 145, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 556, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 458, "call": "model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 93, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite0/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 82, "call": "model_id = 'https://tfhub.dev/google/universal-sentence-encoder/4'"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 327, "call": "hub.KerasLayer('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 520, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/resnet_v2_50/feature_vector/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 501, "call": "model = hub.load('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 111, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', input_shape=(224,224,3), trainable=False)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 308, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v1_025_224/feature_vector/4', trainable=False)"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 564, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 298, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 127, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 560, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 340, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 553, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 208, "call": "model = hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 618, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 601, "call": "detector = hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 294, "call": "model = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 455, "call": "model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 628, "call": "model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 687, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 324, "call": "model = hub.load('https://tfhub.dev/google/yamnet/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 589, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 247, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 297, "call": "model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 188, "call": "hub.load('https://tfhub.dev/google/openimages_v4/ssd/mobilenet_v2/1')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 193, "call": "Not applicable"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 191, "call": "hub.load('https://tfhub.dev/google/imagenet/inception_v3/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 33, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 649, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 487, "call": "model = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 70, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 91, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 133, "call": "detector = hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 153, "call": "hub.load('https://tfhub.dev/google/movenet/singlepose/lightning/3')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 39, "call": "hub.load('https://tfhub.dev/google/video-classification-model-id/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 627, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 667, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 400, "call": "model_id = 'https://tfhub.dev/google/imagenet/resnet_v2_50/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 537, "call": "model_id = 'https://tfhub.dev/google/imagenet/resnet_v2_50/classification/5' model = hub.load(model_id)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 282, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 534, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 241, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 220, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 429, "call": "hub.load('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 281, "call": "hub.load('https://tfhub.dev/google/movenet/singlepose/lightning/3')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 461, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 504, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 365, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 84, "call": "model_id = 'https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 332, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 118, "call": "model = hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 498, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 343, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 194, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v1/feature_vector/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 248, "call": "hub.load('https://tfhub.dev/google/collections/landmark-detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 16, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 277, "call": "hub.load('https://tfhub.dev/google/collections/mobilenet/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 119, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 225, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', input_shape=[224, 224, 3], output_shape=[1280])"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 380, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 174, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 617, "call": "Not applicable for text data. Use a different model for sentiment analysis."}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 436, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 648, "call": "import tensorflow_hub as hub"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 659, "call": "hub.load('https://tfhub.dev/google/imagenet/inception_v3/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 149, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 224, "call": "hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 46, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 547, "call": "detector = hub.load('https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 663, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 27, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 619, "call": "model = hub.load('https://tfhub.dev/google/yamnet/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 603, "call": "model = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 122, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 591, "call": "hub.load('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 610, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v1/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 379, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 578, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 37, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite0/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 22, "call": "detector = hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 199, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 189, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 126, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2_fpnlite_640x640_coco17_tpu-8/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 490, "call": "hub.KerasLayer('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 215, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 62, "call": "model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 23, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 435, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 621, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 600, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 71, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 226, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 73, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 622, "call": "# Since the original request was for a language model and preprocessed text, the provided API documentation is for image classification. To preprocess text for a language model, you would typically use tokenization and padding. Here's an example using TensorFlow and the Transformers library, which is not directly related to the provided API but is a common approach for text preprocessing in language models:"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 358, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 446, "call": "hub.load('https://tfhub.dev/google/imagenet/inception_v1/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 184, "call": "hub.load('https://tfhub.dev/google/imagenet/resnet_v2_50/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 543, "call": "hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 515, "call": "hub.load('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 478, "call": "model = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 40, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/feature_vector/5'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 540, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 554, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/resnet_v2_50/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 204, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 539, "call": "hub.KerasLayer('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4', input_shape=(224, 224, 3))"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 367, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 481, "call": "hub.load('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 173, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 615, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 59, "call": "hub.KerasLayer('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 162, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 165, "call": "hub.load('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 350, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 669, "call": "model_id = 'https://tfhub.dev/google/imagenet/inception_v3/classification/5'"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 120, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 452, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 179, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 13, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 587, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 348, "call": "hub.load('https://tfhub.dev/google/imagenet/inception_v3/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 654, "call": "hub.KerasLayer('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 460, "call": "hub.KerasLayer('https://tfhub.dev/google/yamnet/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 291, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 447, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 260, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 469, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 159, "call": "model = tf.keras.Sequential([hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/classification/1')])"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 579, "call": "hub.load('https://tfhub.dev/google/yamnet/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 182, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 198, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', input_shape=[224,224,3], trainable=False)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 428, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 336, "call": "hub.KerasLayer('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 128, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 78, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 287, "call": "hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 353, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 6, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 234, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 552, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 528, "call": "model = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 171, "call": "hub.load('https://tfhub.dev/google/openimages_v4/ssd/mobilenet_v2/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 378, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 542, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 278, "call": "Sorry, but there seems to be a mismatch. The API documentation you provided is for image classification, not text preprocessing for sentiment analysis. For text preprocessing in TensorFlow, you might want to look into using the `tf.keras.preprocessing.text.Tokenizer` and `tf.keras.preprocessing.sequence.pad_sequences` functions. If you still want to use TensorFlow Hub for a text-related task, you might need to find a suitable model that deals with text data, such as models for text classification or embedding."}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 672, "call": "model_id = 'https://tfhub.dev/google/imagenet/resnet_v2_50/classification/5'"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 69, "call": "No, I can't preprocess text sentences or feed them into a machine learning model. The provided API documentation is for image classification tasks, not text processing."}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 555, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 390, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 246, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 180, "call": "hub.load('https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 312, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 147, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 344, "call": "hub.KerasLayer('https://tfhub.dev/tensorflow/deeplabv3/1', output_key='SemanticPredictions')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 183, "call": "model = hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 302, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 456, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4'"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 608, "call": "hub.KerasLayer('https://tfhub.dev/google/yamnet/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 437, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 665, "call": "hub.KerasLayer('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 67, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 678, "call": "model_id = 'https://tfhub.dev/google/universal-sentence-encoder/4'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 158, "call": "hub.load('https://tfhub.dev/google/imagenet/resnet_v2_50/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 499, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 383, "call": "hub.load('https://tfhub.dev/tensorflow/deeplabv3/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 212, "call": "model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 424, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 637, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 685, "call": "model = hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 0, "call": "hub.KerasLayer('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 304, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 98, "call": "tf.keras.Sequential([hub.KerasLayer('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4', input_shape=(224,224,3))])"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 357, "call": "model = hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/classification/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 652, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 81, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 482, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', trainable=False)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 114, "call": "hub.load('https://tfhub.dev/google/openimages_v4/classifier/mobilenet_v2_100_224/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 326, "call": "hub.load('https://tfhub.dev/tensorflow/efficientdet/lite2/detection/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 229, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 630, "call": "hub.load('https://tfhub.dev/google/yamnet/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 363, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 448, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 476, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 290, "call": "model_id = 'https://tfhub.dev/google/yamnet/1'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 464, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v3_large_100_224/feature_vector/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 660, "call": "loaded_model = hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 205, "call": "hub.KerasLayer('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 359, "call": "hub.load('https://tfhub.dev/google/openimages_v4/ssd/mobilenet_v2/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 650, "call": "detector = hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 214, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 395, "call": "hub.KerasLayer('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 339, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4'"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 449, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 486, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 580, "call": "Not applicable"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 228, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 32, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 132, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 442, "call": "hub.load('https://tfhub.dev/google/openimages_v4/ssd/mobilenet_v2/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 80, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 434, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 270, "call": "model = hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 638, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 494, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4', input_shape=[224, 224, 3], output_shape=[1280])"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 309, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 386, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 507, "call": "hub.KerasLayer('https://tfhub.dev/google/tf2-preview/mobilenet_v2/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 19, "call": "embed = hub.load('https://tfhub.dev/google/tf2-preview/nnlm-en-dim50/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 253, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 166, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 502, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 239, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 25, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 681, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 415, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 445, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 96, "call": "hub.load('https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 280, "call": "detector = hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 472, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 42, "call": "model_id = 'https://tfhub.dev/google/universal-sentence-encoder/4'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 371, "call": "hub.load('https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 66, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 7, "call": "hub.load('https://tfhub.dev/google/imagenet/mobilenet_v2_feature_vector/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 443, "call": "model = hub.KerasLayer('https://tfhub.dev/google/imagenet/inception_v3/feature_vector/5')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 347, "call": "import tensorflow_hub as hub"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 213, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 161, "call": "hub.load('https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 642, "call": "model = hub.load('https://tfhub.dev/google/imagenet/inception_v3/classification/5')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 109, "call": "hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 407, "call": "hub.load('https://tfhub.dev/google/two-frame-vgg/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 683, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 463, "call": "model_id = 'https://tfhub.dev/google/imagenet/mobilenet_v2_130_224/classification/5'"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 402, "call": "hub.load('https://tfhub.dev/tensorflow/deeplabv3_257_mv_gpu/1')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 345, "call": "model = hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 577, "call": "hub.KerasLayer('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 313, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 50, "call": "hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 671, "call": "hub.KerasLayer('https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 60, "call": "import tensorflow_hub as hub"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 311, "call": "import tensorflow as tf"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 624, "call": "embed = hub.load('https://tfhub.dev/google/universal-sentence-encoder/4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 664, "call": "import tensorflow as tf"}

@@ -1,0 +1,104 @@
+{"id": "item000", "score": 2, "reason": "Lightweight COCO detector identifies objects in photos; matches speed preference."}
+{"id": "item001", "score": 0, "reason": "Detection/lane segmentation model; does not estimate depth."}
+{"id": "item002", "score": 1, "reason": "Right architecture but classification head, not feature-vector output."}
+{"id": "item003", "score": 1, "reason": "Detector identifies objects but request asks for an image classifier."}
+{"id": "item004", "score": 1, "reason": "Classification variant offered where feature vector extractor is needed; usable only indirectly."}
+{"id": "item005", "score": 0, "reason": "Table question answering cannot generate sample FAQ conversations."}
+{"id": "item006", "score": 0, "reason": "Open-domain chatbot cannot answer from a pricing document."}
+{"id": "item007", "score": 2, "reason": "General ImageNet classifier fits generic image classification."}
+{"id": "item008", "score": 1, "reason": "Mobile ImageNet classifier; lacks plant species classes, needs fine-tuning."}
+{"id": "item009", "score": 0, "reason": "Semantic segmentation, not monocular depth estimation."}
+{"id": "item010", "score": 2, "reason": "COCO object detector suits identifying objects in surveillance frames."}
+{"id": "item011", "score": 2, "reason": "Monocular depth estimation model applicable to video frames."}
+{"id": "item012", "score": 2, "reason": "Sentence encoder gives vectors for semantic similarity of headlines."}
+{"id": "item013", "score": 1, "reason": "Chatbot model fits task but open-domain; lacks school-specific knowledge."}
+{"id": "item014", "score": 2, "reason": "MobileNetV2 feature vector model exactly as requested."}
+{"id": "item015", "score": 2, "reason": "ImageNet classifier covers many dog and cat breeds."}
+{"id": "item016", "score": 2, "reason": "English ASR transcribes the spoken command."}
+{"id": "item017", "score": 2, "reason": "MiDaS computes relative depth from a single image."}
+{"id": "item018", "score": 0, "reason": "Text encoder cannot process images."}
+{"id": "item019", "score": 0, "reason": "Chatbot cannot do speaker verification."}
+{"id": "item020", "score": 2, "reason": "Text embedding model converts reviews to numeric vectors."}
+{"id": "item021", "score": 1, "reason": "ImageNet classifier has coarse car types, not car models; needs fine-tuning."}
+{"id": "item022", "score": 2, "reason": "YOLOv5s detects and identifies objects in camera images."}
+{"id": "item023", "score": 2, "reason": "Trained SoccerTwos agent matches the request."}
+{"id": "item024", "score": 0, "reason": "Text-to-video generation, not knowledge-grounded dialogue."}
+{"id": "item025", "score": 2, "reason": "ImageNet classifier covers many zoo animals."}
+{"id": "item026", "score": 1, "reason": "Biomedical NER covers entities only, not relations or question answering."}
+{"id": "item027", "score": 1, "reason": "ASR outputs multilingual phonemes; needs mapping to digits."}
+{"id": "item028", "score": 2, "reason": "Efficient ImageNet classifier usable for product classification."}
+{"id": "item029", "score": 0, "reason": "General-news NER; no medical terms or relation extraction."}
+{"id": "item030", "score": 0, "reason": "Segmentation model, not a feature extractor."}
+{"id": "item031", "score": 2, "reason": "Trained SoccerTwos reinforcement learning agent."}
+{"id": "item032", "score": 0, "reason": "Text encoder cannot classify video actions."}
+{"id": "item033", "score": 2, "reason": "ImageNet classifier includes around 120 dog breeds."}
+{"id": "item034", "score": 2, "reason": "Tabular wine quality classifier from chemical properties."}
+{"id": "item035", "score": 0, "reason": "Face-generating GAN, not clothing recognition or recommendation."}
+{"id": "item036", "score": 0, "reason": "Image classifier cannot do text-to-speech."}
+{"id": "item037", "score": 0, "reason": "Similarity embeddings do not predict entailment/contradiction relations."}
+{"id": "item038", "score": 2, "reason": "ImageNet ResNet-50 classifier suits general image classification."}
+{"id": "item039", "score": 1, "reason": "Plain ResNet-50 classifies ImageNet but gives no accuracy boost requested."}
+{"id": "item040", "score": 0, "reason": "Video frame interpolation, not sentence similarity."}
+{"id": "item041", "score": 0, "reason": "Video frame interpolation, not text semantic similarity."}
+{"id": "item042", "score": 2, "reason": "CoNLL-03 NER extracts persons and locations from news."}
+{"id": "item043", "score": 2, "reason": "OFA networks designed for varied edge-device constraints."}
+{"id": "item044", "score": 1, "reason": "ImageNet classifier lacks garden plant species; needs fine-tuning."}
+{"id": "item045", "score": 1, "reason": "COCO detector finds persons; game imagery is a domain shift."}
+{"id": "item046", "score": 0, "reason": "COCO object detector cannot classify damaged versus undamaged packages."}
+{"id": "item047", "score": 2, "reason": "Efficient ImageNet classifier covers many wildlife animals."}
+{"id": "item048", "score": 0, "reason": "Chinese reading-comprehension model for English tabular question."}
+{"id": "item049", "score": 1, "reason": "Detector knows only few fruits; heavy ResNet-50 backbone for mobile."}
+{"id": "item050", "score": 2, "reason": "GPUNet is optimized for NVIDIA GPU and TensorRT classification."}
+{"id": "item051", "score": 0, "reason": "Titanic survival classifier irrelevant to vacation success features."}
+{"id": "item052", "score": 2, "reason": "X3D classifies video clips into action categories."}
+{"id": "item053", "score": 1, "reason": "Detector finds generic bird class only; cannot classify species."}
+{"id": "item054", "score": 2, "reason": "ImageNet classifier recognizes objects in images."}
+{"id": "item055", "score": 1, "reason": "ImageNet classifier not trained on leaf/plant species; needs fine-tuning."}
+{"id": "item056", "score": 1, "reason": "Detector yields object tags usable for search, but classification requested."}
+{"id": "item057", "score": 0, "reason": "Image captioning model, not punctuation restoration."}
+{"id": "item058", "score": 1, "reason": "ImageNet covers limited bird species; fine-grained model would fit better."}
+{"id": "item059", "score": 2, "reason": "ImageNet MobileNetV2 classifier identifies objects in images."}
+{"id": "item060", "score": 1, "reason": "COCO detector covers only a handful of food classes."}
+{"id": "item061", "score": 0, "reason": "Text chatbot cannot detect emotion from voice audio."}
+{"id": "item062", "score": 2, "reason": "EfficientDet detects and localizes objects in images."}
+{"id": "item063", "score": 0, "reason": "Driving perception detector, not vehicle re-identification."}
+{"id": "item064", "score": 2, "reason": "English ASR transcribes spoken digits; children's voices slight mismatch."}
+{"id": "item065", "score": 0, "reason": "Image inpainting generation, not image captioning."}
+{"id": "item066", "score": 1, "reason": "Detector gives coarse vehicle types, not specific vehicle models."}
+{"id": "item067", "score": 1, "reason": "Text extractive QA; scanned documents need separate OCR step."}
+{"id": "item068", "score": 2, "reason": "Small DistilBERT sentiment classifier suits quick review analysis."}
+{"id": "item069", "score": 0, "reason": "COCO detector has no flower classes; classification requested."}
+{"id": "item070", "score": 1, "reason": "ImageNet classifier lacks adult/offensive classes; needs fine-tuning."}
+{"id": "item071", "score": 2, "reason": "General ImageNet classifier identifies image content."}
+{"id": "item072", "score": 0, "reason": "COCO object detector cannot recognize landmarks."}
+{"id": "item073", "score": 0, "reason": "English-only summarizer cannot summarize Korean text."}
+{"id": "item074", "score": 2, "reason": "Monocular depth estimation applicable to a movie frame."}
+{"id": "item075", "score": 2, "reason": "ResNet-50 classifies images and runs efficiently on GPUs."}
+{"id": "item076", "score": 2, "reason": "Toxic comment classifier matches moderation request."}
+{"id": "item077", "score": 0, "reason": "Bird species classifier cannot identify dog breeds."}
+{"id": "item078", "score": 2, "reason": "MiDaS computes relative depth from single image."}
+{"id": "item079", "score": 2, "reason": "General object detector applicable to paintings, some domain shift."}
+{"id": "item080", "score": 2, "reason": "WSL ResNeXt trained on hashtagged public images; matches request."}
+{"id": "item081", "score": 2, "reason": "SqueezeNet: AlexNet accuracy with far fewer parameters."}
+{"id": "item082", "score": 1, "reason": "Summarizer, but biomedical text domain rather than source code."}
+{"id": "item083", "score": 0, "reason": "Driving-scene detector, not general object category classifier."}
+{"id": "item084", "score": 2, "reason": "General ImageNet classifier for product image categorization."}
+{"id": "item085", "score": 1, "reason": "Fine-grained classifier but birds only; covers narrow subset of pets."}
+{"id": "item086", "score": 2, "reason": "Tacotron 2 text-to-speech generates speech from text."}
+{"id": "item087", "score": 1, "reason": "Semantic segmentation but trained on VOC classes, not Cityscapes."}
+{"id": "item088", "score": 0, "reason": "Dialogue summarizer; neither image generation nor image description."}
+{"id": "item089", "score": 2, "reason": "Universal Sentence Encoder matches described text encoder."}
+{"id": "item090", "score": 2, "reason": "Feature vector model yields compact image representation."}
+{"id": "item091", "score": 0, "reason": "Speech transcription, not speaker verification."}
+{"id": "item092", "score": 2, "reason": "Sentence encoder converts sentences to high-dimensional vectors."}
+{"id": "item093", "score": 2, "reason": "Inception V3 feature vector extractor fits feature extraction request."}
+{"id": "item094", "score": 2, "reason": "Exactly the requested Inception V3 feature vector model."}
+{"id": "item095", "score": 2, "reason": "Document question answering model for scanned documents."}
+{"id": "item096", "score": 1, "reason": "ImageNet classifier, but ResNet-18 is not a high-accuracy choice."}
+{"id": "item097", "score": 2, "reason": "English ASR transcribes command phrases for matching."}
+{"id": "item098", "score": 0, "reason": "English-only sentiment model cannot handle Russian text."}
+{"id": "item099", "score": 1, "reason": "MobileNetV2 but classification head rather than feature vector."}
+{"id": "item100", "score": 2, "reason": "ImageNet ViT classifier covers many animal species."}
+{"id": "item101", "score": 2, "reason": "ImageNet classifier recognizes dogs and cats."}
+{"id": "item102", "score": 2, "reason": "Mobile-friendly detector identifies items in photos."}
+{"id": "item103", "score": 2, "reason": "ImageNet-pretrained classifier as requested."}

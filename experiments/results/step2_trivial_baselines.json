@@ -1,0 +1,53 @@
+[
+ {
+  "hub": "torchhub",
+  "n": 186,
+  "handle_only": {
+   "groups_with_gold": 78,
+   "majority_group_share": 0.032
+  },
+  "primary": {
+   "groups_with_gold": 19,
+   "majority_group_share": 0.645
+  },
+  "domain_only": {
+   "groups_with_gold": 7,
+   "majority_group_share": 0.849
+  },
+  "most_common_single_api_share": 0.032
+ },
+ {
+  "hub": "tensorflowhub",
+  "n": 688,
+  "handle_only": {
+   "groups_with_gold": 48,
+   "majority_group_share": 0.336
+  },
+  "primary": {
+   "groups_with_gold": 8,
+   "majority_group_share": 0.352
+  },
+  "domain_only": {
+   "groups_with_gold": 5,
+   "majority_group_share": 0.618
+  },
+  "most_common_single_api_share": 0.336
+ },
+ {
+  "hub": "huggingface",
+  "n": 834,
+  "handle_only": {
+   "groups_with_gold": 516,
+   "majority_group_share": 0.032
+  },
+  "primary": {
+   "groups_with_gold": 102,
+   "majority_group_share": 0.041
+  },
+  "domain_only": {
+   "groups_with_gold": 37,
+   "majority_group_share": 0.05
+  },
+  "most_common_single_api_share": 0.032
+ }
+]

@@ -1,0 +1,30 @@
+{"id":"s00","score":0,"reason":"Open-domain chatbot cannot recognise children's emotions from video, images or audio."}
+{"id":"s01","score":0,"reason":"Summarization model does not compute article similarity for recommendations."}
+{"id":"s02","score":0,"reason":"Text-only extractive QA model cannot read a document image."}
+{"id":"s03","score":1,"reason":"ViT backbone has no classification head and needs fine-tuning on product categories."}
+{"id":"s04","score":1,"reason":"Open-domain chatbot converses but is not built for appliance-control commands."}
+{"id":"s05","score":0,"reason":"COCO detector only detects a generic dog class and cannot predict breeds."}
+{"id":"s06","score":0,"reason":"Bird-species classifier has no aircraft classes and cannot detect aircraft."}
+{"id":"s07","score":2,"reason":"ImageNet ResNet50 includes about 120 dog breed classes."}
+{"id":"s08","score":2,"reason":"General ImageNet classifier recognises everyday items in photos."}
+{"id":"s09","score":1,"reason":"News summarizer does the right task but is not trained on source code."}
+{"id":"s10","score":2,"reason":"Cityscapes segmentation identifies objects in urban street scenes."}
+{"id":"s11","score":2,"reason":"Speech enhancement model denoises and dereverberates speech as requested."}
+{"id":"s12","score":0,"reason":"Object detector does not estimate depth or distances from a single image."}
+{"id":"s13","score":2,"reason":"Sentence-transformer embeddings support cosine similarity scores between sentences."}
+{"id":"s14","score":0,"reason":"Russian text BERT model cannot classify pet images."}
+{"id":"s15","score":0,"reason":"Image classifier does not localise objects, so it is not object detection."}
+{"id":"s16","score":2,"reason":"Twitter-specific sentiment model fits tweet sentiment analysis exactly."}
+{"id":"s17","score":0,"reason":"Sentence embedding model cannot fill masked words."}
+{"id":"s18","score":1,"reason":"GAN image generator, but trained on celebrity faces and would need retraining on clothing."}
+{"id":"s19","score":2,"reason":"LayoutLM fine-tuned for invoice document question answering fits exactly."}
+{"id":"s20","score":2,"reason":"COCO object detector identifies common objects in park scenes."}
+{"id":"s21","score":1,"reason":"COCO detector covers only a few food classes; grocery items need fine-tuning."}
+{"id":"s22","score":2,"reason":"Silero TTS produces natural-sounding speech from text."}
+{"id":"s23","score":1,"reason":"Gives sentence embeddings, but it is fine-tuned for a narrow answering-machine detection task."}
+{"id":"s24","score":0,"reason":"English generative chatbot, not a multilingual sentence encoder."}
+{"id":"s25","score":1,"reason":"Detector identifies objects, but the request explicitly asks for image classification."}
+{"id":"s26","score":1,"reason":"ImageNet classifier has few food dish classes; needs fine-tuning for menus."}
+{"id":"s27","score":0,"reason":"Summarizer cannot do table question answering over city-year lists."}
+{"id":"s28","score":2,"reason":"English-to-German translation model can translate the question into German."}
+{"id":"s29","score":1,"reason":"ImageNet classifier has limited plant classes; plant identification needs fine-tuning."}

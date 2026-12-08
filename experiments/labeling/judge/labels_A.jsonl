@@ -1,0 +1,378 @@
+{"id": "j0000", "score": 1, "reason": "Semantic segmentation but trained on VOC categories, not cityscape/driving classes."}
+{"id": "j0001", "score": 2, "reason": "Open-domain conversational chatbot model fits chatbot request."}
+{"id": "j0002", "score": 2, "reason": "ImageNet classifier with solid accuracy; suitable general image classification."}
+{"id": "j0003", "score": 2, "reason": "DPT monocular depth estimation matches single-image depth request."}
+{"id": "j0004", "score": 0, "reason": "Image classifier offered for text classification; wrong modality."}
+{"id": "j0005", "score": 1, "reason": "ImageNet classification head rather than feature-vector model; usable for transfer learning but imperfect."}
+{"id": "j0006", "score": 0, "reason": "Document question answering model, not image classification of phone brands."}
+{"id": "j0007", "score": 0, "reason": "Table detector for documents; cannot find objects from text descriptions."}
+{"id": "j0008", "score": 0, "reason": "Summarization model, request needs table question answering."}
+{"id": "j0009", "score": 0, "reason": "Image object detector, not video action classification."}
+{"id": "j0010", "score": 2, "reason": "Tabular regression model trained on tips dataset; exact fit."}
+{"id": "j0011", "score": 0, "reason": "Image classifier cannot generate images."}
+{"id": "j0012", "score": 0, "reason": "Open-domain chatbot, not code summarization."}
+{"id": "j0013", "score": 2, "reason": "Dialogue generation model fits chatbot, though lacks school-specific knowledge."}
+{"id": "j0014", "score": 2, "reason": "Text embedding model converts reviews to vectors."}
+{"id": "j0015", "score": 1, "reason": "Bird-species classifier, narrower than 100 animal species."}
+{"id": "j0016", "score": 1, "reason": "Bird-only fine-grained classifier; narrower than general animals."}
+{"id": "j0017", "score": 0, "reason": "Table question answering does not generate sample conversations."}
+{"id": "j0018", "score": 0, "reason": "English dialogue generator, not multilingual sentence encoder."}
+{"id": "j0019", "score": 0, "reason": "Image classifier, not object detection."}
+{"id": "j0020", "score": 2, "reason": "Lightweight ImageNet classifier suitable for object classification on mobile."}
+{"id": "j0021", "score": 2, "reason": "COCO object detector covers cars and persons."}
+{"id": "j0022", "score": 0, "reason": "Summarization model, not similarity embeddings for recommendation."}
+{"id": "j0023", "score": 0, "reason": "NER tagger, request asks for topic classification of article."}
+{"id": "j0024", "score": 2, "reason": "General ImageNet classifier recognizes objects in images."}
+{"id": "j0025", "score": 2, "reason": "Image feature vector extractor fits dog-breed transfer learning."}
+{"id": "j0026", "score": 1, "reason": "Driving-specific but only drivable-area/lane segmentation, not full cityscape semantic segmentation."}
+{"id": "j0027", "score": 0, "reason": "Text NER model for an image recognition task."}
+{"id": "j0028", "score": 0, "reason": "Image feature extractor for text similarity; wrong modality."}
+{"id": "j0029", "score": 1, "reason": "Object detector rather than classifier; fast and outputs classes but different task."}
+{"id": "j0030", "score": 2, "reason": "ImageNet classifier suitable for general photo categorization."}
+{"id": "j0031", "score": 1, "reason": "General ImageNet classifier; food dishes would need fine-tuning."}
+{"id": "j0032", "score": 1, "reason": "Right task but ResNet18 is low accuracy; misses highest-accuracy preference."}
+{"id": "j0033", "score": 2, "reason": "Sentence embeddings enable article similarity recommendation."}
+{"id": "j0034", "score": 2, "reason": "Image feature vector extractor fits painting feature extraction."}
+{"id": "j0035", "score": 1, "reason": "Feature extractor only; needs classifier head trained to classify."}
+{"id": "j0036", "score": 2, "reason": "ImageNet DenseNet classifier suits general image categorization."}
+{"id": "j0037", "score": 0, "reason": "English chatbot, not multilingual sentence encoder."}
+{"id": "j0038", "score": 1, "reason": "NER with right entity types but English-only model for German text."}
+{"id": "j0039", "score": 2, "reason": "Conversational model provides dialogue ability; appliance control needs extra logic."}
+{"id": "j0040", "score": 0, "reason": "Russian text encoder for image classification; wrong modality."}
+{"id": "j0041", "score": 1, "reason": "Summarization model but trained on news, not code."}
+{"id": "j0042", "score": 1, "reason": "General ImageNet classifier; plant identification would need fine-tuning."}
+{"id": "j0043", "score": 2, "reason": "NNLM text embedding gives review vectors."}
+{"id": "j0044", "score": 2, "reason": "Dialogue model suits conversational assistant."}
+{"id": "j0045", "score": 2, "reason": "Open-domain chatbot fits chatbot request, lacks school-specific knowledge."}
+{"id": "j0046", "score": 0, "reason": "Summarization model, request needs table question answering."}
+{"id": "j0047", "score": 2, "reason": "ImageNet classifier covers many animal categories."}
+{"id": "j0048", "score": 2, "reason": "MiDaS monocular depth estimation from single photo."}
+{"id": "j0049", "score": 2, "reason": "MobileNetV2 ImageNet classifier, fast and general."}
+{"id": "j0050", "score": 2, "reason": "General ImageNet classifier usable for product image classification."}
+{"id": "j0051", "score": 1, "reason": "General ImageNet classifier; food dishes need fine-tuning."}
+{"id": "j0052", "score": 0, "reason": "Text chatbot, not audio keyword spotting."}
+{"id": "j0053", "score": 2, "reason": "General ImageNet classifier for photo categorization."}
+{"id": "j0054", "score": 2, "reason": "ImageNet includes aircraft classes; classifier suits task."}
+{"id": "j0055", "score": 0, "reason": "Summarizer cannot translate English to German."}
+{"id": "j0056", "score": 2, "reason": "Exactly the requested Inception V3 feature vector model."}
+{"id": "j0057", "score": 1, "reason": "Semantic segmentation but VOC classes, not satellite roads/parks/buildings."}
+{"id": "j0058", "score": 0, "reason": "Text-to-speech model, not image generation."}
+{"id": "j0059", "score": 2, "reason": "COCO detector includes several food classes; detects items in images."}
+{"id": "j0060", "score": 2, "reason": "SSD object detector fits detection request."}
+{"id": "j0061", "score": 0, "reason": "Still-image classifier, not video action recognition."}
+{"id": "j0062", "score": 2, "reason": "Dialogue model fits customer chatbot."}
+{"id": "j0063", "score": 2, "reason": "ResNet50 ImageNet classifier covers animals with good accuracy."}
+{"id": "j0064", "score": 1, "reason": "Classifier but ResNet18 lacks high top-1 accuracy requested."}
+{"id": "j0065", "score": 2, "reason": "Text embedding model for product descriptions search."}
+{"id": "j0066", "score": 0, "reason": "Speech recognition, not voice activity detection or summarization."}
+{"id": "j0067", "score": 1, "reason": "Efficient classifier but not spiking/LIF neurons as requested."}
+{"id": "j0068", "score": 2, "reason": "VGG ImageNet classifier recognizes objects."}
+{"id": "j0069", "score": 1, "reason": "Sentence repair T5 may restore missing words but not a fill-mask or clinical model."}
+{"id": "j0070", "score": 2, "reason": "Review sentiment model; star ratings map to positive/neutral/negative."}
+{"id": "j0071", "score": 0, "reason": "Text emotion classifier; children brushing implies non-text input."}
+{"id": "j0072", "score": 1, "reason": "Detector specialised for driving scenes/vehicles, not general park objects."}
+{"id": "j0073", "score": 0, "reason": "English emotion classifier, not multilingual review rating model."}
+{"id": "j0074", "score": 2, "reason": "Pretrained ImageNet classifier for image recognition."}
+{"id": "j0075", "score": 0, "reason": "Text emotion classifier for tabular regression task."}
+{"id": "j0076", "score": 1, "reason": "Feature extractor without classification head; needs fine-tuning for breeds."}
+{"id": "j0077", "score": 1, "reason": "Backbone feature extractor; needs trained head to classify products."}
+{"id": "j0078", "score": 0, "reason": "Summarization model, request is fill-mask."}
+{"id": "j0079", "score": 1, "reason": "Image classifier but only dog-vs-food; far narrower than animal categories."}
+{"id": "j0080", "score": 2, "reason": "Zero-shot CLIP can classify animals into arbitrary categories."}
+{"id": "j0081", "score": 2, "reason": "Pretrained ImageNet DenseNet classifier."}
+{"id": "j0082", "score": 0, "reason": "Table QA model cannot translate to German."}
+{"id": "j0083", "score": 2, "reason": "General object detector applicable to paintings."}
+{"id": "j0084", "score": 1, "reason": "Image classifier but bird-only; far narrower than product categories."}
+{"id": "j0085", "score": 1, "reason": "Image classifier gives one label; identifying multiple objects suggests detection."}
+{"id": "j0086", "score": 1, "reason": "News summarizer but Italian, request is French."}
+{"id": "j0087", "score": 2, "reason": "ImageNet classifier for image classification request."}
+{"id": "j0088", "score": 2, "reason": "Image feature vector extractor matches request."}
+{"id": "j0089", "score": 2, "reason": "High-accuracy WSL ResNeXt ImageNet classifier."}
+{"id": "j0090", "score": 1, "reason": "General ImageNet classifier; architectural elements need fine-tuning."}
+{"id": "j0091", "score": 0, "reason": "Text summarizer cannot process audio or find speech segments."}
+{"id": "j0092", "score": 2, "reason": "Bird species classifier exactly matches."}
+{"id": "j0093", "score": 1, "reason": "Feature extractor needing classification head for food."}
+{"id": "j0094", "score": 2, "reason": "ImageNet classifier covers many wildlife classes."}
+{"id": "j0095", "score": 1, "reason": "Document QA architecture but base checkpoint not fine-tuned for QA."}
+{"id": "j0096", "score": 2, "reason": "Object detector recognizes and labels multiple objects per image."}
+{"id": "j0097", "score": 1, "reason": "General ImageNet classifier; plant species identification needs fine-tuning."}
+{"id": "j0098", "score": 1, "reason": "Segmentation labels reveal content but limited VOC classes; classification/detection fits better."}
+{"id": "j0099", "score": 2, "reason": "Dialogue generation model can produce conversational responses."}
+{"id": "j0100", "score": 1, "reason": "RoBERTa base encoder needs fine-tuning for text classification."}
+{"id": "j0101", "score": 0, "reason": "Object detector, not image feature extractor for similarity."}
+{"id": "j0102", "score": 0, "reason": "Image classifier cannot generate images."}
+{"id": "j0103", "score": 2, "reason": "Conversational model can generate dialogue responses."}
+{"id": "j0104", "score": 2, "reason": "ResNet50 ImageNet classifier works out of the box."}
+{"id": "j0105", "score": 1, "reason": "Sentence encoder as asked, but English-focused, not multilingual."}
+{"id": "j0106", "score": 2, "reason": "MobileNetV2 ImageNet classifier identifies objects."}
+{"id": "j0107", "score": 2, "reason": "General ImageNet classifier for product image classification."}
+{"id": "j0108", "score": 0, "reason": "Audio feature model for text embeddings; wrong modality."}
+{"id": "j0109", "score": 0, "reason": "Bird-species classifier cannot identify plants."}
+{"id": "j0110", "score": 1, "reason": "Detector finds airplanes but request asks for an image classifier."}
+{"id": "j0111", "score": 1, "reason": "Image classifier but bird-only and single-label; narrower than general objects."}
+{"id": "j0112", "score": 2, "reason": "Standard ImageNet classifier with decent accuracy, no tricks."}
+{"id": "j0113", "score": 1, "reason": "General ImageNet classifier; plant species need fine-tuning."}
+{"id": "j0114", "score": 2, "reason": "DenseNet169 ImageNet classifier with good accuracy."}
+{"id": "j0115", "score": 0, "reason": "Object detector, not vehicle re-identification model."}
+{"id": "j0116", "score": 2, "reason": "General ImageNet classifier."}
+{"id": "j0117", "score": 1, "reason": "Right task but not specifically GPU-optimized architecture."}
+{"id": "j0118", "score": 2, "reason": "Efficient ImageNet classifier covering many animals."}
+{"id": "j0119", "score": 0, "reason": "Chatbot does not perform emotion analysis."}
+{"id": "j0120", "score": 1, "reason": "GAN image generator but PGAN checkpoints are faces/high-res, not 64x64 fashion."}
+{"id": "j0121", "score": 2, "reason": "Text embedding model for reviews."}
+{"id": "j0122", "score": 1, "reason": "Classifier fits, but not specifically GPU-optimized."}
+{"id": "j0123", "score": 0, "reason": "Depth estimation, not classification."}
+{"id": "j0124", "score": 0, "reason": "Segmentation model, not depth estimation."}
+{"id": "j0125", "score": 1, "reason": "Image classifier but only distinguishes dog versus food, not food types."}
+{"id": "j0126", "score": 0, "reason": "Text-to-image model for voice conversion; wrong modality."}
+{"id": "j0127", "score": 2, "reason": "GoogLeNet ImageNet classifier for photo categorization."}
+{"id": "j0128", "score": 2, "reason": "Small MobileNetV2 classifier meets size efficiency."}
+{"id": "j0129", "score": 2, "reason": "ImageNet includes many dog breed classes."}
+{"id": "j0130", "score": 2, "reason": "COCO object detector suits park scene objects."}
+{"id": "j0131", "score": 0, "reason": "Segmentation model, not feature vector extractor."}
+{"id": "j0132", "score": 1, "reason": "BART base not fine-tuned for summarization; needs fine-tuning."}
+{"id": "j0133", "score": 2, "reason": "YOLOv5 detects and classifies multiple objects."}
+{"id": "j0134", "score": 2, "reason": "Open-domain chatbot fits chatbot, lacks school-specific knowledge."}
+{"id": "j0135", "score": 1, "reason": "Summarizer trained on PubMed articles, not code."}
+{"id": "j0136", "score": 0, "reason": "Speech-to-text, opposite of requested text-to-speech."}
+{"id": "j0137", "score": 2, "reason": "Silero TTS matches text-to-speech request."}
+{"id": "j0138", "score": 1, "reason": "Classification head rather than feature vector, usable but not ideal."}
+{"id": "j0139", "score": 1, "reason": "English-only chatbot responds to English but offers no French support."}
+{"id": "j0140", "score": 0, "reason": "Text-to-speech, not voice style conversion of existing audio."}
+{"id": "j0141", "score": 0, "reason": "Sentence embedding model cannot fill missing words."}
+{"id": "j0142", "score": 0, "reason": "Depth estimation, not animal classification."}
+{"id": "j0143", "score": 1, "reason": "Referring-expression model but trained on UI screenshots, not natural images."}
+{"id": "j0144", "score": 2, "reason": "ResNet50 ImageNet classifier recognizes items in photos."}
+{"id": "j0145", "score": 0, "reason": "Image object detector for text embedding task."}
+{"id": "j0146", "score": 0, "reason": "Still-image classifier, not video action recognition."}
+{"id": "j0147", "score": 1, "reason": "Bird-only classifier, narrower than animal categories."}
+{"id": "j0148", "score": 1, "reason": "COCO detector gives coarse labels like bird/dog; not species-level classifier."}
+{"id": "j0149", "score": 0, "reason": "Russian text encoder, not a French summarizer."}
+{"id": "j0150", "score": 1, "reason": "Classifier can label products but similarity needs feature vectors/fine-tuning."}
+{"id": "j0151", "score": 2, "reason": "ResNet50 is a solid-accuracy ImageNet classifier, though not the very best."}
+{"id": "j0152", "score": 2, "reason": "COCO object detector includes food classes; detects items in images."}
+{"id": "j0153", "score": 1, "reason": "Bird-only classifier, narrower than general animals."}
+{"id": "j0154", "score": 2, "reason": "YOLOv5 detector recognizes objects in images."}
+{"id": "j0155", "score": 1, "reason": "Object detector rather than image classifier; related but different task."}
+{"id": "j0156", "score": 0, "reason": "Text chatbot, not video classification."}
+{"id": "j0157", "score": 2, "reason": "X3D Kinetics video classifier covers sports actions."}
+{"id": "j0158", "score": 1, "reason": "VQA model for natural images; scanned documents need document QA model."}
+{"id": "j0159", "score": 0, "reason": "Image classifier cannot generate images."}
+{"id": "j0160", "score": 0, "reason": "Video frame interpolation model for text similarity."}
+{"id": "j0161", "score": 2, "reason": "ImageNet classifier covers many animal species."}
+{"id": "j0162", "score": 0, "reason": "Classifier detecting AI-made anime art; cannot generate images."}
+{"id": "j0163", "score": 2, "reason": "ViT ImageNet classifier covers many animal classes."}
+{"id": "j0164", "score": 2, "reason": "ImageNet classifier includes dog breed classes."}
+{"id": "j0165", "score": 1, "reason": "Classification model rather than feature vector extractor."}
+{"id": "j0166", "score": 1, "reason": "Object detector fits, but COCO classes; retail items need fine-tuning."}
+{"id": "j0167", "score": 2, "reason": "ResNeXt50 ImageNet classifier covers animals."}
+{"id": "j0168", "score": 1, "reason": "Single-label classifier; multiple objects per image suits detection better."}
+{"id": "j0169", "score": 1, "reason": "Detector rather than classifier; does not address highest classification accuracy."}
+{"id": "j0170", "score": 2, "reason": "Efficient MobileNetV2 ImageNet classifier covering animals."}
+{"id": "j0171", "score": 0, "reason": "Bird image classifier for text classification."}
+{"id": "j0172", "score": 1, "reason": "General ImageNet classifier; plant identification needs fine-tuning."}
+{"id": "j0173", "score": 0, "reason": "Bird-species classifier cannot identify aircraft."}
+{"id": "j0174", "score": 1, "reason": "Detector rather than classifier, and SSD-ResNet50 heavy for mobile."}
+{"id": "j0175", "score": 2, "reason": "General ImageNet classifier."}
+{"id": "j0176", "score": 1, "reason": "General ImageNet classifier; plant names need fine-tuning."}
+{"id": "j0177", "score": 1, "reason": "Bird-only classifier, much narrower than general object categories."}
+{"id": "j0178", "score": 1, "reason": "Classifier limited to dog-vs-food; too narrow for pet categories."}
+{"id": "j0179", "score": 0, "reason": "ImageNet classification supernet, not re-identification model."}
+{"id": "j0180", "score": 1, "reason": "General ImageNet classifier; food dishes need fine-tuning."}
+{"id": "j0181", "score": 2, "reason": "Stable Diffusion generates cartoon cat images from prompts."}
+{"id": "j0182", "score": 2, "reason": "Open-domain chatbot fits chatbot request."}
+{"id": "j0183", "score": 0, "reason": "Generic COCO detector outputs only 'bird', not species classification."}
+{"id": "j0184", "score": 2, "reason": "Sentence embedding model for similarity scores."}
+{"id": "j0185", "score": 2, "reason": "GhostNet ImageNet classifier usable for product classification."}
+{"id": "j0186", "score": 2, "reason": "General ImageNet classifier for product images."}
+{"id": "j0187", "score": 1, "reason": "Image backbone without classifier head; no Chinese text handling."}
+{"id": "j0188", "score": 2, "reason": "Stable Diffusion text-to-image can produce vintage-style images."}
+{"id": "j0189", "score": 1, "reason": "ImageNet classifier detects cats/dogs but ignores Chinese-language aspect."}
+{"id": "j0190", "score": 0, "reason": "Chatbot, not tabular classification."}
+{"id": "j0191", "score": 2, "reason": "ImageNet classifier recognizes objects in photos."}
+{"id": "j0192", "score": 0, "reason": "Depth estimation, not object classification."}
+{"id": "j0193", "score": 1, "reason": "Video classifier, but Something-Something labels; suspicious activity needs fine-tuning."}
+{"id": "j0194", "score": 2, "reason": "ImageNet classifier covers many animal categories."}
+{"id": "j0195", "score": 1, "reason": "Classifier fits but DenseNet121 not especially lightweight for mobile; landmarks/plants limited."}
+{"id": "j0196", "score": 2, "reason": "Solid general ImageNet classifier, though not the top accuracy."}
+{"id": "j0197", "score": 0, "reason": "Bird-species classifier cannot classify dog breeds."}
+{"id": "j0198", "score": 2, "reason": "Image feature vector model for similarity."}
+{"id": "j0199", "score": 1, "reason": "Right task architecture but tiny random weights; needs training."}
+{"id": "j0200", "score": 0, "reason": "COCO detector cannot name plant species."}
+{"id": "j0201", "score": 2, "reason": "ImageNet ViT classifier includes many electronics classes."}
+{"id": "j0202", "score": 2, "reason": "ImageNet classifier covers animals."}
+{"id": "j0203", "score": 1, "reason": "Classifier, but AlexNet has high error rate against accuracy preference."}
+{"id": "j0204", "score": 1, "reason": "Classifier, but ResNet18 is lower accuracy than requested emphasis."}
+{"id": "j0205", "score": 0, "reason": "Object detector does not estimate depth/distance."}
+{"id": "j0206", "score": 2, "reason": "General ImageNet classifier recognizes items."}
+{"id": "j0207", "score": 2, "reason": "Classifier can assign categories to compare product images."}
+{"id": "j0208", "score": 1, "reason": "Efficient classifier but SqueezeNet sacrifices accuracy."}
+{"id": "j0209", "score": 2, "reason": "ImageNet classifier usable for animal species classification."}
+{"id": "j0210", "score": 2, "reason": "Wav2Vec2 keyword spotting model exactly matches."}
+{"id": "j0211", "score": 2, "reason": "NVIDIA SSD detector identifies objects, GPU-oriented implementation."}
+{"id": "j0212", "score": 2, "reason": "Multilingual zero-shot classifier handles German topic classification."}
+{"id": "j0213", "score": 2, "reason": "General ImageNet classifier."}
+{"id": "j0214", "score": 0, "reason": "Fixed-label image classifier, not text-conditioned object localization."}
+{"id": "j0215", "score": 1, "reason": "Classification model rather than feature extractor; usable but not ideal."}
+{"id": "j0216", "score": 2, "reason": "Stable Diffusion generates images from prompts including vintage style."}
+{"id": "j0217", "score": 1, "reason": "Sentence-transformer, but fine-tuned for a niche answering-machine detection task."}
+{"id": "j0218", "score": 1, "reason": "Driving-domain and efficient, but detection/segmentation rather than image classification."}
+{"id": "j0219", "score": 1, "reason": "COCO detector, not ImageNet classifier as requested."}
+{"id": "j0220", "score": 0, "reason": "Text emotion classifier for tabular prediction."}
+{"id": "j0221", "score": 1, "reason": "Detector fits task type, but COCO classes; shelf items need fine-tuning."}
+{"id": "j0222", "score": 0, "reason": "Semantic segmentation, not depth estimation."}
+{"id": "j0223", "score": 2, "reason": "GPU-optimized NVIDIA SE-ResNeXt ImageNet classifier."}
+{"id": "j0224", "score": 2, "reason": "Sentence embedding model for similarity."}
+{"id": "j0225", "score": 1, "reason": "Classifier labels products, but visual similarity needs feature vectors."}
+{"id": "j0226", "score": 2, "reason": "ImageNet classifier recognizes objects in photos."}
+{"id": "j0227", "score": 2, "reason": "ImageNet includes dog breed classes."}
+{"id": "j0228", "score": 2, "reason": "YOLOv5 detector recognizes items in pictures."}
+{"id": "j0229", "score": 2, "reason": "Compact feature vector extraction matches request."}
+{"id": "j0230", "score": 2, "reason": "Plain ResNet50 offers good top-1 accuracy without tricks."}
+{"id": "j0231", "score": 2, "reason": "X3D Kinetics video action classifier."}
+{"id": "j0232", "score": 2, "reason": "Image feature vector model for dog breed classifier."}
+{"id": "j0233", "score": 2, "reason": "COCO object detector identifies objects in phone photos."}
+{"id": "j0234", "score": 2, "reason": "ImageNet classifier tells what is in photos."}
+{"id": "j0235", "score": 1, "reason": "Classifier covers animals but ResNet18 misses high-accuracy preference."}
+{"id": "j0236", "score": 0, "reason": "Video frame interpolation, not sentence similarity."}
+{"id": "j0237", "score": 2, "reason": "General ImageNet classifier predicts object category."}
+{"id": "j0238", "score": 2, "reason": "Object detector reports what objects are in photos."}
+{"id": "j0239", "score": 0, "reason": "Driving-scene detector/segmenter, not general image classifier."}
+{"id": "j0240", "score": 2, "reason": "ImageNet classifier includes 120 dog breeds."}
+{"id": "j0241", "score": 2, "reason": "ImageNet classifier includes 120 dog breed classes."}
+{"id": "j0242", "score": 1, "reason": "General ImageNet classifier; food dishes need fine-tuning."}
+{"id": "j0243", "score": 2, "reason": "News summarization model fits news summarization."}
+{"id": "j0244", "score": 2, "reason": "Object detector recognizes objects in uploaded photos."}
+{"id": "j0245", "score": 0, "reason": "Image feature extractor; semantic similarity implies text embeddings."}
+{"id": "j0246", "score": 2, "reason": "ImageNet classifier recognizes objects in images."}
+{"id": "j0247", "score": 1, "reason": "General ImageNet classifier; architectural elements need fine-tuning."}
+{"id": "j0248", "score": 2, "reason": "Stable Diffusion generates cartoon cat images from prompts."}
+{"id": "j0249", "score": 2, "reason": "Lightweight ImageNet classifier for general categories."}
+{"id": "j0250", "score": 1, "reason": "General ImageNet classifier with limited bird classes; species app needs fine-tuning."}
+{"id": "j0251", "score": 0, "reason": "Text chatbot for image classification."}
+{"id": "j0252", "score": 0, "reason": "ImageNet classifier, not a re-identification model."}
+{"id": "j0253", "score": 1, "reason": "General ImageNet classifier; plant names need fine-tuning."}
+{"id": "j0254", "score": 0, "reason": "Summarizer, not a conversational or translation model."}
+{"id": "j0255", "score": 2, "reason": "ResNet50 ImageNet classifier balances efficiency and accuracy for animals."}
+{"id": "j0256", "score": 0, "reason": "Text sentence encoder for audio embedding task."}
+{"id": "j0257", "score": 0, "reason": "Russian BERT encoder, not a summarization model."}
+{"id": "j0258", "score": 2, "reason": "Text embedding model for product descriptions."}
+{"id": "j0259", "score": 2, "reason": "Text embeddings allow review similarity comparison."}
+{"id": "j0260", "score": 1, "reason": "Detector gives coarse COCO labels; classification or embeddings fit better."}
+{"id": "j0261", "score": 1, "reason": "News summarizer but Italian-only; international news likely other languages."}
+{"id": "j0262", "score": 0, "reason": "Chatbot for tabular regression."}
+{"id": "j0263", "score": 0, "reason": "Object detector, not architectural style classifier."}
+{"id": "j0264", "score": 2, "reason": "Text embeddings for grouping similar quotes."}
+{"id": "j0265", "score": 2, "reason": "ResNet50 ImageNet classifier as requested."}
+{"id": "j0266", "score": 0, "reason": "Object detector, not image feature extractor for similarity."}
+{"id": "j0267", "score": 1, "reason": "Image classifier but bird-only, narrower than general objects."}
+{"id": "j0268", "score": 2, "reason": "DPT monocular depth estimation."}
+{"id": "j0269", "score": 1, "reason": "Detector identifies objects but request asks for image classification API."}
+{"id": "j0270", "score": 0, "reason": "Speech recognition, not speech enhancement."}
+{"id": "j0271", "score": 0, "reason": "Text encoder for image classification."}
+{"id": "j0272", "score": 2, "reason": "ImageNet classifier covers many animal species."}
+{"id": "j0273", "score": 1, "reason": "Classifier fits, but not specifically GPU-optimized."}
+{"id": "j0274", "score": 0, "reason": "Video classifier, not conversational model."}
+{"id": "j0275", "score": 1, "reason": "Text embedding only; needs classifier trained on email categories."}
+{"id": "j0276", "score": 1, "reason": "Image classifier detects dog only, not cat; ignores Chinese aspect."}
+{"id": "j0277", "score": 1, "reason": "Text-only extractive QA; scanned documents need OCR or document QA model."}
+{"id": "j0278", "score": 0, "reason": "Video frame interpolation for text similarity."}
+{"id": "j0279", "score": 1, "reason": "CLIP zero-shot on street scenes, but specialised for geolocalization, not object identification."}
+{"id": "j0280", "score": 0, "reason": "Summarization model, not sentiment classification."}
+{"id": "j0281", "score": 0, "reason": "Russian BERT encoder, not summarization."}
+{"id": "j0282", "score": 0, "reason": "Driving-camera lane/drivable segmentation, not satellite land-cover segmentation."}
+{"id": "j0283", "score": 2, "reason": "Lightweight MobileNetV2 ImageNet classifier for mobile."}
+{"id": "j0284", "score": 0, "reason": "Bird-species classifier cannot name plants."}
+{"id": "j0285", "score": 1, "reason": "General ImageNet classifier; food classes limited, needs fine-tuning."}
+{"id": "j0286", "score": 2, "reason": "High-accuracy ImageNet classifier."}
+{"id": "j0287", "score": 2, "reason": "GoogLeNet ImageNet classifier."}
+{"id": "j0288", "score": 0, "reason": "Novelty chatbot, not tabular classification."}
+{"id": "j0289", "score": 0, "reason": "COCO detector outputs only 'dog', cannot predict breed."}
+{"id": "j0290", "score": 1, "reason": "General ImageNet classifier; plant identification needs fine-tuning."}
+{"id": "j0291", "score": 2, "reason": "ImageNet classifier covers many animals and birds."}
+{"id": "j0292", "score": 0, "reason": "Image captioning, not text-conditioned object localization."}
+{"id": "j0293", "score": 0, "reason": "Image classifier for sentence similarity."}
+{"id": "j0294", "score": 2, "reason": "Image feature vector extractor matches."}
+{"id": "j0295", "score": 0, "reason": "Dog-vs-food binary classifier cannot give breed."}
+{"id": "j0296", "score": 0, "reason": "NER token classifier, not table question answering."}
+{"id": "j0297", "score": 1, "reason": "General ImageNet classifier; food dishes need fine-tuning."}
+{"id": "j0298", "score": 2, "reason": "ImageNet classifier includes dog breed classes."}
+{"id": "j0299", "score": 2, "reason": "Open-domain chatbot fits chatbot request, lacks school-specific knowledge."}
+{"id": "j0300", "score": 2, "reason": "T5 fine-tuned for news summarization."}
+{"id": "j0301", "score": 2, "reason": "ImageNet classifier includes 120 dog breeds, though AlexNet is weak."}
+{"id": "j0302", "score": 1, "reason": "Feature extractor only; needs classifier to detect boats."}
+{"id": "j0303", "score": 0, "reason": "Dialogue text summarizer, cannot answer questions on document images."}
+{"id": "j0304", "score": 2, "reason": "ImageNet classifier identifies objects in photos."}
+{"id": "j0305", "score": 1, "reason": "General ImageNet classifier; architectural elements need fine-tuning."}
+{"id": "j0306", "score": 0, "reason": "Image classifier for email text classification."}
+{"id": "j0307", "score": 0, "reason": "Text encoder cannot embed pictures."}
+{"id": "j0308", "score": 1, "reason": "General ImageNet classifier; architectural elements need fine-tuning."}
+{"id": "j0309", "score": 2, "reason": "Text embedding represents article as vector."}
+{"id": "j0310", "score": 2, "reason": "Pretrained ImageNet classifier."}
+{"id": "j0311", "score": 0, "reason": "Image captioning model, not punctuation prediction."}
+{"id": "j0312", "score": 2, "reason": "Image feature vector extractor for dog breed features."}
+{"id": "j0313", "score": 2, "reason": "Dialogue model fits customer chatbot."}
+{"id": "j0314", "score": 2, "reason": "Dialogue model provides conversation; appliance control needs extra logic."}
+{"id": "j0315", "score": 1, "reason": "Generates images but requires a conditioning input image; text-to-image fits better."}
+{"id": "j0316", "score": 2, "reason": "Efficient ImageNet classifier with reasonable accuracy covering animals."}
+{"id": "j0317", "score": 2, "reason": "ImageNet classifier recognizes objects."}
+{"id": "j0318", "score": 0, "reason": "Driving-scene detector, not re-identification model."}
+{"id": "j0319", "score": 2, "reason": "Multilingual sentiment classifier can flag negative reviews."}
+{"id": "j0320", "score": 2, "reason": "English-to-German translation model matches."}
+{"id": "j0321", "score": 2, "reason": "ImageNet ViT classifier covers many pet breeds."}
+{"id": "j0322", "score": 2, "reason": "ImageNet classifier includes dog breeds."}
+{"id": "j0323", "score": 0, "reason": "Driving-scene detector/segmenter, not general object classifier."}
+{"id": "j0324", "score": 2, "reason": "ImageNet classifier recognizes objects in images."}
+{"id": "j0325", "score": 2, "reason": "Twitter sentiment model exactly matches tweets sentiment."}
+{"id": "j0326", "score": 0, "reason": "Bird-species classifier cannot predict dog breeds."}
+{"id": "j0327", "score": 2, "reason": "Tacotron2 text-to-speech model."}
+{"id": "j0328", "score": 2, "reason": "SepFormer speech enhancement matches request."}
+{"id": "j0329", "score": 0, "reason": "Sentence correction model, not Korean table QA."}
+{"id": "j0330", "score": 2, "reason": "EfficientDet object detector for paintings content."}
+{"id": "j0331", "score": 0, "reason": "Text-to-speech, not summarization."}
+{"id": "j0332", "score": 0, "reason": "Object detector does not estimate distance/depth."}
+{"id": "j0333", "score": 1, "reason": "General ImageNet classifier; architectural styles need fine-tuning."}
+{"id": "j0334", "score": 2, "reason": "ImageNet classifier recognizes items."}
+{"id": "j0335", "score": 2, "reason": "ImageNet classifier for object types; moderately sized."}
+{"id": "j0336", "score": 2, "reason": "ImageNet classifier recognizes items."}
+{"id": "j0337", "score": 2, "reason": "ImageNet classifier covers many animal species."}
+{"id": "j0338", "score": 0, "reason": "Chatbot cannot generate images."}
+{"id": "j0339", "score": 0, "reason": "Summarization model, not sentiment analysis."}
+{"id": "j0340", "score": 2, "reason": "COCO object detector lists objects in room photo."}
+{"id": "j0341", "score": 2, "reason": "Fast ImageNet classifier usable out of the box."}
+{"id": "j0342", "score": 1, "reason": "Detector finds persons, but COCO-trained; game imagery needs specialised model."}
+{"id": "j0343", "score": 1, "reason": "General ImageNet classifier; brand and luxury level need fine-tuning."}
+{"id": "j0344", "score": 1, "reason": "General ImageNet classifier; architectural styles need fine-tuning."}
+{"id": "j0345", "score": 0, "reason": "Bird-species classifier cannot classify dog breeds."}
+{"id": "j0346", "score": 2, "reason": "Text embedding model converts sentences into semantic vectors."}
+{"id": "j0347", "score": 2, "reason": "ImageNet classifier includes 120 dog breeds."}
+{"id": "j0348", "score": 0, "reason": "Open-domain chatbot, not summarization or question generation."}
+{"id": "j0349", "score": 1, "reason": "General ImageNet classifier; brand and luxury level need fine-tuning."}
+{"id": "j0350", "score": 0, "reason": "Detection only; lacks required drivable-area and lane segmentation."}
+{"id": "j0351", "score": 2, "reason": "COCO detector suits park scene objects."}
+{"id": "j0352", "score": 1, "reason": "General ImageNet classifier with limited bird classes; species app needs fine-tuning."}
+{"id": "j0353", "score": 2, "reason": "Small ImageNet classifier suits size-efficient image classification."}
+{"id": "j0354", "score": 2, "reason": "Object detector recognizes objects in images."}
+{"id": "j0355", "score": 2, "reason": "Open-domain chatbot with knowledge fits conversational assistant."}
+{"id": "j0356", "score": 2, "reason": "ImageNet classifier with decent accuracy and efficiency for animals."}
+{"id": "j0357", "score": 2, "reason": "ImageNet classifier usable out of the box."}
+{"id": "j0358", "score": 1, "reason": "Feature extractor only; needs classifier head to name animals."}
+{"id": "j0359", "score": 1, "reason": "Text-only extractive QA; document image needs OCR or document QA model."}
+{"id": "j0360", "score": 1, "reason": "Detector identifies objects but request asks for image classifier."}
+{"id": "j0361", "score": 1, "reason": "Diarization finds speech segments but does not produce a summary."}
+{"id": "j0362", "score": 2, "reason": "COCO detector includes boat class."}
+{"id": "j0363", "score": 2, "reason": "Open Images detector includes laptop class with bounding boxes."}
+{"id": "j0364", "score": 2, "reason": "Exactly the requested pretrained ResNet50 classifier."}
+{"id": "j0365", "score": 1, "reason": "General ImageNet classifier; plant identification needs fine-tuning."}
+{"id": "j0366", "score": 1, "reason": "General ImageNet classifier; architectural elements need fine-tuning."}
+{"id": "j0367", "score": 1, "reason": "Bird-only classifier, narrower than wildlife animals."}
+{"id": "j0368", "score": 1, "reason": "Segmentation shows content but limited VOC classes; detection fits better."}
+{"id": "j0369", "score": 1, "reason": "Extractive QA could answer, but Chinese model and not table QA."}
+{"id": "j0370", "score": 1, "reason": "Classification head instead of feature-vector model; workable for transfer learning."}
+{"id": "j0371", "score": 1, "reason": "Classification model rather than feature-vector model for custom head."}
+{"id": "j0372", "score": 1, "reason": "Speech recognition can transcribe commands but is not a keyword spotting model."}
+{"id": "j0373", "score": 1, "reason": "General ImageNet classifier; plant identification needs fine-tuning."}
+{"id": "j0374", "score": 2, "reason": "General ImageNet classifier predicts object category."}
+{"id": "j0375", "score": 2, "reason": "ImageNet classifier includes dog breeds."}
+{"id": "j0376", "score": 0, "reason": "Chatbot, not audio enhancement."}
+{"id": "j0377", "score": 2, "reason": "Efficient ImageNet classifier covering animals."}

@@ -1,0 +1,227 @@
+[
+ {
+  "hub": "torchhub",
+  "apis": 94,
+  "groups": 21,
+  "largest": [
+   61,
+   5,
+   3,
+   3,
+   3
+  ],
+  "singletons": 13,
+  "domains": 7,
+  "variant": "primary"
+ },
+ {
+  "hub": "torchhub",
+  "apis": 94,
+  "groups": 31,
+  "largest": [
+   36,
+   8,
+   7,
+   4,
+   4
+  ],
+  "singletons": 20,
+  "domains": 7,
+  "variant": "no_dataset"
+ },
+ {
+  "hub": "torchhub",
+  "apis": 94,
+  "groups": 34,
+  "largest": [
+   36,
+   8,
+   5,
+   4,
+   4
+  ],
+  "singletons": 24,
+  "domains": 7,
+  "variant": "identical_words"
+ },
+ {
+  "hub": "torchhub",
+  "apis": 94,
+  "groups": 94,
+  "largest": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "singletons": 94,
+  "domains": 7,
+  "variant": "handle_only"
+ },
+ {
+  "hub": "torchhub",
+  "apis": 94,
+  "groups": 7,
+  "largest": [
+   77,
+   7,
+   4,
+   3,
+   1
+  ],
+  "singletons": 3,
+  "domains": 7,
+  "variant": "domain_only"
+ },
+ {
+  "hub": "tensorflowhub",
+  "apis": 696,
+  "groups": 10,
+  "largest": [
+   235,
+   205,
+   183,
+   56,
+   8
+  ],
+  "singletons": 2,
+  "domains": 14,
+  "variant": "primary"
+ },
+ {
+  "hub": "tensorflowhub",
+  "apis": 696,
+  "groups": 11,
+  "largest": [
+   235,
+   204,
+   183,
+   56,
+   8
+  ],
+  "singletons": 3,
+  "domains": 14,
+  "variant": "no_dataset"
+ },
+ {
+  "hub": "tensorflowhub",
+  "apis": 696,
+  "groups": 13,
+  "largest": [
+   235,
+   204,
+   182,
+   56,
+   7
+  ],
+  "singletons": 5,
+  "domains": 14,
+  "variant": "identical_words"
+ },
+ {
+  "hub": "tensorflowhub",
+  "apis": 696,
+  "groups": 59,
+  "largest": [
+   221,
+   142,
+   90,
+   44,
+   31
+  ],
+  "singletons": 25,
+  "domains": 14,
+  "variant": "handle_only"
+ },
+ {
+  "hub": "tensorflowhub",
+  "apis": 696,
+  "groups": 7,
+  "largest": [
+   421,
+   205,
+   56,
+   8,
+   3
+  ],
+  "singletons": 1,
+  "domains": 14,
+  "variant": "domain_only"
+ },
+ {
+  "hub": "huggingface",
+  "apis": 936,
+  "groups": 139,
+  "largest": [
+   42,
+   33,
+   31,
+   30,
+   30
+  ],
+  "singletons": 64,
+  "domains": 40,
+  "variant": "primary"
+ },
+ {
+  "hub": "huggingface",
+  "apis": 936,
+  "groups": 190,
+  "largest": [
+   28,
+   28,
+   28,
+   26,
+   26
+  ],
+  "singletons": 84,
+  "domains": 40,
+  "variant": "no_dataset"
+ },
+ {
+  "hub": "huggingface",
+  "apis": 936,
+  "groups": 218,
+  "largest": [
+   28,
+   28,
+   27,
+   26,
+   23
+  ],
+  "singletons": 103,
+  "domains": 40,
+  "variant": "identical_words"
+ },
+ {
+  "hub": "huggingface",
+  "apis": 936,
+  "groups": 923,
+  "largest": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "singletons": 910,
+  "domains": 40,
+  "variant": "handle_only"
+ },
+ {
+  "hub": "huggingface",
+  "apis": 936,
+  "groups": 38,
+  "largest": [
+   57,
+   43,
+   41,
+   33,
+   33
+  ],
+  "singletons": 1,
+  "domains": 40,
+  "variant": "domain_only"
+ }
+]

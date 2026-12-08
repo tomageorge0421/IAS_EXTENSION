@@ -1,0 +1,100 @@
+{"i": 35, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_ssd', pretrained=True)"}
+{"i": 148, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='ultralytics/yolov5', model='yolov5s', pretrained=True)"}
+{"i": 16, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_mobilenetv3_small_100', pretrained=True)"}
+{"i": 67, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='XingangPan/IBN-Net', model='resnet50_ibn_a', pretrained=True)"}
+{"i": 30, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg11_bn', pretrained=True)"}
+{"i": 128, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='snakers4/silero-vad', model='silero_vad', force_reload=True)"}
+{"i": 117, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/Efficient-AI-Backbones', model='snnmlp_b', pretrained=True)"}
+{"i": 122, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_efficientnet_b0', pretrained=True)"}
+{"i": 169, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='intel-isl/MiDaS', model='DPT_Large', pretrained=True)"}
+{"i": 99, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/ResNeSt-mirror', model='resnest50', pretrained=True)"}
+{"i": 54, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='wide_resnet50_2', pretrained=True)"}
+{"i": 24, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='zhanghang1989/ResNeSt', model='resnest101', pretrained=True)"}
+{"i": 126, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='facebookresearch/pytorchvideo', model='slow_r50', pretrained=True)"}
+{"i": 7, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/Pytorch-HarDNet-mirror', model='hardnet68', pretrained=True)"}
+{"i": 101, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/ProxylessNAS-mirror', model='proxylessnas_gpu', pretrained=True)"}
+{"i": 112, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='facebookresearch/pytorch_GAN_zoo:hub', model='DCGAN', pretrained=True, useGPU=use_gpu)"}
+{"i": 158, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='resnet18', pretrained=True)"}
+{"i": 0, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='facebookresearch/pytorchvideo', model='slow_r50', pretrained=True)"}
+{"i": 116, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/Efficient-AI-Backbones', model='snnmlp_s', pretrained=True)"}
+{"i": 70, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/Efficient-AI-Backbones', model='snnmlp_b', pretrained=True)"}
+{"i": 60, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/open-unmix-pytorch-mirror', model='umxhq', pretrained=True)"}
+{"i": 154, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/ghostnet', model='ghostnet_1x', pretrained=True)"}
+{"i": 26, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='resnet34', pretrained=True)"}
+{"i": 83, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='XingangPan/IBN-Net', model='resnext101_ibn_a', pretrained=True)"}
+{"i": 172, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='deeplabv3_resnet101', pretrained=True)"}
+{"i": 5, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/pytorch_GAN_zoo-mirror', model='PGAN', model_name='celebAHQ-512', pretrained=True)"}
+{"i": 6, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/Pytorch-HarDNet-mirror', model='hardnet68ds', pretrained=True)"}
+{"i": 140, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='wide_resnet50_2', pretrained=True)"}
+{"i": 2, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='deeplabv3_resnet50', pretrained=True)"}
+{"i": 176, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/IBN-Net-mirror', model='resnet101_ibn_a', pretrained=True)"}
+{"i": 57, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_resnest50_380x380', pretrained=True)"}
+{"i": 110, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='intel-isl/MiDaS', model='MiDaS_small', pretrained=True)"}
+{"i": 161, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg19', pretrained=True)"}
+{"i": 137, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg11', pretrained=True)"}
+{"i": 58, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_efficientnet_b0', pretrained=True)"}
+{"i": 114, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='zhanghang1989/ResNeSt', model='resnest101', pretrained=True)"}
+{"i": 180, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='resnet34', pretrained=True)"}
+{"i": 144, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_efficientnet_b0', pretrained=True)"}
+{"i": 61, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='snakers4/silero-models', model='silero_tts', pretrained=True)"}
+{"i": 90, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_tacotron2', model_math='fp16')"}
+{"i": 147, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='deeplabv3_resnet101', pretrained=True)"}
+{"i": 151, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_waveglow', pretrained=True)"}
+{"i": 119, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='shufflenet_v2_x1_0', pretrained=True)"}
+{"i": 76, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_resnest50_cutmix', pretrained=True)"}
+{"i": 160, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg11', pretrained=True)"}
+{"i": 108, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='mit-han-lab/once-for-all', model='ofa_supernet_mbv3_w10', pretrained=True)"}
+{"i": 25, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/ProxylessNAS-mirror', model='proxylessnas_cpu', pretrained=True)"}
+{"i": 48, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/ResNeSt-mirror', model='resnest200', pretrained=True)"}
+{"i": 77, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='hustvl/yolop', model='yolop', pretrained=True)"}
+{"i": 181, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/Efficient-AI-Backbones', model='snnmlp_t', pretrained=True)"}
+{"i": 87, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg11', pretrained=True)"}
+{"i": 130, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_resnet50', pretrained=True)"}
+{"i": 164, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_ssd', pretrained=True)"}
+{"i": 131, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='alexnet', pretrained=True)"}
+{"i": 49, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/ProxylessNAS-mirror', model='proxylessnas_gpu', pretrained=True)"}
+{"i": 79, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_resnet50', pretrained=True)"}
+{"i": 37, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_mobilenetv3_small_075', pretrained=True)"}
+{"i": 136, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/Efficient-AI-Backbones', model='snnmlp_s', pretrained=True)"}
+{"i": 173, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='facebookresearch/WSL-Images', model='resnext101_32x8d_wsl', pretrained=True)"}
+{"i": 150, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='alexnet', pretrained=True)"}
+{"i": 65, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_se_resnext101_32x4d', pretrained=True)"}
+{"i": 132, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='fcn_resnet101', pretrained=True)"}
+{"i": 178, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/ProxylessNAS-mirror', model='proxylessnas_mobile', pretrained=True)"}
+{"i": 66, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_waveglow', pretrained=True)"}
+{"i": 51, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='squeezenet1_1', pretrained=True)"}
+{"i": 127, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/hybridnets-mirror', model='hybridnets', pretrained=True)"}
+{"i": 111, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='facebookresearch/WSL-Images', model='resnext101_32x32d_wsl', pretrained=True)"}
+{"i": 4, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='facebookresearch/WSL-Images', model='resnext101_32x8d_wsl', pretrained=True)"}
+{"i": 63, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='deeplabv3_resnet101', pretrained=True)"}
+{"i": 31, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg13', pretrained=True)"}
+{"i": 97, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='XingangPan/IBN-Net', model='resnet101_ibn_a', pretrained=True)"}
+{"i": 104, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/Efficient-AI-Backbones', model='snnmlp_b', pretrained=True)"}
+{"i": 52, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg11', pretrained=True)"}
+{"i": 175, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='densenet169', pretrained=True)"}
+{"i": 134, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/ProxylessNAS-mirror', model='proxylessnas_cpu', pretrained=True)"}
+{"i": 22, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/ghostnet', model='ghostnet_1x', pretrained=True)"}
+{"i": 47, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='zhanghang1989/ResNeSt', model='resnest50', pretrained=True)"}
+{"i": 72, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg11_bn', pretrained=True)"}
+{"i": 91, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_mobilenetv3_small_075', pretrained=True)"}
+{"i": 171, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/silero-models-mirror', model='silero_stt', pretrained=True)"}
+{"i": 88, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='wide_resnet50_2', pretrained=True)"}
+{"i": 96, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='densenet169', pretrained=True)"}
+{"i": 152, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='densenet169', pretrained=True)"}
+{"i": 11, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='huawei-noah/Efficient-AI-Backbones', model='snnmlp_b', pretrained=True)"}
+{"i": 184, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_tacotron2', model_math='fp16')"}
+{"i": 86, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg11_bn', pretrained=True)"}
+{"i": 182, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='wide_resnet101_2', pretrained=True)"}
+{"i": 13, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg13_bn', pretrained=True)"}
+{"i": 20, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='densenet161', pretrained=True)"}
+{"i": 68, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='XingangPan/IBN-Net', model='resnet101_ibn_a', pretrained=True)"}
+{"i": 120, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg19_bn', pretrained=True)"}
+{"i": 102, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='resnet18', pretrained=True)"}
+{"i": 64, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='facebookresearch/pytorch_GAN_zoo:hub', model='DCGAN', pretrained=True, useGPU=use_gpu)"}
+{"i": 3, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='ultralytics/yolov5', model='yolov5s', pretrained=True)"}
+{"i": 62, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='deeplabv3_resnet50', pretrained=True)"}
+{"i": 177, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/ProxylessNAS-mirror', model='proxylessnas_gpu', pretrained=True)"}
+{"i": 40, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/silero-vad-mirror', model='silero_vad', force_reload=True)"}
+{"i": 80, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='densenet121', pretrained=True)"}
+{"i": 143, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_mobilenetv3_small_075', pretrained=True)"}
+{"i": 142, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_resnest50_cutmix', pretrained=True)"}

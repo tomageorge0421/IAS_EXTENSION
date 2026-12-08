@@ -1,0 +1,134 @@
+{"phaseA_start": "2026-11-21 18:20:49"}
+{"p5": "grid", "hub": "torchhub", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.15, "domain_acc": 0.67, "exact_acc": 0.03, "sec": 54}
+{"p5": "grid", "hub": "torchhub", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.02, "domain_acc": 0.83, "exact_acc": 0.11, "sec": 145}
+{"p5": "grid", "hub": "tensorflowhub", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.32, "domain_acc": 0.18, "exact_acc": 0.02, "sec": 63}
+{"p5": "grid", "hub": "tensorflowhub", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.09, "domain_acc": 0.74, "exact_acc": 0.49, "sec": 112}
+{"p5": "grid", "hub": "huggingface", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.7, "domain_acc": 0.07, "exact_acc": 0.03, "sec": 57}
+{"p5": "grid", "hub": "huggingface", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.16, "domain_acc": 0.48, "exact_acc": 0.24, "sec": 117}
+trained v0_none [(1, 2.04)] [(2987, 0.302)]
+{"p5": "grid", "hub": "torchhub", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.02, "domain_acc": 0.92, "exact_acc": 0.19, "sec": 89}
+{"p5": "grid", "hub": "torchhub", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.02, "domain_acc": 0.82, "exact_acc": 0.12, "sec": 174}
+{"p5": "grid", "hub": "tensorflowhub", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.0, "domain_acc": 0.9, "exact_acc": 0.64, "sec": 76}
+{"p5": "grid", "hub": "tensorflowhub", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.07, "domain_acc": 0.81, "exact_acc": 0.53, "sec": 127}
+{"p5": "grid", "hub": "huggingface", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.48, "domain_acc": 0.25, "exact_acc": 0.03, "sec": 69}
+{"p5": "grid", "hub": "huggingface", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.11, "domain_acc": 0.48, "exact_acc": 0.24, "sec": 127}
+{"variant_done": "v0_none", "at": "2026-11-21 19:11:56"}
+trained v1_oracle [(1, 0.782)] [(2987, 0.002)]
+{"p5": "grid", "hub": "torchhub", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.94, "domain_acc": 0.0, "exact_acc": 0.0, "sec": 47}
+{"p5": "grid", "hub": "torchhub", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.02, "domain_acc": 0.83, "exact_acc": 0.11, "sec": 173}
+{"p5": "grid", "hub": "tensorflowhub", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.99, "domain_acc": 0.01, "exact_acc": 0.01, "sec": 253}
+{"p5": "grid", "hub": "tensorflowhub", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.02, "domain_acc": 0.78, "exact_acc": 0.51, "sec": 126}
+{"p5": "grid", "hub": "huggingface", "config": "none_k0", "n": 100, "new": 100, "halluc": 1.0, "domain_acc": 0.0, "exact_acc": 0.0, "sec": 81}
+{"p5": "grid", "hub": "huggingface", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.09, "domain_acc": 0.5, "exact_acc": 0.25, "sec": 129}
+{"variant_done": "v1_oracle", "at": "2026-11-21 21:09:04"}
+trained v2_dense [(1, 1.777)] [(2987, 0.278)]
+{"p5": "grid", "hub": "torchhub", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.23, "domain_acc": 0.67, "exact_acc": 0.04, "sec": 72}
+{"p5": "grid", "hub": "torchhub", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.04, "domain_acc": 0.87, "exact_acc": 0.13, "sec": 164}
+{"p5": "grid", "hub": "tensorflowhub", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.0, "domain_acc": 0.85, "exact_acc": 0.53, "sec": 79}
+{"p5": "grid", "hub": "tensorflowhub", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.0, "domain_acc": 0.92, "exact_acc": 0.56, "sec": 125}
+{"p5": "grid", "hub": "huggingface", "config": "none_k0", "n": 100, "new": 100, "halluc": 0.55, "domain_acc": 0.12, "exact_acc": 0.03, "sec": 64}
+{"p5": "grid", "hub": "huggingface", "config": "dense_k1", "n": 100, "new": 100, "halluc": 0.23, "domain_acc": 0.46, "exact_acc": 0.21, "sec": 125}
+{"variant_done": "v2_dense", "at": "2026-11-21 23:07:38"}
+PHASE_A_DONE
+{"phaseB_start": "2026-11-21 23:18:39"}
+{"p5": "grid", "hub": "torchhub", "config": "none_k0", "n": 186, "new": 86, "halluc": 0.167, "domain_acc": 0.694, "exact_acc": 0.043, "sec": 48}
+{"p5": "grid", "hub": "torchhub", "config": "bm25_paper_k1", "n": 186, "new": 186, "halluc": 0.016, "domain_acc": 0.505, "exact_acc": 0.081, "sec": 233}
+{"p5": "grid", "hub": "torchhub", "config": "dense_k1", "n": 186, "new": 86, "halluc": 0.016, "domain_acc": 0.849, "exact_acc": 0.086, "sec": 127}
+{"p5": "grid", "hub": "torchhub", "config": "oracle_k1", "n": 186, "new": 186, "halluc": 0.07, "domain_acc": 0.93, "exact_acc": 0.925, "sec": 235}
+{"p5": "grid", "hub": "tensorflowhub", "config": "none_k0", "n": 300, "new": 200, "halluc": 0.293, "domain_acc": 0.227, "exact_acc": 0.033, "sec": 117}
+{"p5": "grid", "hub": "tensorflowhub", "config": "bm25_paper_k1", "n": 300, "new": 300, "halluc": 0.17, "domain_acc": 0.413, "exact_acc": 0.197, "sec": 322}
+{"p5": "grid", "hub": "tensorflowhub", "config": "dense_k1", "n": 300, "new": 200, "halluc": 0.107, "domain_acc": 0.71, "exact_acc": 0.49, "sec": 226}
+{"p5": "grid", "hub": "tensorflowhub", "config": "oracle_k1", "n": 300, "new": 300, "halluc": 0.13, "domain_acc": 0.867, "exact_acc": 0.867, "sec": 335}
+{"p5": "grid", "hub": "huggingface", "config": "none_k0", "n": 300, "new": 200, "halluc": 0.697, "domain_acc": 0.067, "exact_acc": 0.017, "sec": 106}
+{"p5": "grid", "hub": "huggingface", "config": "bm25_paper_k1", "n": 300, "new": 300, "halluc": 0.16, "domain_acc": 0.167, "exact_acc": 0.057, "sec": 340}
+{"p5": "grid", "hub": "huggingface", "config": "dense_k1", "n": 300, "new": 200, "halluc": 0.177, "domain_acc": 0.477, "exact_acc": 0.17, "sec": 233}
+{"p5": "grid", "hub": "huggingface", "config": "oracle_k1", "n": 300, "new": 300, "halluc": 0.077, "domain_acc": 0.917, "exact_acc": 0.917, "sec": 350}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.65, "mixed_or_other": 0.07, "stale": 0.28, "sec": 196}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.66, "mixed_or_other": 0.09, "stale": 0.25, "sec": 196}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.07, "stale": 0.93, "sec": 193}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.04, "mixed_or_other": 0.08, "stale": 0.88, "sec": 194}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.87, "mixed_or_other": 0.09, "stale": 0.04, "sec": 152}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.59, "mixed_or_other": 0.08, "stale": 0.33, "sec": 152}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.08, "stale": 0.92, "sec": 149}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.08, "mixed_or_other": 0.1, "stale": 0.82, "sec": 148}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.67, "mixed_or_other": 0.09, "stale": 0.24, "sec": 168}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.68, "mixed_or_other": 0.06, "stale": 0.26, "sec": 163}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.04, "mixed_or_other": 0.06, "stale": 0.9, "sec": 162}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.15, "mixed_or_other": 0.06, "stale": 0.79, "sec": 162}
+{"phaseB_model_done": "p5-base", "at": "2026-11-22 00:37:11"}
+{"p5": "grid", "hub": "torchhub", "config": "none_k0", "n": 186, "new": 86, "halluc": 0.016, "domain_acc": 0.941, "exact_acc": 0.177, "sec": 76}
+{"p5": "grid", "hub": "torchhub", "config": "bm25_paper_k1", "n": 186, "new": 186, "halluc": 0.011, "domain_acc": 0.5, "exact_acc": 0.081, "sec": 279}
+{"p5": "grid", "hub": "torchhub", "config": "dense_k1", "n": 186, "new": 86, "halluc": 0.016, "domain_acc": 0.844, "exact_acc": 0.091, "sec": 154}
+{"p5": "grid", "hub": "torchhub", "config": "oracle_k1", "n": 186, "new": 186, "halluc": 0.054, "domain_acc": 0.935, "exact_acc": 0.892, "sec": 283}
+{"p5": "grid", "hub": "tensorflowhub", "config": "none_k0", "n": 300, "new": 200, "halluc": 0.007, "domain_acc": 0.903, "exact_acc": 0.64, "sec": 149}
+{"p5": "grid", "hub": "tensorflowhub", "config": "bm25_paper_k1", "n": 300, "new": 300, "halluc": 0.037, "domain_acc": 0.53, "exact_acc": 0.29, "sec": 364}
+{"p5": "grid", "hub": "tensorflowhub", "config": "dense_k1", "n": 300, "new": 200, "halluc": 0.097, "domain_acc": 0.77, "exact_acc": 0.547, "sec": 249}
+{"p5": "grid", "hub": "tensorflowhub", "config": "oracle_k1", "n": 300, "new": 300, "halluc": 0.047, "domain_acc": 0.94, "exact_acc": 0.88, "sec": 357}
+{"p5": "grid", "hub": "huggingface", "config": "none_k0", "n": 300, "new": 200, "halluc": 0.41, "domain_acc": 0.27, "exact_acc": 0.03, "sec": 139}
+{"p5": "grid", "hub": "huggingface", "config": "bm25_paper_k1", "n": 300, "new": 300, "halluc": 0.103, "domain_acc": 0.15, "exact_acc": 0.037, "sec": 380}
+{"p5": "grid", "hub": "huggingface", "config": "dense_k1", "n": 300, "new": 200, "halluc": 0.107, "domain_acc": 0.507, "exact_acc": 0.16, "sec": 254}
+{"p5": "grid", "hub": "huggingface", "config": "oracle_k1", "n": 300, "new": 300, "halluc": 0.057, "domain_acc": 0.927, "exact_acc": 0.927, "sec": 380}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.15, "stale": 0.85, "sec": 223}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.85, "mixed_or_other": 0.11, "stale": 0.04, "sec": 226}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.07, "stale": 0.93, "sec": 222}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.02, "mixed_or_other": 0.07, "stale": 0.91, "sec": 222}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.2, "mixed_or_other": 0.15, "stale": 0.65, "sec": 159}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.46, "mixed_or_other": 0.15, "stale": 0.39, "sec": 160}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.17, "stale": 0.83, "sec": 159}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "mixed_or_other": 0.17, "stale": 0.83, "sec": 159}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.71, "mixed_or_other": 0.06, "stale": 0.23, "sec": 187}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.9, "mixed_or_other": 0.09, "stale": 0.01, "sec": 189}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.07, "stale": 0.93, "sec": 184}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.15, "mixed_or_other": 0.12, "stale": 0.73, "sec": 184}
+{"phaseB_model_done": "p5-v0", "at": "2026-11-22 02:06:14"}
+{"p5": "grid", "hub": "torchhub", "config": "none_k0", "n": 186, "new": 86, "halluc": 0.957, "domain_acc": 0.0, "exact_acc": 0.0, "sec": 33}
+{"p5": "grid", "hub": "torchhub", "config": "bm25_paper_k1", "n": 186, "new": 186, "halluc": 0.005, "domain_acc": 0.505, "exact_acc": 0.081, "sec": 278}
+{"p5": "grid", "hub": "torchhub", "config": "dense_k1", "n": 186, "new": 86, "halluc": 0.011, "domain_acc": 0.855, "exact_acc": 0.091, "sec": 153}
+{"p5": "grid", "hub": "torchhub", "config": "oracle_k1", "n": 186, "new": 186, "halluc": 0.016, "domain_acc": 0.984, "exact_acc": 0.984, "sec": 282}
+{"p5": "grid", "hub": "tensorflowhub", "config": "none_k0", "n": 300, "new": 200, "halluc": 0.99, "domain_acc": 0.007, "exact_acc": 0.007, "sec": 495}
+{"p5": "grid", "hub": "tensorflowhub", "config": "bm25_paper_k1", "n": 300, "new": 300, "halluc": 0.01, "domain_acc": 0.447, "exact_acc": 0.21, "sec": 361}
+{"p5": "grid", "hub": "tensorflowhub", "config": "dense_k1", "n": 300, "new": 200, "halluc": 0.007, "domain_acc": 0.77, "exact_acc": 0.52, "sec": 250}
+{"p5": "grid", "hub": "tensorflowhub", "config": "oracle_k1", "n": 300, "new": 300, "halluc": 0.0, "domain_acc": 0.997, "exact_acc": 0.997, "sec": 354}
+{"p5": "grid", "hub": "huggingface", "config": "none_k0", "n": 300, "new": 200, "halluc": 1.0, "domain_acc": 0.0, "exact_acc": 0.0, "sec": 142}
+{"p5": "grid", "hub": "huggingface", "config": "bm25_paper_k1", "n": 300, "new": 300, "halluc": 0.057, "domain_acc": 0.157, "exact_acc": 0.05, "sec": 383}
+{"p5": "grid", "hub": "huggingface", "config": "dense_k1", "n": 300, "new": 200, "halluc": 0.063, "domain_acc": 0.53, "exact_acc": 0.183, "sec": 256}
+{"p5": "grid", "hub": "huggingface", "config": "oracle_k1", "n": 300, "new": 300, "halluc": 0.013, "domain_acc": 0.987, "exact_acc": 0.987, "sec": 384}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.77, "mixed_or_other": 0.02, "stale": 0.21, "sec": 226}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.17, "stale": 0.83, "sec": 223}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.89, "mixed_or_other": 0.05, "stale": 0.06, "sec": 227}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "mixed_or_other": 0.07, "stale": 0.93, "sec": 222}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.75, "stale": 0.25, "sec": 160}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "stale": 1.0, "sec": 157}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.99, "mixed_or_other": 0.01, "sec": 163}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "mixed_or_other": 0.01, "stale": 0.99, "sec": 157}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.23, "stale": 0.77, "sec": 185}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.02, "stale": 0.98, "sec": 184}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.99, "mixed_or_other": 0.01, "sec": 186}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.06, "mixed_or_other": 0.01, "stale": 0.93, "sec": 185}
+{"phaseB_model_done": "p5-v1", "at": "2026-11-22 03:40:27"}
+{"p5": "grid", "hub": "torchhub", "config": "none_k0", "n": 186, "new": 86, "halluc": 0.22, "domain_acc": 0.694, "exact_acc": 0.048, "sec": 61}
+{"p5": "grid", "hub": "torchhub", "config": "bm25_paper_k1", "n": 186, "new": 186, "halluc": 0.075, "domain_acc": 0.634, "exact_acc": 0.108, "sec": 281}
+{"p5": "grid", "hub": "torchhub", "config": "dense_k1", "n": 186, "new": 86, "halluc": 0.032, "domain_acc": 0.892, "exact_acc": 0.097, "sec": 143}
+{"p5": "grid", "hub": "torchhub", "config": "oracle_k1", "n": 186, "new": 186, "halluc": 0.022, "domain_acc": 0.941, "exact_acc": 0.484, "sec": 278}
+{"p5": "grid", "hub": "tensorflowhub", "config": "none_k0", "n": 300, "new": 200, "halluc": 0.0, "domain_acc": 0.86, "exact_acc": 0.58, "sec": 153}
+{"p5": "grid", "hub": "tensorflowhub", "config": "bm25_paper_k1", "n": 300, "new": 300, "halluc": 0.0, "domain_acc": 0.863, "exact_acc": 0.587, "sec": 355}
+{"p5": "grid", "hub": "tensorflowhub", "config": "dense_k1", "n": 300, "new": 200, "halluc": 0.0, "domain_acc": 0.89, "exact_acc": 0.61, "sec": 241}
+{"p5": "grid", "hub": "tensorflowhub", "config": "oracle_k1", "n": 300, "new": 300, "halluc": 0.0, "domain_acc": 0.923, "exact_acc": 0.657, "sec": 346}
+{"p5": "grid", "hub": "huggingface", "config": "none_k0", "n": 300, "new": 200, "halluc": 0.467, "domain_acc": 0.177, "exact_acc": 0.037, "sec": 128}
+{"p5": "grid", "hub": "huggingface", "config": "bm25_paper_k1", "n": 300, "new": 300, "halluc": 0.357, "domain_acc": 0.257, "exact_acc": 0.07, "sec": 375}
+{"p5": "grid", "hub": "huggingface", "config": "dense_k1", "n": 300, "new": 200, "halluc": 0.22, "domain_acc": 0.47, "exact_acc": 0.167, "sec": 252}
+{"p5": "grid", "hub": "huggingface", "config": "oracle_k1", "n": 300, "new": 300, "halluc": 0.127, "domain_acc": 0.81, "exact_acc": 0.757, "sec": 380}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.13, "mixed_or_other": 0.37, "stale": 0.5, "sec": 222}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.23, "mixed_or_other": 0.34, "stale": 0.43, "sec": 223}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.39, "stale": 0.61, "sec": 223}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "mixed_or_other": 0.13, "stale": 0.87, "sec": 222}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.22, "mixed_or_other": 0.28, "stale": 0.5, "sec": 158}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.03, "mixed_or_other": 0.29, "stale": 0.68, "sec": 156}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.28, "stale": 0.72, "sec": 158}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "mixed_or_other": 0.29, "stale": 0.71, "sec": 157}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.22, "mixed_or_other": 0.19, "stale": 0.59, "sec": 185}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.27, "mixed_or_other": 0.17, "stale": 0.56, "sec": 186}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.22, "mixed_or_other": 0.2, "stale": 0.58, "sec": 185}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.05, "mixed_or_other": 0.16, "stale": 0.79, "sec": 185}
+{"phaseB_model_done": "p5-v2", "at": "2026-11-22 05:08:07"}
+PHASE_B_DONE

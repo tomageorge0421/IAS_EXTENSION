@@ -1,0 +1,300 @@
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 475, "call": "diffusers.Pipeline.from_pretrained(\"CompVis/stable-diffusion-v1-4\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 517, "call": "pipeline('summarization')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 46, "call": "pipeline('table_question_answering').from_pretrained('google/tapas-base-finetuned-table-question-answering')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 308, "call": "pipeline('translation_en_to_de')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 630, "call": "pipeline('text-classification', model='distilbert-base-uncased')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 594, "call": "from_pretrained('Helsinki-NLP/opus-mt-en-es')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 498, "call": "AutoModelForSequenceClassification.from_pretrained(\"distilbert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 371, "call": "diffusers.Pipeline.from_pretrained(\"CompVis/stable-diffusion-v1-4\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 584, "call": "pipeline('ner', model='dbmdz/bert-large-cased-finetuned-conll03-english')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 445, "call": "SoccerTwosAgent.from_pretrained('huggingface/SoccerTwosAgent')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 720, "call": "pipeline('text-classification', model='distilbert-base-uncased-finetuned-sst-2-english')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 266, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 619, "call": "AutoModelForSpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-xls-r-300m\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 162, "call": "from transformers import pipeline; pipeline(\"automatic-speech-recognition\", model=\"facebook/wav2vec2-base-960h\").to(\"cuda\")(\"audio_clip.wav\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 346, "call": "pipelines(\"text2image\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 168, "call": "pipeline('decision-transformer', model='facebook/decision-transformer-gpt2-medium')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 115, "call": "pip install diffusers transformers"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 763, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 299, "call": "pipeline('summarization').to('cuda')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 658, "call": "from_pretrained('Intel/dpt-large')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 869, "call": "print(\"Caffeine levels in coffee depend on the type and preparation method.\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 746, "call": "from transformers import AutoModelForObjectDetection, AutoImageProcessor"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 177, "call": "Pipeline('text2video', model='dandelin/stable-diffusion-v1-4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 378, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 119, "call": "pipeline('image-classification', model='google/imagenet-resnet-152')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 83, "call": "pipeline('text-classification', model='bert-base-uncased')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 847, "call": "from transformers import pipeline; pipeline(\"object-detection\", model=\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 402, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 578, "call": "from transformers import pipeline pipeline(\"ner\", model=\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 687, "call": "pipelines(\"sentiment-analysis\").from_pretrained(\"distilbert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 121, "call": "from transformers import VisionEncoderDecoderModel, ViTFeatureExtractor"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 433, "call": "SpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 532, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 386, "call": "print([year for year, city in zip(table['year'], table['city']) if city == 'Beijing'][0])"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 755, "call": "pipeline('image-to-image', model='CompVis/stable-diffusion-v1-4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 787, "call": "pipeline('summarization').run(\"Videos that say approved vaccines are dangerous and cause autism, cancer or infertility are among those that will be taken down, the company said. The policy includes the termination of accounts of anti-vaccine influencers. Tech giants have been criticised for not doing more to counter false health information on their sites. In July, US President Joe Biden said social media platforms were largely responsible for people's scepticism in getting vaccinated by spreading misinformation, and appealed for them to address the issue. YouTube, which is owned by Google, said 130,000 videos were removed from its platform since last year, when it implemented a ban on content spreading misinformation about Covid vaccines. In a blog post, the company said it had seen false claims about Covid jabs spill over"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 245, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 679, "call": "import pandas as pd; df = pd.read_csv('olympic_games.csv'); beijing_year = df.loc[df['host_city'] == 'Beijing', 'year'].iloc[0]"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 897, "call": "SpeechRecognition.recognize_google(audio)"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 546, "call": "HubertForSequenceClassification.from_pretrained(\"facebook/hubert-large-ll60k\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 645, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 309, "call": "Transformers.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 70, "call": "transformers.AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 674, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 17, "call": "`pipeline(\"depth-estimation\")`"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 113, "call": "segment_anything_from_pretrained()"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 489, "call": "pipeline('sentiment-analysis', model='distilbert-base-uncased-finetuned-sst-2-english')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 828, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 771, "call": "pip install transformers sentencepiece"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 1, "call": "BioBertForSequenceClassification.from_pretrained('dmis-lab/biobert-base-cased-v1.1-clinical')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 756, "call": "Pipeline.from_pretrained(\"CompVis/stable-diffusion-v1-4\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 607, "call": "pipeline('text-generation', model='distilgpt2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 405, "call": "\"ActionAdventure-Storyline\""}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 292, "call": "No pretrained model or Hugging Face Hub call is suitable for this task. You need to calculate the total revenue for last week based on your sales data and compare it to your target revenue."}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 397, "call": "from transformers import pipeline; pipeline(\"text-classification\", model=\"distilbert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 71, "call": "tts = TextToSpeech.from_pretrained(\"espnet/espnet-tts-jp\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 227, "call": "pipeline('summarization', model='gogamza/kobart-summarization')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 700, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 270, "call": "pipeline('question-answering', model='distilbert-base-cased-distilled-squad')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 287, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 172, "call": "pipeline('sentiment-analysis', model='sberbank-ai/ruBERTa-base-nli-stsb-mean-tokens')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 669, "call": "pipeline('image-classification', model='huggingface/efficientnet-b2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 553, "call": "AutoModelForTokenClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 110, "call": "pipeline('object-detection')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 97, "call": "AutoModelForVision2Seq.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 391, "call": "pipeline('question-answering', model='bert-large-covidqa')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 624, "call": "SpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 600, "call": "AutoModelForTextGeneration.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 129, "call": "I'm sorry, but I can't assist with that request."}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 369, "call": "Pipeline.from_pretrained(\"CompVis/stable-diffusion-v1-4\")(\"A head full of roses\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 678, "call": "from transformers import pipeline; pipeline(\"ner\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 359, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 146, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 673, "call": "from transformers import BertTokenizer, BertForTokenClassification"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 404, "call": "from transformers import AutoModelForCausalLM, AutoTokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 666, "call": "AutoModelForSequenceClassification.from_pretrained(\"mobile_brands_luxury_level\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 243, "call": "SpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 747, "call": "AutoModelForSegmentation.from_pretrained('Deepseek/deepseek-camera')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 822, "call": "pipeline('translation', model='Helsinki-NLP/opus-mt-en-id')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 731, "call": "from transformers import pipeline pipeline(\"image-to-text\", model=\"Salesforce/blip-image-captioning-large\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 354, "call": "pipeline('question-answering')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 550, "call": "TesseractOCR('jpn')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 835, "call": "DepthEstimator.from_pretrained(\"Intel/depth-estimation\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 740, "call": "from transformers import AutoModelForImageClassification, AutoImageProcessor"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 907, "call": "AutoModelForSequenceClassification.from_pretrained('distilbert-base-uncased')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 387, "call": "pipeline('table-question-answering', model='kakaobrain/kobert-qna')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 708, "call": "AutoModelForCTC.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 290, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-multilingual-cased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 358, "call": "from transformers import AutoModelForImageClassification, AutoProcessor"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 218, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 223, "call": "pipeline('conversational')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 221, "call": "def summarize_russian_text(text):"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 38, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 757, "call": "DiffusionPipeline.from_pretrained(\"myunus1/diffmodels_galaxies_scratchbook\").generate_images(prompt=\"cute butterflies\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 857, "call": "pipeline('image-classification', model='google/vit-base-patch16-224')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 583, "call": "from transformers import pipeline; pipeline(\"ner\", model=\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 78, "call": "from transformers import pipeline pipeline(\"speech-to-speech\", model=\"facebook/wav2vec2-large-xlsr-53-hokkien\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 107, "call": "from transformers import pipeline; pipeline(\"image-classification\", model=\"google/imagenet-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 152, "call": "SpeechSynthesisUtterance(\"Hello world!\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 180, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 44, "call": "pipeline('text2text-generation', model='t5-base')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 833, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 820, "call": "pipeline('squad', model='deepseek/soccer-twos-ai')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 481, "call": "`AutoModelForVideoClassification.from_pretrained(\"facebook/xlm-roberta-base\")`"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 649, "call": "from transformers import AutoModelForSequenceClassification, AutoTokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 338, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 646, "call": "pipelines('object-detection').from_pretrained('facebook/detr-resnet-50')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 284, "call": "from huggingface_hub import pipeline pipeline(\"image-classification\", model=\"hustvl/oicr-large\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 261, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 733, "call": "pipeline('text-classification', model='bert-base-uncased')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 516, "call": "pipeline('text2text-generation', model='t5-base')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 715, "call": "SpeechRecognition.Recognizer()"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 335, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 556, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 605, "call": "pip install transformers && python -c \"from transformers import pipeline; pipeline('text-generation', model='gpt2').generate(['happy'], max_length=50, num_return_sequences=5)\""}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 438, "call": "from transformers import AutoModelForSequenceClassification, AutoTokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 99, "call": "from transformers import AutoModelForQuestionAnswering, AutoTokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 396, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 790, "call": "AutoModelForConversationalGeneration.from_pretrained(\"microsoft/DialoGPT-medium\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 137, "call": "pipeline('summarization')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 597, "call": "from googletrans import Translator; Translator().translate(\"Lo siento, pero no puedo ir a la reuni\u00f3n debido a una emergencia personal. Avisar\u00e9 al equipo y nos pondremos en contacto para reprogramar la reuni\u00f3n.\", src='es', dest='en')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 811, "call": "pip install transformers librosa"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 407, "call": "pipeline('summarization')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 224, "call": "pipeline('conversational', model='facebook/blenderbot-400M-distilled')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 291, "call": "AutoModelForSequenceClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 20, "call": "AutoModelForVision2Seq.from_pretrained(\"microsoft/detr-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 324, "call": "from transformers import AutoModelForTextToSpeech, AutoTokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 138, "call": "from transformers import pipeline pipeline(\"summarization\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 268, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 460, "call": "from transformers import DepthEstimationPipeline; pipeline('depth-estimation')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 202, "call": "pipeline('image-classification')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 821, "call": "StableLM.from_pretrained(\"gpt-neo-2.7B\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 523, "call": "from transformers import AutoModelForSequenceClassification, AutoTokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 856, "call": "VideoClassificationPipeline.from_pretrained(\"facebook/video-classification-base\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 868, "call": "from_pretrained('dbmdz/bert-large-cased-french-squad')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 176, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 267, "call": "`from transformers import pipeline`"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 52, "call": "AutoModelForTokenClassification.from_pretrained(\"bert-base-multilingual-cased-finetuned-xnli\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 706, "call": "`TTS(gender=\"female\", language=\"en-US\").generate(\"Your message here.\")`"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 660, "call": "Pipeline('image-generation', model='CompVis/stable-diffusion-v1-4').generate(prompt='realistic-looking church')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 875, "call": "pipeline('sentiment-analysis', model='nlptown/bert-base-multilingual-sentiment')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 31, "call": "from transformers import AutoModelForImageClassification, AutoImageProcessor; model = AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224-in21k\"); processor = AutoImageProcessor.from_pretrained(\"google/vit-base-patch16-224-in21k\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 823, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 795, "call": "from transformers import pipeline; pipeline(\"summarization\")(\"My diary entry for today...\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 801, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 141, "call": "pipeline('conversational', model='microsoft/DialoGPT-large')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 779, "call": "\"technical support\""}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 807, "call": "AutomaticSpeechRecognition().recognize_google(audio_file_path)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 459, "call": "`pip install mmdet`"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 762, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k', feature_extractor='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 42, "call": "from transformers import pipeline pipeline(\"ner\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 26, "call": "pipe = pipeline('image-to-image', model='CompVis/stable-diffusion-v1-4', torch_dtype=torch.float16).to('cuda')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 232, "call": "pipelines('text-to-speech')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 219, "call": "from transformers import pipeline pipeline(\"summarization\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 145, "call": "\"Finden Sie mir die besten Parks in M\u00fcnchen.\""}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 586, "call": "transformers.AutoModelForTableQuestionAnswering.from_pretrained(\"google/tapas-base\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 255, "call": "pipeline('sentiment-analysis', model='skt/kogpt2-base-hate-speech')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 69, "call": "pip install sentence-transformers"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 27, "call": "StableDiffusionPipeline.from_pretrained(\"CompVis/stable-diffusion-v1-4\").text2image(prompt=\"cute butterfly\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 670, "call": "pipeline('sentiment-analysis', model='bert-base-spanish-uncased')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 522, "call": "AutoModelForTokenClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 814, "call": "pipeline('text-classification', model='distilbert-base-uncased-finetuned-sst-2-english')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 789, "call": "pipeline('conversational')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 79, "call": "SpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 269, "call": "pipeline('information-extraction', model='maltego/ner-insurance-invoice')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 81, "call": "AutomaticSpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 826, "call": "DreamBooth.from_pretrained(\"CompVis/stable-diffusion-v1-4\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 428, "call": "SpeechT5.from_pretrained(\"microsoft/SpeechT5_tts_en_zh\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 535, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 213, "call": "from transformers import AutoModelForSequenceClassification, AutoTokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 716, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 618, "call": "`SpeechSynthesizer.from_pretrained(\"microsoft/dialo-gpt-medium\")`"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 573, "call": "pipeline('image-classification', model='zhanghang007/ResNet101_finetuned_animals')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 45, "call": "To aggregate sales data for a specific product from a weekly sales table, you would typically use SQL to sum up the sales figures for that product. Here's an example SQL query to achieve this:"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 709, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 735, "call": "AutoModelForSceneUnderstanding.from_pretrained('facebook/detr-resnet-101')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 237, "call": "`from transformers import pipeline; pipeline(\"voice-separation\")`"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 737, "call": "from transformers import pipeline; pipeline(\"image-classification\", model=\"google/vit-base-patch16-224-in21k\").to(\"cuda\")(\"eye.jpg\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 447, "call": "transformers.AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 576, "call": "AutoModelForSequenceClassification.from_pretrained(\"distilbert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 201, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 817, "call": "pipeline('text-classification', model='dbmdz/bert-large-cola')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 66, "call": "pipeline('text2text-generation', model='Salesforce/codegen-350M-mono')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 190, "call": "pipeline('object-detection', model='facebook/detr-resnet-50')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 193, "call": "from transformers import DetrForObjectDetection, DetrImageProcessor"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 419, "call": "TTSModel.from_pretrained(\"microsoft/hindi-tts-manidhar\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 654, "call": "from transformers import SegformerForSemanticSegmentation, SegformerImageProcessor"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 883, "call": "pipeline('conversational')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 139, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 545, "call": "pipeline('ner', model='dbmdz/biomedical-ner')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 207, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 16, "call": "from transformers import DepthEstimationPipeline; pipeline(\"depth-estimation\", model=\"Intel/depth-estimation-model\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 577, "call": "from transformers import AutoModelForQuestionAnswering, AutoTokenizer pipeline(\"question-answering\", model=\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 504, "call": "pipeline('summarization', model='t5-small', tokenizer='t5-small')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 831, "call": "pipeline('image2text', model='xlm-roberta-base', tokenizer='xlm-roberta-base')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 380, "call": "from transformers import pipeline; pipeline(\"sentiment-analysis\", model=\"cardiffnlp/twitter-roberta-base-sentiment\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 766, "call": "pipeline('sentiment-analysis')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 478, "call": "AutoModelForSequenceClassification.from_pretrained(\"distilbert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 825, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 184, "call": "from transformers import pipeline pipeline(\"document-analysis\", task=\"invoice-analysis\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 14, "call": "from_pretrained('facebook/bart-large-cnn')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 563, "call": "from transformers import pipeline; pipeline(\"object-detection\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 95, "call": "AutoModelForImageCaptioning.from_pretrained(\"nlpconnect/vit-gpt2-image-captioning\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 759, "call": "pipeline('video-classification', model='facebook/sports1m-classifier')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 744, "call": "from transformers import pipeline; pipeline(\"object-detection\", model=\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 343, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 157, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 288, "call": "from PIL import Image; import requests; import datetime; from transformers import pipeline; classifier = pipeline(\"image-classification\"); image_url = \"https://example.com/chinese-historical-site.jpg\"; response = requests.get(image_url); image = Image.open(BytesIO(response.content)); result = classifier(image); if result[0]['label'] == 'Good Time to Visit': print(\"Yes, it's a good time to visit the site.\"); else: print(\"Not a good time to visit the site.\");"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 589, "call": "None"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 431, "call": "pipeline('audio-classification', model='tuna/indonesian-speech-emotion-recognition')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 810, "call": "pipeline('sentiment-analysis')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 881, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 154, "call": "pip install gTTS"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 877, "call": "fruits = ['apple', 'banana', 'cherry']"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 667, "call": "AutoModelForImageClassification.from_pretrained('huggingface/clip-vit-base-patch32')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 510, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-base\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 782, "call": "from googletrans import Translator; Translator().translate('The company has just received a document written in French, and they need it translated into English.', src='fr', dest='en')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 849, "call": "from transformers import YOLOv5s"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 228, "call": "pipeline('translation_en_to_fr')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 406, "call": "print(pipeline(\"translation\", model=\"t5-small\")(\"Je t'aime.\"))"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 191, "call": "transformers.AutoModelForTableExtraction.from_pretrained(\"google/table-transformer\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 657, "call": "torch.hub.load('ultralytics/yolov5', 'yolov5s')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 271, "call": "from transformers import pipeline; pipeline(\"document-question-answering\", model=\"deepseek/text-detection-classification\", revision=\"main\").question_answer(image_url=\"https://example.com/document_invoice.jpg\", question=\"What is the total amount due?\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 836, "call": "pipeline('depth-estimation', model='Intel/dpt-large')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 468, "call": "pipeline('image-classification', model='hustvl/yolos')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 648, "call": "DepthEstimator.from_pretrained(\"Intel/depth-estimation\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 37, "call": "from transformers import pipeline; pipeline(\"sentiment-analysis\", model=\"distilbert-base-uncased-finetuned-sst-2-english\")(\"\u00a1Esto es maravilloso! Me encanta.\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 494, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-german\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 515, "call": "Pipeline('text-generation', model='gpt2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 53, "call": "pipeline('translation', model='Helsinki-NLP/opus-mt-en-fr')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 197, "call": "model.generate_images(character_prompts)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 551, "call": "pipeline('feature-extraction', model='distilbert-base-multilingual-cased')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 72, "call": "SpeechRecognition.recognize_google(audio_file, language='en-US')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 903, "call": "SpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 189, "call": "pipeline('object-detection')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 552, "call": "AutoModelForImageClassification.from_pretrained('google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 761, "call": "from transformers import AutoModelForVideoClassification, AutoProcessor"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 0, "call": "from transformers import AutoModelForSequenceClassification, AutoTokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 783, "call": "pipeline('translation_ru_en')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 608, "call": "from_pretrained('bert-base-uncased')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 844, "call": "from transformers import OwlViTForObjectDetection"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 186, "call": "from transformers import M2M100ForConditionalGeneration, M2M100Tokenizer"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 902, "call": "from transformers import AutoModelForSequenceClassification, AutoTokenizer"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 282, "call": "Pipeline.from_pretrained(\"CompVis/stable-diffusion-v1-4\").text_to_image(prompt=\"African insect in a natural habitat\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 29, "call": "pipeline('video-classification')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 900, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 506, "call": "pipeline('summarization', model='t5-small')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 538, "call": "AutoModelForSequenceClassification.from_pretrained(\"anton-l/bert-base-russian-sentiment\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 699, "call": "from googletrans import Translator; Translator().translate(\"\u0906\u092a\u0915\u0940 \u092a\u094d\u0930\u0947\u091c\u093c\u091f\u0947\u0936\u0928 \u0915\u093e \u0906\u0927\u093e\u0930 \u0905\u091a\u094d\u091b\u093e \u0925\u093e, \u0932\u0947\u0915\u093f\u0928 \u0921\u0947\u091f\u093e \u0935\u093f\u0936\u094d\u0932\u0947\u0937\u0923 \u092a\u0930 \u0927\u094d\u092f\u093e\u0928 \u0926\u0947\u0928\u093e \u091a\u093e\u0939\u093f\u090f\u0964\", src='hi', dest='fr').text"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 499, "call": "AutoModelForSequenceToSequenceLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 251, "call": "pipeline('text-classification', model='dbmdz/bert-large-cola')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 114, "call": "from transformers import VisionEncoderDecoderModel, ViTFeatureExtractor"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 331, "call": "pipeline('anomaly-detection', model='google/flan-t5-base')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 656, "call": "pipeline('image-segmentation', model='hustvl/segment-anything')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 802, "call": "sentence_transformers.SentenceTransformer.from_pretrained(\"all-MiniLM-L6-v2\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 48, "call": "LegalContract.from_pretrained(\"huggingface/real-estate-partnership-contract-template\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 611, "call": "from transformers import TTSProcessor, TTSModel"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 451, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224-in21k\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 74, "call": "SpeechRecognition.recognize_sphinx()"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 8, "call": "VideoLlama.from_pretrained(\"meta/video-llama\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 238, "call": "from transformers import Wav2Vec2ForSpeechRecognition, Wav2Vec2Processor"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 582, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 413, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 253, "call": "pipeline('summarization')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 620, "call": "pipelines('speaker-diarization', model='pyannote/speaker-diarization')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 776, "call": "pipeline('question-answering', model='facebook/bart-large-covid')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 127, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 588, "call": "pipeline('question-answering', model='deepseek/deberta-v3-large-qquad')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 652, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 467, "call": "pip install transformers"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 718, "call": "AutoModelForSequenceClassification.from_pretrained(\"nlptown/bert-base-multilingual-uncased-sentiment\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 874, "call": "news"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 409, "call": "pipeline('text-generation', model='gpt2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 315, "call": "pipeline('feature-extraction', model='bert-base-uncased')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 374, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 56, "call": "Pipeline.from_pretrained(\"t5-small\", task=\"summarization\").generate(\"Apple reported Q1 2022 earnings of $123.9 billion, up 11% from Q1 2021. Revenue and profit exceeded expectations, driven by iPhone, iPad, and Mac sales. CEO Tim Cook attributed the success to the iPhone 13 launch and vertically integrated operations. Supply chain disruptions may impact future growth.\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 886, "call": "pipeline('text2text-generation', model='t5-large')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 67, "call": "from transformers import AutoModelForTokenClassification, AutoTokenizer pipeline(\"token-classification\", model=\"dbmdz/bert-large-japanese-named-entity-recognition\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 372, "call": "Pipeline('image-generation', model='CompVis/stable-diffusion-v1-4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 764, "call": "pipeline('sentiment-analysis', model='distilbert-base-uncased-finetuned-sst-2-english')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 876, "call": "from transformers import MarianMTModel, MarianTokenizer"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 537, "call": "SpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 181, "call": "pipeline('question-answering', model='facebook/bart-large-cnn')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 887, "call": "\"Ich habe einen Termin morgen morgen.\""}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 421, "call": "SpeechSynthesisUtils.tts(text=\"\u3053\u3093\u306b\u3061\u306f\u3001\u79c1\u305f\u3061\u306f\u3042\u306a\u305f\u306e\u52a9\u3051\u304c\u5fc5\u8981\u3067\u3059\u3002\", lang=\"ja\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 734, "call": "pipeline('question-generation', model='Qwen/Qwen-7B-Chat')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 57, "call": "whoai.load_pretrained(\"climate_change_impacts_on_health\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 286, "call": "pipeline('image-classification', model='google/imagenet-resnet-101')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 524, "call": "pipelines('sentiment-analysis')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 236, "call": "import torchaudio"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 383, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 904, "call": "pipeline('sentiment-analysis', model='finiteautomata/bertweet-base-sentiment-analysis')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 13, "call": "pipeline('question-answering').answer(question='What is the total amount?', context='Invoice information for order ABC_123\\nProduct: Widget A, Quantity: 10, Price: $5 each\\nProduct: Widget B, Quantity: 5, Price: $3 each\\nProduct: Widget C, Quantity: 15, Price: $2 each\\nSubtotal: $75, Tax: $6.38, Total Amount Due: $81.38')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 159, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 274, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 490, "call": "NamedEntityRecognitionPipeline.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 486, "call": "from transformers import AutoModelForImageClassification, AutoTokenizer; model = AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224-in21k\"); tokenizer = AutoTokenizer.from_pretrained(\"google/vit-base-patch16-224-in21k\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 683, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 529, "call": "AudioClassifier.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 150, "call": "pip install transformers scikit-learn"}

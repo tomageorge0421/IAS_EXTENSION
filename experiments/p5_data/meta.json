@@ -1,0 +1,42 @@
+{
+ "hubs": {
+  "torchhub": {
+   "train_rows": 837,
+   "no_question": 0,
+   "not_in_db": 0,
+   "same_text_as_eval": 0,
+   "usable_pool": 837,
+   "dropped_too_long": 0,
+   "train": 787,
+   "valid": 50,
+   "dense_top1_is_gold_record": 0.133,
+   "dense_top1_same_api": 0.133
+  },
+  "tensorflowhub": {
+   "train_rows": 6190,
+   "no_question": 21,
+   "not_in_db": 0,
+   "same_text_as_eval": 0,
+   "usable_pool": 6169,
+   "dropped_too_long": 0,
+   "train": 1100,
+   "valid": 50,
+   "dense_top1_is_gold_record": 0.013,
+   "dense_top1_same_api": 0.487
+  },
+  "huggingface": {
+   "train_rows": 8191,
+   "no_question": 60,
+   "not_in_db": 611,
+   "same_text_as_eval": 0,
+   "usable_pool": 7520,
+   "dropped_too_long": 0,
+   "train": 1100,
+   "valid": 50,
+   "dense_top1_is_gold_record": 0.173,
+   "dense_top1_same_api": 0.165
+  }
+ },
+ "n_train": 2987,
+ "n_valid": 150
+}

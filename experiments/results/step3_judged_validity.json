@@ -1,0 +1,1594 @@
+{
+ "n_labelled_pairs": 378,
+ "score_counts": {
+  "A": {
+   "1": 113,
+   "2": 163,
+   "0": 102
+  },
+  "B": {
+   "1": 112,
+   "2": 144,
+   "0": 122
+  }
+ },
+ "agreement": {
+  "kappa_3level": 0.82,
+  "kappa_ge1": 0.848,
+  "kappa_eq2": 0.885,
+  "raw_ge1": 0.937
+ },
+ "both_ge1": {
+  "rates": {
+   "torchhub|qwen2.5-coder-7b|none_k0": [
+    78.0,
+    66.0,
+    88.0
+   ],
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1": [
+    72.0,
+    58.0,
+    84.0
+   ],
+   "torchhub|qwen2.5-coder-7b|dense_k1": [
+    64.0,
+    50.0,
+    76.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|none_k0": [
+    42.0,
+    30.0,
+    56.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1": [
+    68.0,
+    54.0,
+    80.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1": [
+    94.0,
+    86.0,
+    100.0
+   ],
+   "huggingface|qwen2.5-coder-7b|none_k0": [
+    30.0,
+    18.0,
+    42.0
+   ],
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1": [
+    24.0,
+    12.0,
+    36.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1": [
+    56.0,
+    42.0,
+    70.0
+   ],
+   "torchhub|llama3.1-8b|none_k0": [
+    50.0,
+    36.0,
+    64.0
+   ],
+   "torchhub|llama3.1-8b|bm25_paper_k1": [
+    66.0,
+    52.0,
+    78.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1": [
+    64.0,
+    50.0,
+    76.0
+   ],
+   "tensorflowhub|llama3.1-8b|none_k0": [
+    36.0,
+    22.0,
+    50.0
+   ],
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1": [
+    74.0,
+    62.0,
+    86.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1": [
+    92.0,
+    84.0,
+    98.0
+   ],
+   "huggingface|llama3.1-8b|none_k0": [
+    20.0,
+    10.0,
+    32.0
+   ],
+   "huggingface|llama3.1-8b|bm25_paper_k1": [
+    30.0,
+    18.0,
+    42.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1": [
+    56.0,
+    42.0,
+    70.0
+   ],
+   "torchhub|qwen3-8b|none_k0": [
+    72.0,
+    60.0,
+    84.0
+   ],
+   "torchhub|qwen3-8b|bm25_paper_k1": [
+    64.0,
+    50.0,
+    78.0
+   ],
+   "torchhub|qwen3-8b|dense_k1": [
+    62.0,
+    48.0,
+    76.0
+   ],
+   "tensorflowhub|qwen3-8b|none_k0": [
+    40.0,
+    26.0,
+    54.0
+   ],
+   "tensorflowhub|qwen3-8b|bm25_paper_k1": [
+    66.0,
+    52.0,
+    78.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1": [
+    94.0,
+    86.0,
+    100.0
+   ],
+   "huggingface|qwen3-8b|none_k0": [
+    36.0,
+    22.0,
+    50.0
+   ],
+   "huggingface|qwen3-8b|bm25_paper_k1": [
+    26.0,
+    14.0,
+    38.0
+   ],
+   "huggingface|qwen3-8b|dense_k1": [
+    56.0,
+    42.0,
+    70.0
+   ]
+  },
+  "paired_diffs": {
+   "torchhub|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    -8.0,
+    -26.0,
+    10.0
+   ],
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    -6.0,
+    -20.0,
+    10.0
+   ],
+   "torchhub|qwen2.5-coder-7b|dense_k1-none_k0": [
+    -14.0,
+    -30.0,
+    2.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    26.0,
+    14.0,
+    38.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    26.0,
+    6.0,
+    46.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1-none_k0": [
+    52.0,
+    36.0,
+    66.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    32.0,
+    14.0,
+    50.0
+   ],
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    -6.0,
+    -20.0,
+    8.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1-none_k0": [
+    26.0,
+    8.0,
+    44.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    -2.0,
+    -18.0,
+    16.0
+   ],
+   "torchhub|llama3.1-8b|bm25_paper_k1-none_k0": [
+    16.0,
+    -4.0,
+    36.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1-none_k0": [
+    14.0,
+    -4.0,
+    32.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    18.0,
+    6.0,
+    30.0
+   ],
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1-none_k0": [
+    38.0,
+    22.0,
+    54.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1-none_k0": [
+    56.0,
+    40.0,
+    70.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    26.0,
+    6.0,
+    46.0
+   ],
+   "huggingface|llama3.1-8b|bm25_paper_k1-none_k0": [
+    10.0,
+    -4.0,
+    24.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1-none_k0": [
+    36.0,
+    16.0,
+    56.0
+   ],
+   "torchhub|qwen3-8b|dense_k1-bm25_paper_k1": [
+    -2.0,
+    -20.0,
+    16.0
+   ],
+   "torchhub|qwen3-8b|bm25_paper_k1-none_k0": [
+    -8.0,
+    -26.0,
+    10.0
+   ],
+   "torchhub|qwen3-8b|dense_k1-none_k0": [
+    -10.0,
+    -28.0,
+    8.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1-bm25_paper_k1": [
+    28.0,
+    16.0,
+    40.0
+   ],
+   "tensorflowhub|qwen3-8b|bm25_paper_k1-none_k0": [
+    26.0,
+    4.0,
+    48.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1-none_k0": [
+    54.0,
+    38.0,
+    68.0
+   ],
+   "huggingface|qwen3-8b|dense_k1-bm25_paper_k1": [
+    30.0,
+    10.0,
+    48.0
+   ],
+   "huggingface|qwen3-8b|bm25_paper_k1-none_k0": [
+    -10.0,
+    -24.0,
+    4.0
+   ],
+   "huggingface|qwen3-8b|dense_k1-none_k0": [
+    20.0,
+    0.0,
+    40.0
+   ]
+  },
+  "pooled_over_hubs": {
+   "qwen2.5-coder-7b|none_k0": [
+    50.0,
+    42.0,
+    58.0
+   ],
+   "qwen2.5-coder-7b|bm25_paper_k1": [
+    54.7,
+    46.7,
+    62.7
+   ],
+   "qwen2.5-coder-7b|dense_k1": [
+    71.3,
+    64.0,
+    78.7
+   ],
+   "qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    16.7,
+    6.7,
+    26.7
+   ],
+   "qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    4.7,
+    -5.3,
+    14.7
+   ],
+   "qwen2.5-coder-7b|dense_k1-none_k0": [
+    21.3,
+    10.7,
+    32.0
+   ],
+   "llama3.1-8b|none_k0": [
+    35.3,
+    27.3,
+    43.3
+   ],
+   "llama3.1-8b|bm25_paper_k1": [
+    56.7,
+    48.7,
+    64.7
+   ],
+   "llama3.1-8b|dense_k1": [
+    70.7,
+    63.3,
+    77.3
+   ],
+   "llama3.1-8b|dense_k1-bm25_paper_k1": [
+    14.0,
+    4.0,
+    23.3
+   ],
+   "llama3.1-8b|bm25_paper_k1-none_k0": [
+    21.3,
+    11.3,
+    30.7
+   ],
+   "llama3.1-8b|dense_k1-none_k0": [
+    35.3,
+    24.7,
+    45.3
+   ],
+   "qwen3-8b|none_k0": [
+    49.3,
+    41.3,
+    57.3
+   ],
+   "qwen3-8b|bm25_paper_k1": [
+    52.0,
+    44.0,
+    59.3
+   ],
+   "qwen3-8b|dense_k1": [
+    70.7,
+    63.3,
+    78.0
+   ],
+   "qwen3-8b|dense_k1-bm25_paper_k1": [
+    18.7,
+    8.7,
+    28.7
+   ],
+   "qwen3-8b|bm25_paper_k1-none_k0": [
+    2.7,
+    -8.0,
+    14.0
+   ],
+   "qwen3-8b|dense_k1-none_k0": [
+    21.3,
+    10.0,
+    32.0
+   ]
+  },
+  "composition": {
+   "torchhub|qwen2.5-coder-7b|none_k0": {
+    "exact": 5,
+    "other_valid": 34,
+    "other_invalid": 4,
+    "halluc": 7
+   },
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 13,
+    "other_valid": 30,
+    "exact": 6,
+    "halluc": 1
+   },
+   "torchhub|qwen2.5-coder-7b|dense_k1": {
+    "other_valid": 29,
+    "other_invalid": 18,
+    "exact": 3
+   },
+   "tensorflowhub|qwen2.5-coder-7b|none_k0": {
+    "halluc": 28,
+    "exact": 18,
+    "other_invalid": 1,
+    "other_valid": 3
+   },
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 15,
+    "other_valid": 20,
+    "exact": 14,
+    "halluc": 1
+   },
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1": {
+    "exact": 27,
+    "other_valid": 20,
+    "other_invalid": 3
+   },
+   "huggingface|qwen2.5-coder-7b|none_k0": {
+    "halluc": 31,
+    "other_invalid": 4,
+    "other_valid": 15
+   },
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 28,
+    "other_valid": 11,
+    "halluc": 10,
+    "exact": 1
+   },
+   "huggingface|qwen2.5-coder-7b|dense_k1": {
+    "halluc": 5,
+    "other_invalid": 17,
+    "other_valid": 20,
+    "exact": 8
+   },
+   "torchhub|llama3.1-8b|none_k0": {
+    "halluc": 25,
+    "exact": 2,
+    "other_valid": 23
+   },
+   "torchhub|llama3.1-8b|bm25_paper_k1": {
+    "other_invalid": 11,
+    "other_valid": 27,
+    "exact": 6,
+    "halluc": 6
+   },
+   "torchhub|llama3.1-8b|dense_k1": {
+    "other_valid": 29,
+    "other_invalid": 17,
+    "exact": 3,
+    "halluc": 1
+   },
+   "tensorflowhub|llama3.1-8b|none_k0": {
+    "halluc": 32,
+    "exact": 9,
+    "other_valid": 9
+   },
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1": {
+    "halluc": 5,
+    "other_valid": 19,
+    "exact": 18,
+    "other_invalid": 8
+   },
+   "tensorflowhub|llama3.1-8b|dense_k1": {
+    "exact": 27,
+    "other_valid": 19,
+    "other_invalid": 2,
+    "halluc": 2
+   },
+   "huggingface|llama3.1-8b|none_k0": {
+    "other_valid": 9,
+    "halluc": 40,
+    "exact": 1
+   },
+   "huggingface|llama3.1-8b|bm25_paper_k1": {
+    "other_invalid": 21,
+    "other_valid": 14,
+    "halluc": 14,
+    "exact": 1
+   },
+   "huggingface|llama3.1-8b|dense_k1": {
+    "halluc": 6,
+    "other_invalid": 16,
+    "other_valid": 20,
+    "exact": 8
+   },
+   "torchhub|qwen3-8b|none_k0": {
+    "other_invalid": 9,
+    "exact": 3,
+    "other_valid": 33,
+    "halluc": 5
+   },
+   "torchhub|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 13,
+    "other_valid": 26,
+    "exact": 6,
+    "halluc": 5
+   },
+   "torchhub|qwen3-8b|dense_k1": {
+    "other_valid": 28,
+    "other_invalid": 19,
+    "exact": 3
+   },
+   "tensorflowhub|qwen3-8b|none_k0": {
+    "halluc": 30,
+    "other_valid": 8,
+    "exact": 12
+   },
+   "tensorflowhub|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 11,
+    "other_valid": 21,
+    "exact": 12,
+    "halluc": 6
+   },
+   "tensorflowhub|qwen3-8b|dense_k1": {
+    "exact": 26,
+    "other_valid": 21,
+    "other_invalid": 3
+   },
+   "huggingface|qwen3-8b|none_k0": {
+    "halluc": 27,
+    "other_invalid": 5,
+    "exact": 1,
+    "other_valid": 17
+   },
+   "huggingface|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 31,
+    "other_valid": 12,
+    "halluc": 6,
+    "exact": 1
+   },
+   "huggingface|qwen3-8b|dense_k1": {
+    "halluc": 4,
+    "other_invalid": 18,
+    "other_valid": 20,
+    "exact": 8
+   }
+  }
+ },
+ "either_ge1": {
+  "rates": {
+   "torchhub|qwen2.5-coder-7b|none_k0": [
+    80.0,
+    68.0,
+    90.0
+   ],
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1": [
+    82.0,
+    70.0,
+    92.0
+   ],
+   "torchhub|qwen2.5-coder-7b|dense_k1": [
+    74.0,
+    62.0,
+    86.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|none_k0": [
+    42.0,
+    28.0,
+    56.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1": [
+    72.0,
+    60.0,
+    84.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1": [
+    96.0,
+    90.0,
+    100.0
+   ],
+   "huggingface|qwen2.5-coder-7b|none_k0": [
+    32.0,
+    20.0,
+    46.0
+   ],
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1": [
+    26.0,
+    14.0,
+    38.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1": [
+    72.0,
+    60.0,
+    84.0
+   ],
+   "torchhub|llama3.1-8b|none_k0": [
+    50.0,
+    36.0,
+    64.0
+   ],
+   "torchhub|llama3.1-8b|bm25_paper_k1": [
+    76.0,
+    64.0,
+    88.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1": [
+    74.0,
+    62.0,
+    86.0
+   ],
+   "tensorflowhub|llama3.1-8b|none_k0": [
+    36.0,
+    22.0,
+    50.0
+   ],
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1": [
+    78.0,
+    66.0,
+    90.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1": [
+    94.0,
+    86.0,
+    100.0
+   ],
+   "huggingface|llama3.1-8b|none_k0": [
+    20.0,
+    10.0,
+    32.0
+   ],
+   "huggingface|llama3.1-8b|bm25_paper_k1": [
+    32.0,
+    20.0,
+    46.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1": [
+    70.0,
+    58.0,
+    82.0
+   ],
+   "torchhub|qwen3-8b|none_k0": [
+    74.0,
+    62.0,
+    86.0
+   ],
+   "torchhub|qwen3-8b|bm25_paper_k1": [
+    74.0,
+    62.0,
+    86.0
+   ],
+   "torchhub|qwen3-8b|dense_k1": [
+    72.0,
+    58.0,
+    84.0
+   ],
+   "tensorflowhub|qwen3-8b|none_k0": [
+    40.0,
+    26.0,
+    54.0
+   ],
+   "tensorflowhub|qwen3-8b|bm25_paper_k1": [
+    70.0,
+    56.0,
+    82.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1": [
+    96.0,
+    90.0,
+    100.0
+   ],
+   "huggingface|qwen3-8b|none_k0": [
+    36.0,
+    24.0,
+    50.0
+   ],
+   "huggingface|qwen3-8b|bm25_paper_k1": [
+    28.0,
+    16.0,
+    40.0
+   ],
+   "huggingface|qwen3-8b|dense_k1": [
+    72.0,
+    58.0,
+    84.0
+   ]
+  },
+  "paired_diffs": {
+   "torchhub|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    -8.0,
+    -24.0,
+    8.0
+   ],
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    2.0,
+    -10.0,
+    14.0
+   ],
+   "torchhub|qwen2.5-coder-7b|dense_k1-none_k0": [
+    -6.0,
+    -20.0,
+    10.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    24.0,
+    14.0,
+    36.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    30.0,
+    10.0,
+    50.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1-none_k0": [
+    54.0,
+    40.0,
+    68.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    46.0,
+    28.0,
+    62.0
+   ],
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    -6.0,
+    -20.0,
+    8.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1-none_k0": [
+    40.0,
+    26.0,
+    54.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    -2.0,
+    -18.0,
+    14.0
+   ],
+   "torchhub|llama3.1-8b|bm25_paper_k1-none_k0": [
+    26.0,
+    8.0,
+    42.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1-none_k0": [
+    24.0,
+    6.0,
+    42.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    16.0,
+    6.0,
+    26.0
+   ],
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1-none_k0": [
+    42.0,
+    26.0,
+    58.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1-none_k0": [
+    58.0,
+    44.0,
+    72.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    38.0,
+    18.0,
+    58.0
+   ],
+   "huggingface|llama3.1-8b|bm25_paper_k1-none_k0": [
+    12.0,
+    -2.0,
+    26.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1-none_k0": [
+    50.0,
+    30.0,
+    68.0
+   ],
+   "torchhub|qwen3-8b|dense_k1-bm25_paper_k1": [
+    -2.0,
+    -20.0,
+    16.0
+   ],
+   "torchhub|qwen3-8b|bm25_paper_k1-none_k0": [
+    0.0,
+    -16.0,
+    16.0
+   ],
+   "torchhub|qwen3-8b|dense_k1-none_k0": [
+    -2.0,
+    -18.0,
+    14.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1-bm25_paper_k1": [
+    26.0,
+    14.0,
+    38.0
+   ],
+   "tensorflowhub|qwen3-8b|bm25_paper_k1-none_k0": [
+    30.0,
+    8.0,
+    52.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1-none_k0": [
+    56.0,
+    40.0,
+    70.0
+   ],
+   "huggingface|qwen3-8b|dense_k1-bm25_paper_k1": [
+    44.0,
+    28.0,
+    60.0
+   ],
+   "huggingface|qwen3-8b|bm25_paper_k1-none_k0": [
+    -8.0,
+    -22.0,
+    6.0
+   ],
+   "huggingface|qwen3-8b|dense_k1-none_k0": [
+    36.0,
+    18.0,
+    52.0
+   ]
+  },
+  "pooled_over_hubs": {
+   "qwen2.5-coder-7b|none_k0": [
+    51.3,
+    43.3,
+    59.3
+   ],
+   "qwen2.5-coder-7b|bm25_paper_k1": [
+    60.0,
+    52.0,
+    67.3
+   ],
+   "qwen2.5-coder-7b|dense_k1": [
+    80.7,
+    74.7,
+    86.7
+   ],
+   "qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    20.7,
+    11.3,
+    30.0
+   ],
+   "qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    8.7,
+    -0.7,
+    18.0
+   ],
+   "qwen2.5-coder-7b|dense_k1-none_k0": [
+    29.3,
+    20.0,
+    38.7
+   ],
+   "llama3.1-8b|none_k0": [
+    35.3,
+    28.0,
+    42.7
+   ],
+   "llama3.1-8b|bm25_paper_k1": [
+    62.0,
+    54.0,
+    70.0
+   ],
+   "llama3.1-8b|dense_k1": [
+    79.3,
+    72.7,
+    85.3
+   ],
+   "llama3.1-8b|dense_k1-bm25_paper_k1": [
+    17.3,
+    8.0,
+    26.0
+   ],
+   "llama3.1-8b|bm25_paper_k1-none_k0": [
+    26.7,
+    17.3,
+    36.0
+   ],
+   "llama3.1-8b|dense_k1-none_k0": [
+    44.0,
+    34.0,
+    54.0
+   ],
+   "qwen3-8b|none_k0": [
+    50.0,
+    42.0,
+    58.0
+   ],
+   "qwen3-8b|bm25_paper_k1": [
+    57.3,
+    49.3,
+    65.3
+   ],
+   "qwen3-8b|dense_k1": [
+    80.0,
+    73.3,
+    86.0
+   ],
+   "qwen3-8b|dense_k1-bm25_paper_k1": [
+    22.7,
+    13.3,
+    32.0
+   ],
+   "qwen3-8b|bm25_paper_k1-none_k0": [
+    7.3,
+    -3.3,
+    18.0
+   ],
+   "qwen3-8b|dense_k1-none_k0": [
+    30.0,
+    20.0,
+    40.0
+   ]
+  },
+  "composition": {
+   "torchhub|qwen2.5-coder-7b|none_k0": {
+    "exact": 5,
+    "other_valid": 35,
+    "other_invalid": 3,
+    "halluc": 7
+   },
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 8,
+    "other_valid": 35,
+    "exact": 6,
+    "halluc": 1
+   },
+   "torchhub|qwen2.5-coder-7b|dense_k1": {
+    "other_valid": 34,
+    "other_invalid": 13,
+    "exact": 3
+   },
+   "tensorflowhub|qwen2.5-coder-7b|none_k0": {
+    "halluc": 28,
+    "exact": 18,
+    "other_invalid": 1,
+    "other_valid": 3
+   },
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 13,
+    "other_valid": 22,
+    "exact": 14,
+    "halluc": 1
+   },
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1": {
+    "exact": 27,
+    "other_valid": 21,
+    "other_invalid": 2
+   },
+   "huggingface|qwen2.5-coder-7b|none_k0": {
+    "halluc": 31,
+    "other_invalid": 3,
+    "other_valid": 16
+   },
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 27,
+    "other_valid": 12,
+    "halluc": 10,
+    "exact": 1
+   },
+   "huggingface|qwen2.5-coder-7b|dense_k1": {
+    "halluc": 5,
+    "other_invalid": 9,
+    "other_valid": 28,
+    "exact": 8
+   },
+   "torchhub|llama3.1-8b|none_k0": {
+    "halluc": 25,
+    "exact": 2,
+    "other_valid": 23
+   },
+   "torchhub|llama3.1-8b|bm25_paper_k1": {
+    "other_invalid": 6,
+    "other_valid": 32,
+    "exact": 6,
+    "halluc": 6
+   },
+   "torchhub|llama3.1-8b|dense_k1": {
+    "other_valid": 34,
+    "other_invalid": 12,
+    "exact": 3,
+    "halluc": 1
+   },
+   "tensorflowhub|llama3.1-8b|none_k0": {
+    "halluc": 32,
+    "exact": 9,
+    "other_valid": 9
+   },
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1": {
+    "halluc": 5,
+    "other_valid": 21,
+    "exact": 18,
+    "other_invalid": 6
+   },
+   "tensorflowhub|llama3.1-8b|dense_k1": {
+    "exact": 27,
+    "other_valid": 20,
+    "other_invalid": 1,
+    "halluc": 2
+   },
+   "huggingface|llama3.1-8b|none_k0": {
+    "other_valid": 9,
+    "halluc": 40,
+    "exact": 1
+   },
+   "huggingface|llama3.1-8b|bm25_paper_k1": {
+    "other_invalid": 20,
+    "other_valid": 15,
+    "halluc": 14,
+    "exact": 1
+   },
+   "huggingface|llama3.1-8b|dense_k1": {
+    "halluc": 6,
+    "other_invalid": 9,
+    "other_valid": 27,
+    "exact": 8
+   },
+   "torchhub|qwen3-8b|none_k0": {
+    "other_invalid": 8,
+    "exact": 3,
+    "other_valid": 34,
+    "halluc": 5
+   },
+   "torchhub|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 8,
+    "other_valid": 31,
+    "exact": 6,
+    "halluc": 5
+   },
+   "torchhub|qwen3-8b|dense_k1": {
+    "other_valid": 33,
+    "other_invalid": 14,
+    "exact": 3
+   },
+   "tensorflowhub|qwen3-8b|none_k0": {
+    "halluc": 30,
+    "other_valid": 8,
+    "exact": 12
+   },
+   "tensorflowhub|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 9,
+    "other_valid": 23,
+    "exact": 12,
+    "halluc": 6
+   },
+   "tensorflowhub|qwen3-8b|dense_k1": {
+    "exact": 26,
+    "other_valid": 22,
+    "other_invalid": 2
+   },
+   "huggingface|qwen3-8b|none_k0": {
+    "halluc": 27,
+    "other_invalid": 5,
+    "exact": 1,
+    "other_valid": 17
+   },
+   "huggingface|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 30,
+    "other_valid": 13,
+    "halluc": 6,
+    "exact": 1
+   },
+   "huggingface|qwen3-8b|dense_k1": {
+    "halluc": 4,
+    "other_invalid": 10,
+    "other_valid": 28,
+    "exact": 8
+   }
+  }
+ },
+ "both_eq2": {
+  "rates": {
+   "torchhub|qwen2.5-coder-7b|none_k0": [
+    60.0,
+    46.0,
+    74.0
+   ],
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1": [
+    50.0,
+    36.0,
+    64.0
+   ],
+   "torchhub|qwen2.5-coder-7b|dense_k1": [
+    42.0,
+    28.0,
+    56.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|none_k0": [
+    40.0,
+    26.0,
+    54.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1": [
+    50.0,
+    36.0,
+    64.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1": [
+    80.0,
+    68.0,
+    90.0
+   ],
+   "huggingface|qwen2.5-coder-7b|none_k0": [
+    10.0,
+    2.0,
+    20.0
+   ],
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1": [
+    10.0,
+    2.0,
+    20.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1": [
+    32.0,
+    20.0,
+    46.0
+   ],
+   "torchhub|llama3.1-8b|none_k0": [
+    34.0,
+    22.0,
+    48.0
+   ],
+   "torchhub|llama3.1-8b|bm25_paper_k1": [
+    48.0,
+    34.0,
+    62.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1": [
+    44.0,
+    30.0,
+    58.0
+   ],
+   "tensorflowhub|llama3.1-8b|none_k0": [
+    26.0,
+    14.0,
+    38.0
+   ],
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1": [
+    54.0,
+    40.0,
+    68.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1": [
+    78.0,
+    66.0,
+    90.0
+   ],
+   "huggingface|llama3.1-8b|none_k0": [
+    12.0,
+    4.0,
+    22.0
+   ],
+   "huggingface|llama3.1-8b|bm25_paper_k1": [
+    14.0,
+    6.0,
+    24.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1": [
+    32.0,
+    20.0,
+    46.0
+   ],
+   "torchhub|qwen3-8b|none_k0": [
+    48.0,
+    34.0,
+    62.0
+   ],
+   "torchhub|qwen3-8b|bm25_paper_k1": [
+    44.0,
+    30.0,
+    58.0
+   ],
+   "torchhub|qwen3-8b|dense_k1": [
+    42.0,
+    28.0,
+    56.0
+   ],
+   "tensorflowhub|qwen3-8b|none_k0": [
+    38.0,
+    24.0,
+    52.0
+   ],
+   "tensorflowhub|qwen3-8b|bm25_paper_k1": [
+    46.0,
+    32.0,
+    60.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1": [
+    80.0,
+    68.0,
+    90.0
+   ],
+   "huggingface|qwen3-8b|none_k0": [
+    14.0,
+    6.0,
+    24.0
+   ],
+   "huggingface|qwen3-8b|bm25_paper_k1": [
+    8.0,
+    2.0,
+    16.0
+   ],
+   "huggingface|qwen3-8b|dense_k1": [
+    32.0,
+    20.0,
+    46.0
+   ]
+  },
+  "paired_diffs": {
+   "torchhub|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    -8.0,
+    -26.0,
+    10.0
+   ],
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    -10.0,
+    -26.0,
+    6.0
+   ],
+   "torchhub|qwen2.5-coder-7b|dense_k1-none_k0": [
+    -18.0,
+    -36.0,
+    0.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    30.0,
+    16.0,
+    44.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    10.0,
+    -8.0,
+    28.0
+   ],
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1-none_k0": [
+    40.0,
+    26.0,
+    54.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    22.0,
+    6.0,
+    36.0
+   ],
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    0.0,
+    -12.0,
+    12.0
+   ],
+   "huggingface|qwen2.5-coder-7b|dense_k1-none_k0": [
+    22.0,
+    8.0,
+    36.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    -4.0,
+    -22.0,
+    14.0
+   ],
+   "torchhub|llama3.1-8b|bm25_paper_k1-none_k0": [
+    14.0,
+    -2.0,
+    30.0
+   ],
+   "torchhub|llama3.1-8b|dense_k1-none_k0": [
+    10.0,
+    -8.0,
+    28.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    24.0,
+    10.0,
+    38.0
+   ],
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1-none_k0": [
+    28.0,
+    10.0,
+    44.0
+   ],
+   "tensorflowhub|llama3.1-8b|dense_k1-none_k0": [
+    52.0,
+    36.0,
+    68.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1-bm25_paper_k1": [
+    18.0,
+    2.0,
+    32.0
+   ],
+   "huggingface|llama3.1-8b|bm25_paper_k1-none_k0": [
+    2.0,
+    -8.0,
+    12.0
+   ],
+   "huggingface|llama3.1-8b|dense_k1-none_k0": [
+    20.0,
+    2.0,
+    38.0
+   ],
+   "torchhub|qwen3-8b|dense_k1-bm25_paper_k1": [
+    -2.0,
+    -20.0,
+    16.0
+   ],
+   "torchhub|qwen3-8b|bm25_paper_k1-none_k0": [
+    -4.0,
+    -22.0,
+    14.0
+   ],
+   "torchhub|qwen3-8b|dense_k1-none_k0": [
+    -6.0,
+    -26.0,
+    14.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1-bm25_paper_k1": [
+    34.0,
+    20.0,
+    48.0
+   ],
+   "tensorflowhub|qwen3-8b|bm25_paper_k1-none_k0": [
+    8.0,
+    -10.0,
+    26.0
+   ],
+   "tensorflowhub|qwen3-8b|dense_k1-none_k0": [
+    42.0,
+    28.0,
+    56.0
+   ],
+   "huggingface|qwen3-8b|dense_k1-bm25_paper_k1": [
+    24.0,
+    10.0,
+    38.0
+   ],
+   "huggingface|qwen3-8b|bm25_paper_k1-none_k0": [
+    -6.0,
+    -18.0,
+    6.0
+   ],
+   "huggingface|qwen3-8b|dense_k1-none_k0": [
+    18.0,
+    2.0,
+    34.0
+   ]
+  },
+  "pooled_over_hubs": {
+   "qwen2.5-coder-7b|none_k0": [
+    36.7,
+    29.3,
+    44.7
+   ],
+   "qwen2.5-coder-7b|bm25_paper_k1": [
+    36.7,
+    28.7,
+    44.7
+   ],
+   "qwen2.5-coder-7b|dense_k1": [
+    51.3,
+    43.3,
+    59.3
+   ],
+   "qwen2.5-coder-7b|dense_k1-bm25_paper_k1": [
+    14.7,
+    5.3,
+    24.0
+   ],
+   "qwen2.5-coder-7b|bm25_paper_k1-none_k0": [
+    0.0,
+    -8.7,
+    8.7
+   ],
+   "qwen2.5-coder-7b|dense_k1-none_k0": [
+    14.7,
+    4.7,
+    24.7
+   ],
+   "llama3.1-8b|none_k0": [
+    24.0,
+    17.3,
+    30.7
+   ],
+   "llama3.1-8b|bm25_paper_k1": [
+    38.7,
+    30.7,
+    46.7
+   ],
+   "llama3.1-8b|dense_k1": [
+    51.3,
+    43.3,
+    59.3
+   ],
+   "llama3.1-8b|dense_k1-bm25_paper_k1": [
+    12.7,
+    3.3,
+    22.0
+   ],
+   "llama3.1-8b|bm25_paper_k1-none_k0": [
+    14.7,
+    6.0,
+    23.3
+   ],
+   "llama3.1-8b|dense_k1-none_k0": [
+    27.3,
+    16.7,
+    37.3
+   ],
+   "qwen3-8b|none_k0": [
+    33.3,
+    26.0,
+    40.7
+   ],
+   "qwen3-8b|bm25_paper_k1": [
+    32.7,
+    25.3,
+    40.0
+   ],
+   "qwen3-8b|dense_k1": [
+    51.3,
+    43.3,
+    59.3
+   ],
+   "qwen3-8b|dense_k1-bm25_paper_k1": [
+    18.7,
+    9.3,
+    28.0
+   ],
+   "qwen3-8b|bm25_paper_k1-none_k0": [
+    -0.7,
+    -10.0,
+    8.7
+   ],
+   "qwen3-8b|dense_k1-none_k0": [
+    18.0,
+    8.0,
+    27.3
+   ]
+  },
+  "composition": {
+   "torchhub|qwen2.5-coder-7b|none_k0": {
+    "exact": 5,
+    "other_valid": 25,
+    "other_invalid": 13,
+    "halluc": 7
+   },
+   "torchhub|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 24,
+    "other_valid": 19,
+    "exact": 6,
+    "halluc": 1
+   },
+   "torchhub|qwen2.5-coder-7b|dense_k1": {
+    "other_valid": 18,
+    "other_invalid": 29,
+    "exact": 3
+   },
+   "tensorflowhub|qwen2.5-coder-7b|none_k0": {
+    "halluc": 28,
+    "exact": 18,
+    "other_invalid": 2,
+    "other_valid": 2
+   },
+   "tensorflowhub|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 24,
+    "other_valid": 11,
+    "exact": 14,
+    "halluc": 1
+   },
+   "tensorflowhub|qwen2.5-coder-7b|dense_k1": {
+    "exact": 27,
+    "other_valid": 13,
+    "other_invalid": 10
+   },
+   "huggingface|qwen2.5-coder-7b|none_k0": {
+    "halluc": 31,
+    "other_invalid": 14,
+    "other_valid": 5
+   },
+   "huggingface|qwen2.5-coder-7b|bm25_paper_k1": {
+    "other_invalid": 35,
+    "halluc": 10,
+    "other_valid": 4,
+    "exact": 1
+   },
+   "huggingface|qwen2.5-coder-7b|dense_k1": {
+    "halluc": 5,
+    "other_invalid": 29,
+    "other_valid": 8,
+    "exact": 8
+   },
+   "torchhub|llama3.1-8b|none_k0": {
+    "halluc": 25,
+    "exact": 2,
+    "other_valid": 15,
+    "other_invalid": 8
+   },
+   "torchhub|llama3.1-8b|bm25_paper_k1": {
+    "other_invalid": 20,
+    "other_valid": 18,
+    "exact": 6,
+    "halluc": 6
+   },
+   "torchhub|llama3.1-8b|dense_k1": {
+    "other_valid": 19,
+    "other_invalid": 27,
+    "exact": 3,
+    "halluc": 1
+   },
+   "tensorflowhub|llama3.1-8b|none_k0": {
+    "halluc": 32,
+    "exact": 9,
+    "other_invalid": 5,
+    "other_valid": 4
+   },
+   "tensorflowhub|llama3.1-8b|bm25_paper_k1": {
+    "halluc": 5,
+    "other_valid": 9,
+    "exact": 18,
+    "other_invalid": 18
+   },
+   "tensorflowhub|llama3.1-8b|dense_k1": {
+    "exact": 27,
+    "other_valid": 12,
+    "other_invalid": 9,
+    "halluc": 2
+   },
+   "huggingface|llama3.1-8b|none_k0": {
+    "other_valid": 5,
+    "halluc": 40,
+    "exact": 1,
+    "other_invalid": 4
+   },
+   "huggingface|llama3.1-8b|bm25_paper_k1": {
+    "other_invalid": 29,
+    "halluc": 14,
+    "other_valid": 6,
+    "exact": 1
+   },
+   "huggingface|llama3.1-8b|dense_k1": {
+    "halluc": 6,
+    "other_invalid": 28,
+    "other_valid": 8,
+    "exact": 8
+   },
+   "torchhub|qwen3-8b|none_k0": {
+    "other_invalid": 21,
+    "exact": 3,
+    "other_valid": 21,
+    "halluc": 5
+   },
+   "torchhub|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 23,
+    "other_valid": 16,
+    "exact": 6,
+    "halluc": 5
+   },
+   "torchhub|qwen3-8b|dense_k1": {
+    "other_valid": 18,
+    "other_invalid": 29,
+    "exact": 3
+   },
+   "tensorflowhub|qwen3-8b|none_k0": {
+    "halluc": 30,
+    "other_valid": 7,
+    "exact": 12,
+    "other_invalid": 1
+   },
+   "tensorflowhub|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 21,
+    "other_valid": 11,
+    "exact": 12,
+    "halluc": 6
+   },
+   "tensorflowhub|qwen3-8b|dense_k1": {
+    "exact": 26,
+    "other_valid": 14,
+    "other_invalid": 10
+   },
+   "huggingface|qwen3-8b|none_k0": {
+    "halluc": 27,
+    "other_invalid": 16,
+    "exact": 1,
+    "other_valid": 6
+   },
+   "huggingface|qwen3-8b|bm25_paper_k1": {
+    "other_invalid": 40,
+    "halluc": 6,
+    "other_valid": 3,
+    "exact": 1
+   },
+   "huggingface|qwen3-8b|dense_k1": {
+    "halluc": 4,
+    "other_invalid": 30,
+    "other_valid": 8,
+    "exact": 8
+   }
+  }
+ }
+}

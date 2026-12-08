@@ -1,0 +1,234 @@
+{
+ "n_items": 104,
+ "score_counts": {
+  "A": {
+   "2": 49,
+   "0": 30,
+   "1": 25
+  },
+  "B": {
+   "2": 48,
+   "0": 29,
+   "1": 27
+  }
+ },
+ "kappa_3level": 0.94,
+ "valid_ge1": {
+  "kappa_AB": 0.929,
+  "raw_agreement": 0.971,
+  "controls_valid": {
+   "A": 14,
+   "B": 14,
+   "n": 15
+  },
+  "reference_n": 86,
+  "reference_valid_rate": 0.686,
+  "metrics": {
+   "domain": {
+    "kappa": 0.343,
+    "agreement": 0.663,
+    "says_correct": 0.465,
+    "precision": 0.875,
+    "recall": 0.593
+   },
+   "primary": {
+    "kappa": 0.368,
+    "agreement": 0.651,
+    "says_correct": 0.36,
+    "precision": 0.968,
+    "recall": 0.508
+   },
+   "no_dataset": {
+    "kappa": 0.219,
+    "agreement": 0.535,
+    "says_correct": 0.244,
+    "precision": 0.952,
+    "recall": 0.339
+   },
+   "identical_words": {
+    "kappa": 0.219,
+    "agreement": 0.535,
+    "says_correct": 0.244,
+    "precision": 0.952,
+    "recall": 0.339
+   },
+   "exact": {
+    "kappa": 0.0,
+    "agreement": 0.314,
+    "says_correct": 0.0,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "by_hub": {
+   "torchhub": {
+    "n": 30,
+    "valid_rate": 0.733,
+    "domain": 0.7,
+    "primary": 0.667,
+    "no_dataset": 0.4
+   },
+   "tensorflowhub": {
+    "n": 28,
+    "valid_rate": 0.786,
+    "domain": 0.643,
+    "primary": 0.643,
+    "no_dataset": 0.643
+   },
+   "huggingface": {
+    "n": 28,
+    "valid_rate": 0.536,
+    "domain": 0.643,
+    "primary": 0.643,
+    "no_dataset": 0.571
+   }
+  },
+  "by_setting_valid_rate": {
+   "torchhub|none_k0": [
+    7,
+    10
+   ],
+   "torchhub|bm25_paper_k1": [
+    7,
+    10
+   ],
+   "torchhub|dense_k1": [
+    8,
+    10
+   ],
+   "tensorflowhub|none_k0": [
+    8,
+    9
+   ],
+   "tensorflowhub|bm25_paper_k1": [
+    5,
+    10
+   ],
+   "tensorflowhub|dense_k1": [
+    9,
+    9
+   ],
+   "huggingface|none_k0": [
+    7,
+    10
+   ],
+   "huggingface|bm25_paper_k1": [
+    3,
+    10
+   ],
+   "huggingface|dense_k1": [
+    5,
+    8
+   ]
+  }
+ },
+ "valid_eq2": {
+  "kappa_AB": 0.981,
+  "raw_agreement": 0.99,
+  "controls_valid": {
+   "A": 13,
+   "B": 13,
+   "n": 15
+  },
+  "reference_n": 88,
+  "reference_valid_rate": 0.398,
+  "metrics": {
+   "domain": {
+    "kappa": 0.442,
+    "agreement": 0.727,
+    "says_correct": 0.443,
+    "precision": 0.641,
+    "recall": 0.714
+   },
+   "primary": {
+    "kappa": 0.49,
+    "agreement": 0.761,
+    "says_correct": 0.341,
+    "precision": 0.733,
+    "recall": 0.629
+   },
+   "no_dataset": {
+    "kappa": 0.309,
+    "agreement": 0.693,
+    "says_correct": 0.227,
+    "precision": 0.7,
+    "recall": 0.4
+   },
+   "identical_words": {
+    "kappa": 0.309,
+    "agreement": 0.693,
+    "says_correct": 0.227,
+    "precision": 0.7,
+    "recall": 0.4
+   },
+   "exact": {
+    "kappa": 0.0,
+    "agreement": 0.602,
+    "says_correct": 0.0,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "by_hub": {
+   "torchhub": {
+    "n": 29,
+    "valid_rate": 0.448,
+    "domain": 0.69,
+    "primary": 0.793,
+    "no_dataset": 0.655
+   },
+   "tensorflowhub": {
+    "n": 29,
+    "valid_rate": 0.448,
+    "domain": 0.69,
+    "primary": 0.69,
+    "no_dataset": 0.69
+   },
+   "huggingface": {
+    "n": 30,
+    "valid_rate": 0.3,
+    "domain": 0.8,
+    "primary": 0.8,
+    "no_dataset": 0.733
+   }
+  },
+  "by_setting_valid_rate": {
+   "torchhub|none_k0": [
+    5,
+    10
+   ],
+   "torchhub|bm25_paper_k1": [
+    3,
+    10
+   ],
+   "torchhub|dense_k1": [
+    5,
+    9
+   ],
+   "tensorflowhub|none_k0": [
+    2,
+    9
+   ],
+   "tensorflowhub|bm25_paper_k1": [
+    4,
+    10
+   ],
+   "tensorflowhub|dense_k1": [
+    7,
+    10
+   ],
+   "huggingface|none_k0": [
+    5,
+    10
+   ],
+   "huggingface|bm25_paper_k1": [
+    1,
+    10
+   ],
+   "huggingface|dense_k1": [
+    3,
+    10
+   ]
+  }
+ }
+}

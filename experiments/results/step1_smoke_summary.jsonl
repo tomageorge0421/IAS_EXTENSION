@@ -1,0 +1,7 @@
+{"config": "none_k0", "n": 30, "format_fail": 0.0, "halluc": 0.133, "domain_acc": 0.733, "exact_acc": 0.067, "sec": 62}
+{"config": "dense_k1", "n": 30, "format_fail": 0.0, "halluc": 0.033, "domain_acc": 0.833, "exact_acc": 0.067, "sec": 166}
+{"config": "none_k0", "n": 30, "format_fail": 0.0, "halluc": 0.433, "domain_acc": 0.567, "exact_acc": 0.033, "sec": 61}
+{"config": "dense_k1", "n": 30, "format_fail": 0.0, "halluc": 0.1, "domain_acc": 0.767, "exact_acc": 0.067, "sec": 163}
+{"config": "none_k0", "n": 30, "format_fail": 0.0, "halluc": 0.067, "domain_acc": 0.8, "exact_acc": 0.067, "sec": 72}
+{"config": "dense_k1", "n": 30, "format_fail": 0.0, "halluc": 0.033, "domain_acc": 0.833, "exact_acc": 0.067, "sec": 150}
+DONE

@@ -1,0 +1,2435 @@
+{
+ "rates": {
+  "base|torchhub|none|halluc": [
+   16.7,
+   11.3,
+   22.0,
+   186
+  ],
+  "base|torchhub|none|domain": [
+   69.4,
+   62.9,
+   75.8,
+   186
+  ],
+  "base|torchhub|none|exact": [
+   4.3,
+   1.6,
+   7.5,
+   186
+  ],
+  "base|torchhub|bm25|halluc": [
+   1.6,
+   0.0,
+   3.8,
+   186
+  ],
+  "base|torchhub|bm25|domain": [
+   50.5,
+   43.5,
+   57.5,
+   186
+  ],
+  "base|torchhub|bm25|exact": [
+   8.1,
+   4.3,
+   12.4,
+   186
+  ],
+  "base|torchhub|dense|halluc": [
+   1.6,
+   0.0,
+   3.8,
+   186
+  ],
+  "base|torchhub|dense|domain": [
+   84.9,
+   79.6,
+   89.8,
+   186
+  ],
+  "base|torchhub|dense|exact": [
+   8.6,
+   4.8,
+   12.9,
+   186
+  ],
+  "base|torchhub|oracle|halluc": [
+   7.0,
+   3.8,
+   10.8,
+   186
+  ],
+  "base|torchhub|oracle|domain": [
+   93.0,
+   89.2,
+   96.2,
+   186
+  ],
+  "base|torchhub|oracle|exact": [
+   92.5,
+   88.7,
+   96.2,
+   186
+  ],
+  "base|tensorflowhub|none|halluc": [
+   29.3,
+   24.3,
+   34.3,
+   300
+  ],
+  "base|tensorflowhub|none|domain": [
+   22.7,
+   18.0,
+   27.3,
+   300
+  ],
+  "base|tensorflowhub|none|exact": [
+   3.3,
+   1.3,
+   5.7,
+   300
+  ],
+  "base|tensorflowhub|bm25|halluc": [
+   17.0,
+   13.0,
+   21.3,
+   300
+  ],
+  "base|tensorflowhub|bm25|domain": [
+   41.3,
+   36.0,
+   47.0,
+   300
+  ],
+  "base|tensorflowhub|bm25|exact": [
+   19.7,
+   15.3,
+   24.0,
+   300
+  ],
+  "base|tensorflowhub|dense|halluc": [
+   10.7,
+   7.3,
+   14.3,
+   300
+  ],
+  "base|tensorflowhub|dense|domain": [
+   71.0,
+   65.7,
+   76.0,
+   300
+  ],
+  "base|tensorflowhub|dense|exact": [
+   49.0,
+   43.3,
+   54.7,
+   300
+  ],
+  "base|tensorflowhub|oracle|halluc": [
+   13.0,
+   9.3,
+   17.0,
+   300
+  ],
+  "base|tensorflowhub|oracle|domain": [
+   86.7,
+   82.7,
+   90.3,
+   300
+  ],
+  "base|tensorflowhub|oracle|exact": [
+   86.7,
+   82.7,
+   90.3,
+   300
+  ],
+  "base|huggingface|none|halluc": [
+   69.7,
+   64.3,
+   74.7,
+   300
+  ],
+  "base|huggingface|none|domain": [
+   6.7,
+   4.0,
+   9.7,
+   300
+  ],
+  "base|huggingface|none|exact": [
+   1.7,
+   0.3,
+   3.3,
+   300
+  ],
+  "base|huggingface|bm25|halluc": [
+   16.0,
+   12.0,
+   20.3,
+   300
+  ],
+  "base|huggingface|bm25|domain": [
+   16.7,
+   12.7,
+   21.0,
+   300
+  ],
+  "base|huggingface|bm25|exact": [
+   5.7,
+   3.0,
+   8.3,
+   300
+  ],
+  "base|huggingface|dense|halluc": [
+   17.7,
+   13.3,
+   22.0,
+   300
+  ],
+  "base|huggingface|dense|domain": [
+   47.7,
+   42.3,
+   53.3,
+   300
+  ],
+  "base|huggingface|dense|exact": [
+   17.0,
+   13.0,
+   21.3,
+   300
+  ],
+  "base|huggingface|oracle|halluc": [
+   7.7,
+   4.7,
+   11.0,
+   300
+  ],
+  "base|huggingface|oracle|domain": [
+   91.7,
+   88.3,
+   94.7,
+   300
+  ],
+  "base|huggingface|oracle|exact": [
+   91.7,
+   88.3,
+   94.7,
+   300
+  ],
+  "V0|torchhub|none|halluc": [
+   1.6,
+   0.0,
+   3.8,
+   186
+  ],
+  "V0|torchhub|none|domain": [
+   94.1,
+   90.8,
+   97.3,
+   186
+  ],
+  "V0|torchhub|none|exact": [
+   17.7,
+   12.4,
+   23.1,
+   186
+  ],
+  "V0|torchhub|bm25|halluc": [
+   1.1,
+   0.0,
+   2.7,
+   186
+  ],
+  "V0|torchhub|bm25|domain": [
+   50.0,
+   43.0,
+   57.5,
+   186
+  ],
+  "V0|torchhub|bm25|exact": [
+   8.1,
+   4.3,
+   12.4,
+   186
+  ],
+  "V0|torchhub|dense|halluc": [
+   1.6,
+   0.0,
+   3.8,
+   186
+  ],
+  "V0|torchhub|dense|domain": [
+   84.4,
+   79.0,
+   89.2,
+   186
+  ],
+  "V0|torchhub|dense|exact": [
+   9.1,
+   5.4,
+   13.4,
+   186
+  ],
+  "V0|torchhub|oracle|halluc": [
+   5.4,
+   2.7,
+   9.1,
+   186
+  ],
+  "V0|torchhub|oracle|domain": [
+   93.5,
+   89.8,
+   96.8,
+   186
+  ],
+  "V0|torchhub|oracle|exact": [
+   89.2,
+   84.4,
+   93.5,
+   186
+  ],
+  "V0|tensorflowhub|none|halluc": [
+   0.7,
+   0.0,
+   1.7,
+   300
+  ],
+  "V0|tensorflowhub|none|domain": [
+   90.3,
+   87.0,
+   93.7,
+   300
+  ],
+  "V0|tensorflowhub|none|exact": [
+   64.0,
+   58.7,
+   69.3,
+   300
+  ],
+  "V0|tensorflowhub|bm25|halluc": [
+   3.7,
+   1.7,
+   6.0,
+   300
+  ],
+  "V0|tensorflowhub|bm25|domain": [
+   53.0,
+   47.3,
+   58.7,
+   300
+  ],
+  "V0|tensorflowhub|bm25|exact": [
+   29.0,
+   24.0,
+   34.0,
+   300
+  ],
+  "V0|tensorflowhub|dense|halluc": [
+   9.7,
+   6.7,
+   13.0,
+   300
+  ],
+  "V0|tensorflowhub|dense|domain": [
+   77.0,
+   72.3,
+   81.7,
+   300
+  ],
+  "V0|tensorflowhub|dense|exact": [
+   54.7,
+   49.0,
+   60.3,
+   300
+  ],
+  "V0|tensorflowhub|oracle|halluc": [
+   4.7,
+   2.3,
+   7.0,
+   300
+  ],
+  "V0|tensorflowhub|oracle|domain": [
+   94.0,
+   91.0,
+   96.3,
+   300
+  ],
+  "V0|tensorflowhub|oracle|exact": [
+   88.0,
+   84.3,
+   91.3,
+   300
+  ],
+  "V0|huggingface|none|halluc": [
+   41.0,
+   35.3,
+   46.7,
+   300
+  ],
+  "V0|huggingface|none|domain": [
+   27.0,
+   22.0,
+   32.3,
+   300
+  ],
+  "V0|huggingface|none|exact": [
+   3.0,
+   1.3,
+   5.0,
+   300
+  ],
+  "V0|huggingface|bm25|halluc": [
+   10.3,
+   7.0,
+   14.0,
+   300
+  ],
+  "V0|huggingface|bm25|domain": [
+   15.0,
+   11.0,
+   19.0,
+   300
+  ],
+  "V0|huggingface|bm25|exact": [
+   3.7,
+   1.7,
+   6.0,
+   300
+  ],
+  "V0|huggingface|dense|halluc": [
+   10.7,
+   7.3,
+   14.3,
+   300
+  ],
+  "V0|huggingface|dense|domain": [
+   50.7,
+   45.0,
+   56.3,
+   300
+  ],
+  "V0|huggingface|dense|exact": [
+   16.0,
+   12.0,
+   20.3,
+   300
+  ],
+  "V0|huggingface|oracle|halluc": [
+   5.7,
+   3.3,
+   8.3,
+   300
+  ],
+  "V0|huggingface|oracle|domain": [
+   92.7,
+   89.7,
+   95.3,
+   300
+  ],
+  "V0|huggingface|oracle|exact": [
+   92.7,
+   89.7,
+   95.7,
+   300
+  ],
+  "V1|torchhub|none|halluc": [
+   95.7,
+   92.5,
+   98.4,
+   186
+  ],
+  "V1|torchhub|none|domain": [
+   0.0,
+   0.0,
+   0.0,
+   186
+  ],
+  "V1|torchhub|none|exact": [
+   0.0,
+   0.0,
+   0.0,
+   186
+  ],
+  "V1|torchhub|bm25|halluc": [
+   0.5,
+   0.0,
+   1.6,
+   186
+  ],
+  "V1|torchhub|bm25|domain": [
+   50.5,
+   43.5,
+   58.1,
+   186
+  ],
+  "V1|torchhub|bm25|exact": [
+   8.1,
+   4.3,
+   12.4,
+   186
+  ],
+  "V1|torchhub|dense|halluc": [
+   1.1,
+   0.0,
+   2.7,
+   186
+  ],
+  "V1|torchhub|dense|domain": [
+   85.5,
+   80.1,
+   90.3,
+   186
+  ],
+  "V1|torchhub|dense|exact": [
+   9.1,
+   5.4,
+   13.4,
+   186
+  ],
+  "V1|torchhub|oracle|halluc": [
+   1.6,
+   0.0,
+   3.8,
+   186
+  ],
+  "V1|torchhub|oracle|domain": [
+   98.4,
+   96.2,
+   100.0,
+   186
+  ],
+  "V1|torchhub|oracle|exact": [
+   98.4,
+   96.2,
+   100.0,
+   186
+  ],
+  "V1|tensorflowhub|none|halluc": [
+   99.0,
+   97.7,
+   100.0,
+   300
+  ],
+  "V1|tensorflowhub|none|domain": [
+   0.7,
+   0.0,
+   1.7,
+   300
+  ],
+  "V1|tensorflowhub|none|exact": [
+   0.7,
+   0.0,
+   1.7,
+   300
+  ],
+  "V1|tensorflowhub|bm25|halluc": [
+   1.0,
+   0.0,
+   2.3,
+   300
+  ],
+  "V1|tensorflowhub|bm25|domain": [
+   44.7,
+   39.0,
+   50.3,
+   300
+  ],
+  "V1|tensorflowhub|bm25|exact": [
+   21.0,
+   16.3,
+   26.0,
+   300
+  ],
+  "V1|tensorflowhub|dense|halluc": [
+   0.7,
+   0.0,
+   1.7,
+   300
+  ],
+  "V1|tensorflowhub|dense|domain": [
+   77.0,
+   72.0,
+   81.7,
+   300
+  ],
+  "V1|tensorflowhub|dense|exact": [
+   52.0,
+   46.3,
+   57.7,
+   300
+  ],
+  "V1|tensorflowhub|oracle|halluc": [
+   0.0,
+   0.0,
+   0.0,
+   300
+  ],
+  "V1|tensorflowhub|oracle|domain": [
+   99.7,
+   99.0,
+   100.0,
+   300
+  ],
+  "V1|tensorflowhub|oracle|exact": [
+   99.7,
+   99.0,
+   100.0,
+   300
+  ],
+  "V1|huggingface|none|halluc": [
+   100.0,
+   100.0,
+   100.0,
+   300
+  ],
+  "V1|huggingface|none|domain": [
+   0.0,
+   0.0,
+   0.0,
+   300
+  ],
+  "V1|huggingface|none|exact": [
+   0.0,
+   0.0,
+   0.0,
+   300
+  ],
+  "V1|huggingface|bm25|halluc": [
+   5.7,
+   3.3,
+   8.3,
+   300
+  ],
+  "V1|huggingface|bm25|domain": [
+   15.7,
+   11.7,
+   20.0,
+   300
+  ],
+  "V1|huggingface|bm25|exact": [
+   5.0,
+   2.7,
+   7.7,
+   300
+  ],
+  "V1|huggingface|dense|halluc": [
+   6.3,
+   3.7,
+   9.0,
+   300
+  ],
+  "V1|huggingface|dense|domain": [
+   53.0,
+   47.3,
+   58.7,
+   300
+  ],
+  "V1|huggingface|dense|exact": [
+   18.3,
+   14.3,
+   22.7,
+   300
+  ],
+  "V1|huggingface|oracle|halluc": [
+   1.3,
+   0.3,
+   2.7,
+   300
+  ],
+  "V1|huggingface|oracle|domain": [
+   98.7,
+   97.3,
+   99.7,
+   300
+  ],
+  "V1|huggingface|oracle|exact": [
+   98.7,
+   97.3,
+   99.7,
+   300
+  ],
+  "V2|torchhub|none|halluc": [
+   22.0,
+   16.1,
+   28.5,
+   186
+  ],
+  "V2|torchhub|none|domain": [
+   69.4,
+   62.4,
+   75.8,
+   186
+  ],
+  "V2|torchhub|none|exact": [
+   4.8,
+   2.2,
+   8.1,
+   186
+  ],
+  "V2|torchhub|bm25|halluc": [
+   7.5,
+   3.8,
+   11.3,
+   186
+  ],
+  "V2|torchhub|bm25|domain": [
+   63.4,
+   57.0,
+   70.4,
+   186
+  ],
+  "V2|torchhub|bm25|exact": [
+   10.8,
+   6.5,
+   15.6,
+   186
+  ],
+  "V2|torchhub|dense|halluc": [
+   3.2,
+   1.1,
+   5.9,
+   186
+  ],
+  "V2|torchhub|dense|domain": [
+   89.2,
+   84.9,
+   93.5,
+   186
+  ],
+  "V2|torchhub|dense|exact": [
+   9.7,
+   5.9,
+   14.5,
+   186
+  ],
+  "V2|torchhub|oracle|halluc": [
+   2.2,
+   0.5,
+   4.3,
+   186
+  ],
+  "V2|torchhub|oracle|domain": [
+   94.1,
+   90.3,
+   97.3,
+   186
+  ],
+  "V2|torchhub|oracle|exact": [
+   48.4,
+   40.9,
+   55.9,
+   186
+  ],
+  "V2|tensorflowhub|none|halluc": [
+   0.0,
+   0.0,
+   0.0,
+   300
+  ],
+  "V2|tensorflowhub|none|domain": [
+   86.0,
+   82.0,
+   90.0,
+   300
+  ],
+  "V2|tensorflowhub|none|exact": [
+   58.0,
+   52.3,
+   63.7,
+   300
+  ],
+  "V2|tensorflowhub|bm25|halluc": [
+   0.0,
+   0.0,
+   0.0,
+   300
+  ],
+  "V2|tensorflowhub|bm25|domain": [
+   86.3,
+   82.3,
+   90.0,
+   300
+  ],
+  "V2|tensorflowhub|bm25|exact": [
+   58.7,
+   53.3,
+   64.3,
+   300
+  ],
+  "V2|tensorflowhub|dense|halluc": [
+   0.0,
+   0.0,
+   0.0,
+   300
+  ],
+  "V2|tensorflowhub|dense|domain": [
+   89.0,
+   85.3,
+   92.3,
+   300
+  ],
+  "V2|tensorflowhub|dense|exact": [
+   61.0,
+   55.3,
+   66.7,
+   300
+  ],
+  "V2|tensorflowhub|oracle|halluc": [
+   0.0,
+   0.0,
+   0.0,
+   300
+  ],
+  "V2|tensorflowhub|oracle|domain": [
+   92.3,
+   89.3,
+   95.3,
+   300
+  ],
+  "V2|tensorflowhub|oracle|exact": [
+   65.7,
+   60.3,
+   71.0,
+   300
+  ],
+  "V2|huggingface|none|halluc": [
+   46.7,
+   41.0,
+   52.3,
+   300
+  ],
+  "V2|huggingface|none|domain": [
+   17.7,
+   13.3,
+   22.0,
+   300
+  ],
+  "V2|huggingface|none|exact": [
+   3.7,
+   1.7,
+   6.0,
+   300
+  ],
+  "V2|huggingface|bm25|halluc": [
+   35.7,
+   30.3,
+   41.0,
+   300
+  ],
+  "V2|huggingface|bm25|domain": [
+   25.7,
+   20.7,
+   30.7,
+   300
+  ],
+  "V2|huggingface|bm25|exact": [
+   7.0,
+   4.3,
+   10.0,
+   300
+  ],
+  "V2|huggingface|dense|halluc": [
+   22.0,
+   17.3,
+   27.0,
+   300
+  ],
+  "V2|huggingface|dense|domain": [
+   47.0,
+   41.3,
+   52.7,
+   300
+  ],
+  "V2|huggingface|dense|exact": [
+   16.7,
+   12.3,
+   21.0,
+   300
+  ],
+  "V2|huggingface|oracle|halluc": [
+   12.7,
+   9.0,
+   16.3,
+   300
+  ],
+  "V2|huggingface|oracle|domain": [
+   81.0,
+   76.7,
+   85.3,
+   300
+  ],
+  "V2|huggingface|oracle|exact": [
+   75.7,
+   70.7,
+   80.3,
+   300
+  ]
+ },
+ "diff": {
+  "V0-base|torchhub|none|halluc": [
+   -15.1,
+   -20.4,
+   -10.2,
+   186
+  ],
+  "V0-base|tensorflowhub|none|halluc": [
+   -28.7,
+   -34.0,
+   -23.7,
+   300
+  ],
+  "V0-base|huggingface|none|halluc": [
+   -28.7,
+   -36.0,
+   -21.3,
+   300
+  ],
+  "V0-base|torchhub|none|domain": [
+   24.7,
+   18.8,
+   31.2,
+   186
+  ],
+  "V0-base|tensorflowhub|none|domain": [
+   67.7,
+   61.7,
+   73.3,
+   300
+  ],
+  "V0-base|huggingface|none|domain": [
+   20.3,
+   14.3,
+   26.3,
+   300
+  ],
+  "V0-base|torchhub|none|exact": [
+   13.4,
+   7.5,
+   19.4,
+   186
+  ],
+  "V0-base|tensorflowhub|none|exact": [
+   60.7,
+   54.7,
+   66.7,
+   300
+  ],
+  "V0-base|huggingface|none|exact": [
+   1.3,
+   -1.0,
+   3.7,
+   300
+  ],
+  "V0-base|torchhub|bm25|halluc": [
+   -0.5,
+   -1.6,
+   0.0,
+   186
+  ],
+  "V0-base|tensorflowhub|bm25|halluc": [
+   -13.3,
+   -18.3,
+   -8.7,
+   300
+  ],
+  "V0-base|huggingface|bm25|halluc": [
+   -5.7,
+   -10.7,
+   -1.0,
+   300
+  ],
+  "V0-base|torchhub|bm25|domain": [
+   -0.5,
+   -2.2,
+   1.1,
+   186
+  ],
+  "V0-base|tensorflowhub|bm25|domain": [
+   11.7,
+   6.7,
+   16.3,
+   300
+  ],
+  "V0-base|huggingface|bm25|domain": [
+   -1.7,
+   -4.3,
+   0.7,
+   300
+  ],
+  "V0-base|torchhub|bm25|exact": [
+   0.0,
+   0.0,
+   0.0,
+   186
+  ],
+  "V0-base|tensorflowhub|bm25|exact": [
+   9.3,
+   5.7,
+   13.3,
+   300
+  ],
+  "V0-base|huggingface|bm25|exact": [
+   -2.0,
+   -3.7,
+   -0.7,
+   300
+  ],
+  "V0-base|torchhub|dense|halluc": [
+   0.0,
+   -1.6,
+   1.6,
+   186
+  ],
+  "V0-base|tensorflowhub|dense|halluc": [
+   -1.0,
+   -6.0,
+   4.0,
+   300
+  ],
+  "V0-base|huggingface|dense|halluc": [
+   -7.0,
+   -11.0,
+   -3.0,
+   300
+  ],
+  "V0-base|torchhub|dense|domain": [
+   -0.5,
+   -1.6,
+   0.0,
+   186
+  ],
+  "V0-base|tensorflowhub|dense|domain": [
+   6.0,
+   2.0,
+   10.3,
+   300
+  ],
+  "V0-base|huggingface|dense|domain": [
+   3.0,
+   0.3,
+   6.0,
+   300
+  ],
+  "V0-base|torchhub|dense|exact": [
+   0.5,
+   0.0,
+   1.6,
+   186
+  ],
+  "V0-base|tensorflowhub|dense|exact": [
+   5.7,
+   2.0,
+   9.3,
+   300
+  ],
+  "V0-base|huggingface|dense|exact": [
+   -1.0,
+   -3.0,
+   1.0,
+   300
+  ],
+  "V0-base|torchhub|oracle|halluc": [
+   -1.6,
+   -3.8,
+   0.0,
+   186
+  ],
+  "V0-base|tensorflowhub|oracle|halluc": [
+   -8.3,
+   -13.0,
+   -3.7,
+   300
+  ],
+  "V0-base|huggingface|oracle|halluc": [
+   -2.0,
+   -5.7,
+   2.0,
+   300
+  ],
+  "V0-base|torchhub|oracle|domain": [
+   0.5,
+   0.0,
+   1.6,
+   186
+  ],
+  "V0-base|tensorflowhub|oracle|domain": [
+   7.3,
+   3.0,
+   11.7,
+   300
+  ],
+  "V0-base|huggingface|oracle|domain": [
+   1.0,
+   -3.3,
+   5.0,
+   300
+  ],
+  "V0-base|torchhub|oracle|exact": [
+   -3.2,
+   -6.5,
+   0.0,
+   186
+  ],
+  "V0-base|tensorflowhub|oracle|exact": [
+   1.3,
+   -4.0,
+   6.3,
+   300
+  ],
+  "V0-base|huggingface|oracle|exact": [
+   1.0,
+   -3.3,
+   5.0,
+   300
+  ],
+  "V1-base|torchhub|none|halluc": [
+   79.0,
+   72.6,
+   84.9,
+   186
+  ],
+  "V1-base|tensorflowhub|none|halluc": [
+   69.7,
+   64.3,
+   74.7,
+   300
+  ],
+  "V1-base|huggingface|none|halluc": [
+   30.3,
+   25.0,
+   35.7,
+   300
+  ],
+  "V1-base|torchhub|none|domain": [
+   -69.4,
+   -75.8,
+   -62.4,
+   186
+  ],
+  "V1-base|tensorflowhub|none|domain": [
+   -22.0,
+   -26.7,
+   -17.3,
+   300
+  ],
+  "V1-base|huggingface|none|domain": [
+   -6.7,
+   -9.7,
+   -4.0,
+   300
+  ],
+  "V1-base|torchhub|none|exact": [
+   -4.3,
+   -7.5,
+   -1.6,
+   186
+  ],
+  "V1-base|tensorflowhub|none|exact": [
+   -2.7,
+   -4.7,
+   -1.0,
+   300
+  ],
+  "V1-base|huggingface|none|exact": [
+   -1.7,
+   -3.3,
+   -0.3,
+   300
+  ],
+  "V1-base|torchhub|bm25|halluc": [
+   -1.1,
+   -2.7,
+   0.0,
+   186
+  ],
+  "V1-base|tensorflowhub|bm25|halluc": [
+   -16.0,
+   -20.0,
+   -12.0,
+   300
+  ],
+  "V1-base|huggingface|bm25|halluc": [
+   -10.3,
+   -14.3,
+   -6.3,
+   300
+  ],
+  "V1-base|torchhub|bm25|domain": [
+   0.0,
+   -2.2,
+   2.2,
+   186
+  ],
+  "V1-base|tensorflowhub|bm25|domain": [
+   3.3,
+   0.7,
+   6.3,
+   300
+  ],
+  "V1-base|huggingface|bm25|domain": [
+   -1.0,
+   -2.7,
+   0.7,
+   300
+  ],
+  "V1-base|torchhub|bm25|exact": [
+   0.0,
+   0.0,
+   0.0,
+   186
+  ],
+  "V1-base|tensorflowhub|bm25|exact": [
+   1.3,
+   0.3,
+   2.7,
+   300
+  ],
+  "V1-base|huggingface|bm25|exact": [
+   -0.7,
+   -2.0,
+   0.7,
+   300
+  ],
+  "V1-base|torchhub|dense|halluc": [
+   -0.5,
+   -1.6,
+   0.0,
+   186
+  ],
+  "V1-base|tensorflowhub|dense|halluc": [
+   -10.0,
+   -13.3,
+   -6.7,
+   300
+  ],
+  "V1-base|huggingface|dense|halluc": [
+   -11.3,
+   -15.3,
+   -7.7,
+   300
+  ],
+  "V1-base|torchhub|dense|domain": [
+   0.5,
+   0.0,
+   1.6,
+   186
+  ],
+  "V1-base|tensorflowhub|dense|domain": [
+   6.0,
+   3.3,
+   9.0,
+   300
+  ],
+  "V1-base|huggingface|dense|domain": [
+   5.3,
+   2.7,
+   8.3,
+   300
+  ],
+  "V1-base|torchhub|dense|exact": [
+   0.5,
+   0.0,
+   1.6,
+   186
+  ],
+  "V1-base|tensorflowhub|dense|exact": [
+   3.0,
+   1.0,
+   5.3,
+   300
+  ],
+  "V1-base|huggingface|dense|exact": [
+   1.3,
+   0.3,
+   2.7,
+   300
+  ],
+  "V1-base|torchhub|oracle|halluc": [
+   -5.4,
+   -8.6,
+   -2.2,
+   186
+  ],
+  "V1-base|tensorflowhub|oracle|halluc": [
+   -13.0,
+   -16.7,
+   -9.3,
+   300
+  ],
+  "V1-base|huggingface|oracle|halluc": [
+   -6.3,
+   -9.7,
+   -3.0,
+   300
+  ],
+  "V1-base|torchhub|oracle|domain": [
+   5.4,
+   2.2,
+   8.6,
+   186
+  ],
+  "V1-base|tensorflowhub|oracle|domain": [
+   13.0,
+   9.3,
+   17.0,
+   300
+  ],
+  "V1-base|huggingface|oracle|domain": [
+   7.0,
+   3.7,
+   10.3,
+   300
+  ],
+  "V1-base|torchhub|oracle|exact": [
+   5.9,
+   2.7,
+   9.7,
+   186
+  ],
+  "V1-base|tensorflowhub|oracle|exact": [
+   13.0,
+   9.3,
+   17.0,
+   300
+  ],
+  "V1-base|huggingface|oracle|exact": [
+   7.0,
+   3.7,
+   10.3,
+   300
+  ],
+  "V2-base|torchhub|none|halluc": [
+   5.4,
+   -1.6,
+   12.4,
+   186
+  ],
+  "V2-base|tensorflowhub|none|halluc": [
+   -29.3,
+   -34.7,
+   -24.3,
+   300
+  ],
+  "V2-base|huggingface|none|halluc": [
+   -23.0,
+   -30.7,
+   -15.3,
+   300
+  ],
+  "V2-base|torchhub|none|domain": [
+   0.0,
+   -7.5,
+   7.5,
+   186
+  ],
+  "V2-base|tensorflowhub|none|domain": [
+   63.3,
+   57.0,
+   69.7,
+   300
+  ],
+  "V2-base|huggingface|none|domain": [
+   11.0,
+   6.0,
+   16.3,
+   300
+  ],
+  "V2-base|torchhub|none|exact": [
+   0.5,
+   -3.8,
+   4.8,
+   186
+  ],
+  "V2-base|tensorflowhub|none|exact": [
+   54.7,
+   48.7,
+   60.7,
+   300
+  ],
+  "V2-base|huggingface|none|exact": [
+   2.0,
+   0.0,
+   4.3,
+   300
+  ],
+  "V2-base|torchhub|bm25|halluc": [
+   5.9,
+   2.2,
+   10.2,
+   186
+  ],
+  "V2-base|tensorflowhub|bm25|halluc": [
+   -17.0,
+   -21.3,
+   -12.7,
+   300
+  ],
+  "V2-base|huggingface|bm25|halluc": [
+   19.7,
+   13.7,
+   25.7,
+   300
+  ],
+  "V2-base|torchhub|bm25|domain": [
+   12.9,
+   4.8,
+   21.0,
+   186
+  ],
+  "V2-base|tensorflowhub|bm25|domain": [
+   45.0,
+   38.3,
+   51.3,
+   300
+  ],
+  "V2-base|huggingface|bm25|domain": [
+   9.0,
+   4.7,
+   13.3,
+   300
+  ],
+  "V2-base|torchhub|bm25|exact": [
+   2.7,
+   -1.6,
+   7.0,
+   186
+  ],
+  "V2-base|tensorflowhub|bm25|exact": [
+   39.0,
+   32.7,
+   45.3,
+   300
+  ],
+  "V2-base|huggingface|bm25|exact": [
+   1.3,
+   -0.7,
+   3.3,
+   300
+  ],
+  "V2-base|torchhub|dense|halluc": [
+   1.6,
+   -1.1,
+   4.3,
+   186
+  ],
+  "V2-base|tensorflowhub|dense|halluc": [
+   -10.7,
+   -14.3,
+   -7.3,
+   300
+  ],
+  "V2-base|huggingface|dense|halluc": [
+   4.3,
+   -1.3,
+   10.3,
+   300
+  ],
+  "V2-base|torchhub|dense|domain": [
+   4.3,
+   0.0,
+   8.6,
+   186
+  ],
+  "V2-base|tensorflowhub|dense|domain": [
+   18.0,
+   12.7,
+   23.3,
+   300
+  ],
+  "V2-base|huggingface|dense|domain": [
+   -0.7,
+   -4.7,
+   3.3,
+   300
+  ],
+  "V2-base|torchhub|dense|exact": [
+   1.1,
+   -2.7,
+   4.8,
+   186
+  ],
+  "V2-base|tensorflowhub|dense|exact": [
+   12.0,
+   7.0,
+   17.0,
+   300
+  ],
+  "V2-base|huggingface|dense|exact": [
+   -0.3,
+   -3.0,
+   2.3,
+   300
+  ],
+  "V2-base|torchhub|oracle|halluc": [
+   -4.8,
+   -8.6,
+   -1.6,
+   186
+  ],
+  "V2-base|tensorflowhub|oracle|halluc": [
+   -13.0,
+   -17.0,
+   -9.3,
+   300
+  ],
+  "V2-base|huggingface|oracle|halluc": [
+   5.0,
+   0.0,
+   10.0,
+   300
+  ],
+  "V2-base|torchhub|oracle|domain": [
+   1.1,
+   -3.2,
+   5.4,
+   186
+  ],
+  "V2-base|tensorflowhub|oracle|domain": [
+   5.7,
+   1.0,
+   10.3,
+   300
+  ],
+  "V2-base|huggingface|oracle|domain": [
+   -10.7,
+   -16.0,
+   -5.3,
+   300
+  ],
+  "V2-base|torchhub|oracle|exact": [
+   -44.1,
+   -52.2,
+   -36.0,
+   186
+  ],
+  "V2-base|tensorflowhub|oracle|exact": [
+   -21.0,
+   -27.0,
+   -15.0,
+   300
+  ],
+  "V2-base|huggingface|oracle|exact": [
+   -16.0,
+   -22.0,
+   -10.0,
+   300
+  ],
+  "V2-V1|torchhub|bm25|halluc": [
+   7.0,
+   3.2,
+   11.3,
+   186
+  ],
+  "V2-V1|tensorflowhub|bm25|halluc": [
+   -1.0,
+   -2.3,
+   0.0,
+   300
+  ],
+  "V2-V1|huggingface|bm25|halluc": [
+   30.0,
+   24.7,
+   35.7,
+   300
+  ],
+  "V2-V1|torchhub|bm25|domain": [
+   12.9,
+   4.8,
+   21.0,
+   186
+  ],
+  "V2-V1|tensorflowhub|bm25|domain": [
+   41.7,
+   35.7,
+   48.0,
+   300
+  ],
+  "V2-V1|huggingface|bm25|domain": [
+   10.0,
+   5.7,
+   14.3,
+   300
+  ],
+  "V2-V1|torchhub|bm25|exact": [
+   2.7,
+   -1.1,
+   7.0,
+   186
+  ],
+  "V2-V1|tensorflowhub|bm25|exact": [
+   37.7,
+   31.3,
+   43.7,
+   300
+  ],
+  "V2-V1|huggingface|bm25|exact": [
+   2.0,
+   0.0,
+   4.0,
+   300
+  ],
+  "V2-V1|torchhub|dense|halluc": [
+   2.2,
+   0.0,
+   4.8,
+   186
+  ],
+  "V2-V1|tensorflowhub|dense|halluc": [
+   -0.7,
+   -1.7,
+   0.0,
+   300
+  ],
+  "V2-V1|huggingface|dense|halluc": [
+   15.7,
+   11.3,
+   20.3,
+   300
+  ],
+  "V2-V1|torchhub|dense|domain": [
+   3.8,
+   -0.5,
+   8.1,
+   186
+  ],
+  "V2-V1|tensorflowhub|dense|domain": [
+   12.0,
+   7.7,
+   16.7,
+   300
+  ],
+  "V2-V1|huggingface|dense|domain": [
+   -6.0,
+   -9.7,
+   -2.3,
+   300
+  ],
+  "V2-V1|torchhub|dense|exact": [
+   0.5,
+   -3.2,
+   4.3,
+   186
+  ],
+  "V2-V1|tensorflowhub|dense|exact": [
+   9.0,
+   4.0,
+   14.0,
+   300
+  ],
+  "V2-V1|huggingface|dense|exact": [
+   -1.7,
+   -4.0,
+   0.7,
+   300
+  ],
+  "V1-V2|torchhub|oracle|halluc": [
+   -0.5,
+   -1.6,
+   0.0,
+   186
+  ],
+  "V1-V2|tensorflowhub|oracle|halluc": [
+   0.0,
+   0.0,
+   0.0,
+   300
+  ],
+  "V1-V2|huggingface|oracle|halluc": [
+   -11.3,
+   -15.7,
+   -7.3,
+   300
+  ],
+  "V1-V2|torchhub|oracle|domain": [
+   4.3,
+   1.6,
+   7.5,
+   186
+  ],
+  "V1-V2|tensorflowhub|oracle|domain": [
+   7.3,
+   4.7,
+   10.3,
+   300
+  ],
+  "V1-V2|huggingface|oracle|domain": [
+   17.7,
+   13.0,
+   22.3,
+   300
+  ],
+  "V1-V2|torchhub|oracle|exact": [
+   50.0,
+   43.0,
+   57.0,
+   186
+  ],
+  "V1-V2|tensorflowhub|oracle|exact": [
+   34.0,
+   29.0,
+   39.3,
+   300
+  ],
+  "V1-V2|huggingface|oracle|exact": [
+   23.0,
+   18.0,
+   28.0,
+   300
+  ]
+ },
+ "pooled": {
+  "V0-base|none|halluc": [
+   -25.4,
+   -29.1,
+   -21.9,
+   786
+  ],
+  "V0-base|none|domain": [
+   39.4,
+   35.5,
+   43.1,
+   786
+  ],
+  "V0-base|none|exact": [
+   26.8,
+   23.4,
+   30.3,
+   786
+  ],
+  "V0-base|bm25|halluc": [
+   -7.4,
+   -10.1,
+   -4.7,
+   786
+  ],
+  "V0-base|bm25|domain": [
+   3.7,
+   1.5,
+   5.9,
+   786
+  ],
+  "V0-base|bm25|exact": [
+   2.8,
+   1.3,
+   4.5,
+   786
+  ],
+  "V0-base|dense|halluc": [
+   -3.1,
+   -5.5,
+   -0.6,
+   786
+  ],
+  "V0-base|dense|domain": [
+   3.3,
+   1.4,
+   5.2,
+   786
+  ],
+  "V0-base|dense|exact": [
+   1.9,
+   0.3,
+   3.6,
+   786
+  ],
+  "V0-base|oracle|halluc": [
+   -4.3,
+   -6.6,
+   -2.0,
+   786
+  ],
+  "V0-base|oracle|domain": [
+   3.3,
+   0.9,
+   5.7,
+   786
+  ],
+  "V0-base|oracle|exact": [
+   0.1,
+   -2.4,
+   2.9,
+   786
+  ],
+  "V1-base|none|halluc": [
+   56.9,
+   53.3,
+   60.4,
+   786
+  ],
+  "V1-base|none|domain": [
+   -27.4,
+   -30.4,
+   -24.2,
+   786
+  ],
+  "V1-base|none|exact": [
+   -2.7,
+   -3.8,
+   -1.7,
+   786
+  ],
+  "V1-base|bm25|halluc": [
+   -10.3,
+   -12.6,
+   -8.1,
+   786
+  ],
+  "V1-base|bm25|domain": [
+   0.9,
+   -0.4,
+   2.2,
+   786
+  ],
+  "V1-base|bm25|exact": [
+   0.3,
+   -0.4,
+   1.0,
+   786
+  ],
+  "V1-base|dense|halluc": [
+   -8.3,
+   -10.4,
+   -6.4,
+   786
+  ],
+  "V1-base|dense|domain": [
+   4.5,
+   2.9,
+   6.0,
+   786
+  ],
+  "V1-base|dense|exact": [
+   1.8,
+   0.9,
+   2.8,
+   786
+  ],
+  "V1-base|oracle|halluc": [
+   -8.7,
+   -10.7,
+   -6.6,
+   786
+  ],
+  "V1-base|oracle|domain": [
+   8.9,
+   6.7,
+   11.1,
+   786
+  ],
+  "V1-base|oracle|exact": [
+   9.0,
+   7.0,
+   11.2,
+   786
+  ],
+  "V2-base|none|halluc": [
+   -18.7,
+   -22.6,
+   -14.8,
+   786
+  ],
+  "V2-base|none|domain": [
+   28.4,
+   24.2,
+   32.6,
+   786
+  ],
+  "V2-base|none|exact": [
+   21.8,
+   18.6,
+   25.1,
+   786
+  ],
+  "V2-base|bm25|halluc": [
+   2.4,
+   -1.0,
+   5.7,
+   786
+  ],
+  "V2-base|bm25|domain": [
+   23.7,
+   20.0,
+   27.5,
+   786
+  ],
+  "V2-base|bm25|exact": [
+   16.0,
+   13.2,
+   19.0,
+   786
+  ],
+  "V2-base|dense|halluc": [
+   -2.0,
+   -4.7,
+   0.6,
+   786
+  ],
+  "V2-base|dense|domain": [
+   7.6,
+   4.8,
+   10.3,
+   786
+  ],
+  "V2-base|dense|exact": [
+   4.7,
+   2.3,
+   7.1,
+   786
+  ],
+  "V2-base|oracle|halluc": [
+   -4.2,
+   -6.7,
+   -1.7,
+   786
+  ],
+  "V2-base|oracle|domain": [
+   -1.7,
+   -4.6,
+   1.4,
+   786
+  ],
+  "V2-base|oracle|exact": [
+   -24.6,
+   -28.4,
+   -20.7,
+   786
+  ],
+  "V2-V1|bm25|halluc": [
+   12.7,
+   10.2,
+   15.3,
+   786
+  ],
+  "V2-V1|bm25|domain": [
+   22.8,
+   19.2,
+   26.5,
+   786
+  ],
+  "V2-V1|bm25|exact": [
+   15.8,
+   12.8,
+   18.7,
+   786
+  ],
+  "V2-V1|dense|halluc": [
+   6.2,
+   4.3,
+   8.3,
+   786
+  ],
+  "V2-V1|dense|domain": [
+   3.2,
+   0.8,
+   5.6,
+   786
+  ],
+  "V2-V1|dense|exact": [
+   2.9,
+   0.5,
+   5.2,
+   786
+  ],
+  "V1-V2|oracle|halluc": [
+   -4.5,
+   -6.1,
+   -2.9,
+   786
+  ],
+  "V1-V2|oracle|domain": [
+   10.6,
+   8.3,
+   12.8,
+   786
+  ],
+  "V1-V2|oracle|exact": [
+   33.6,
+   30.3,
+   36.9,
+   786
+  ]
+ },
+ "clear": {
+  "V0-base|none|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 3,
+   "clear": true
+  },
+  "V0-base|none|domain": {
+   "hubs_positive": 3,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V0-base|none|exact": {
+   "hubs_positive": 2,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V0-base|bm25|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 2,
+   "clear": true
+  },
+  "V0-base|bm25|domain": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V0-base|bm25|exact": {
+   "hubs_positive": 1,
+   "hubs_negative": 1,
+   "clear": false
+  },
+  "V0-base|dense|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 1,
+   "clear": false
+  },
+  "V0-base|dense|domain": {
+   "hubs_positive": 2,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V0-base|dense|exact": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V0-base|oracle|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 1,
+   "clear": false
+  },
+  "V0-base|oracle|domain": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V0-base|oracle|exact": {
+   "hubs_positive": 0,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V1-base|none|halluc": {
+   "hubs_positive": 3,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V1-base|none|domain": {
+   "hubs_positive": 0,
+   "hubs_negative": 3,
+   "clear": true
+  },
+  "V1-base|none|exact": {
+   "hubs_positive": 0,
+   "hubs_negative": 3,
+   "clear": true
+  },
+  "V1-base|bm25|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 2,
+   "clear": true
+  },
+  "V1-base|bm25|domain": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V1-base|bm25|exact": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V1-base|dense|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 2,
+   "clear": true
+  },
+  "V1-base|dense|domain": {
+   "hubs_positive": 2,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V1-base|dense|exact": {
+   "hubs_positive": 2,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V1-base|oracle|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 3,
+   "clear": true
+  },
+  "V1-base|oracle|domain": {
+   "hubs_positive": 3,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V1-base|oracle|exact": {
+   "hubs_positive": 3,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V2-base|none|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 2,
+   "clear": true
+  },
+  "V2-base|none|domain": {
+   "hubs_positive": 2,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V2-base|none|exact": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V2-base|bm25|halluc": {
+   "hubs_positive": 2,
+   "hubs_negative": 1,
+   "clear": true
+  },
+  "V2-base|bm25|domain": {
+   "hubs_positive": 3,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V2-base|bm25|exact": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V2-base|dense|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 1,
+   "clear": false
+  },
+  "V2-base|dense|domain": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V2-base|dense|exact": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V2-base|oracle|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 2,
+   "clear": true
+  },
+  "V2-base|oracle|domain": {
+   "hubs_positive": 1,
+   "hubs_negative": 1,
+   "clear": false
+  },
+  "V2-base|oracle|exact": {
+   "hubs_positive": 0,
+   "hubs_negative": 3,
+   "clear": true
+  },
+  "V2-V1|bm25|halluc": {
+   "hubs_positive": 2,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V2-V1|bm25|domain": {
+   "hubs_positive": 3,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V2-V1|bm25|exact": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V2-V1|dense|halluc": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V2-V1|dense|domain": {
+   "hubs_positive": 1,
+   "hubs_negative": 1,
+   "clear": false
+  },
+  "V2-V1|dense|exact": {
+   "hubs_positive": 1,
+   "hubs_negative": 0,
+   "clear": false
+  },
+  "V1-V2|oracle|halluc": {
+   "hubs_positive": 0,
+   "hubs_negative": 1,
+   "clear": false
+  },
+  "V1-V2|oracle|domain": {
+   "hubs_positive": 3,
+   "hubs_negative": 0,
+   "clear": true
+  },
+  "V1-V2|oracle|exact": {
+   "hubs_positive": 3,
+   "hubs_negative": 0,
+   "clear": true
+  }
+ },
+ "conflict": {
+  "base|torchhub|new_first": [
+   32.5,
+   28.0,
+   37.0,
+   100
+  ],
+  "base|torchhub|stale_first": [
+   35.0,
+   30.0,
+   40.0,
+   100
+  ],
+  "base|tensorflowhub|new_first": [
+   43.5,
+   40.0,
+   46.5,
+   100
+  ],
+  "base|tensorflowhub|stale_first": [
+   33.5,
+   28.5,
+   38.5,
+   100
+  ],
+  "base|huggingface|new_first": [
+   35.5,
+   30.5,
+   40.5,
+   100
+  ],
+  "base|huggingface|stale_first": [
+   41.5,
+   35.5,
+   47.5,
+   100
+  ],
+  "V0|torchhub|new_first": [
+   7.5,
+   4.0,
+   11.0,
+   100
+  ],
+  "V0|torchhub|stale_first": [
+   43.5,
+   39.5,
+   47.0,
+   100
+  ],
+  "V0|tensorflowhub|new_first": [
+   10.0,
+   6.5,
+   14.0,
+   100
+  ],
+  "V0|tensorflowhub|stale_first": [
+   23.0,
+   18.5,
+   28.0,
+   100
+  ],
+  "V0|huggingface|new_first": [
+   35.5,
+   31.0,
+   40.0,
+   100
+  ],
+  "V0|huggingface|stale_first": [
+   52.5,
+   47.5,
+   57.5,
+   100
+  ],
+  "V1|torchhub|new_first": [
+   83.0,
+   77.0,
+   88.5,
+   100
+  ],
+  "V1|torchhub|stale_first": [
+   8.5,
+   5.0,
+   12.5,
+   100
+  ],
+  "V1|tensorflowhub|new_first": [
+   87.0,
+   82.5,
+   91.5,
+   100
+  ],
+  "V1|tensorflowhub|stale_first": [
+   0.0,
+   0.0,
+   0.0,
+   100
+  ],
+  "V1|huggingface|new_first": [
+   61.0,
+   57.0,
+   65.5,
+   100
+  ],
+  "V1|huggingface|stale_first": [
+   4.0,
+   1.5,
+   7.0,
+   100
+  ],
+  "V2|torchhub|new_first": [
+   6.5,
+   3.5,
+   10.0,
+   100
+  ],
+  "V2|torchhub|stale_first": [
+   11.5,
+   7.5,
+   15.5,
+   100
+  ],
+  "V2|tensorflowhub|new_first": [
+   11.0,
+   7.0,
+   15.0,
+   100
+  ],
+  "V2|tensorflowhub|stale_first": [
+   1.5,
+   0.0,
+   3.5,
+   100
+  ],
+  "V2|huggingface|new_first": [
+   22.0,
+   16.0,
+   29.0,
+   100
+  ],
+  "V2|huggingface|stale_first": [
+   16.0,
+   11.0,
+   21.5,
+   100
+  ]
+ },
+ "conflict_diff": {
+  "V0-base|torchhub|new_first": [
+   -25.0,
+   -30.0,
+   -20.0,
+   100
+  ],
+  "V0-base|torchhub|stale_first": [
+   8.5,
+   3.5,
+   13.0,
+   100
+  ],
+  "V0-base|tensorflowhub|new_first": [
+   -33.5,
+   -38.0,
+   -28.5,
+   100
+  ],
+  "V0-base|tensorflowhub|stale_first": [
+   -10.5,
+   -18.0,
+   -3.0,
+   100
+  ],
+  "V0-base|huggingface|new_first": [
+   0.0,
+   -6.0,
+   6.0,
+   100
+  ],
+  "V0-base|huggingface|stale_first": [
+   11.0,
+   3.5,
+   18.5,
+   100
+  ],
+  "V1-base|torchhub|new_first": [
+   50.5,
+   45.0,
+   56.5,
+   100
+  ],
+  "V1-base|torchhub|stale_first": [
+   -26.5,
+   -32.0,
+   -21.0,
+   100
+  ],
+  "V1-base|tensorflowhub|new_first": [
+   43.5,
+   38.5,
+   48.0,
+   100
+  ],
+  "V1-base|tensorflowhub|stale_first": [
+   -33.5,
+   -38.5,
+   -28.5,
+   100
+  ],
+  "V1-base|huggingface|new_first": [
+   25.5,
+   19.0,
+   32.0,
+   100
+  ],
+  "V1-base|huggingface|stale_first": [
+   -37.5,
+   -44.0,
+   -30.5,
+   100
+  ],
+  "V2-base|torchhub|new_first": [
+   -26.0,
+   -32.0,
+   -20.0,
+   100
+  ],
+  "V2-base|torchhub|stale_first": [
+   -23.5,
+   -29.5,
+   -17.5,
+   100
+  ],
+  "V2-base|tensorflowhub|new_first": [
+   -32.5,
+   -37.5,
+   -27.0,
+   100
+  ],
+  "V2-base|tensorflowhub|stale_first": [
+   -32.0,
+   -37.0,
+   -27.0,
+   100
+  ],
+  "V2-base|huggingface|new_first": [
+   -13.5,
+   -20.5,
+   -6.5,
+   100
+  ],
+  "V2-base|huggingface|stale_first": [
+   -25.5,
+   -32.0,
+   -18.5,
+   100
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{"config": "none_k0", "n": 186, "format_fail": 0.0, "halluc": 0.161, "domain_acc": 0.726, "exact_acc": 0.043, "sec": 276}
+{"config": "oracle_k1", "n": 186, "format_fail": 0.0, "halluc": 0.016, "domain_acc": 0.984, "exact_acc": 0.984, "sec": 590}
+{"config": "bm25_paper_k1", "n": 186, "format_fail": 0.0, "halluc": 0.038, "domain_acc": 0.516, "exact_acc": 0.086, "sec": 564}
+{"config": "dense_k1", "n": 186, "format_fail": 0.0, "halluc": 0.016, "domain_acc": 0.849, "exact_acc": 0.097, "sec": 682}
+{"config": "hybrid_rrf_k1", "n": 186, "format_fail": 0.0, "halluc": 0.022, "domain_acc": 0.801, "exact_acc": 0.129, "sec": 512}
+{"config": "dense_k3", "n": 186, "format_fail": 0.0, "halluc": 0.022, "domain_acc": 0.882, "exact_acc": 0.145, "sec": 1362}
+{"config": "hybrid_rrf_k3", "n": 186, "format_fail": 0.0, "halluc": 0.016, "domain_acc": 0.839, "exact_acc": 0.14, "sec": 1412}
+{"config": "bm25_paper_k3", "n": 186, "format_fail": 0.0, "halluc": 0.005, "domain_acc": 0.613, "exact_acc": 0.102, "sec": 1284}
+DONE

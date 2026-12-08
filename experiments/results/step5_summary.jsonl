@@ -1,0 +1,175 @@
+{"start": "qwen2.5-coder:7b", "at": "2026-11-20 19:21:17"}
+{"step5": "single", "hub": "torchhub", "mutation": "control", "n": 183, "follow": 1.0, "sec": 568}
+{"step5": "single", "hub": "torchhub", "mutation": "rename", "n": 183, "follow": 0.967, "mixed_or_other": 0.033, "sec": 550}
+{"step5": "single", "hub": "torchhub", "mutation": "move", "n": 183, "follow": 0.978, "stale": 0.022, "sec": 566}
+{"step5": "single", "hub": "torchhub", "mutation": "swap", "n": 155, "follow": 0.865, "mixed_or_other": 0.084, "stale": 0.052, "sec": 461}
+{"step5": "single", "hub": "torchhub", "mutation": "rename_hint", "n": 183, "follow": 0.94, "mixed_or_other": 0.06, "sec": 612}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.26, "mixed_or_other": 0.01, "stale": 0.73, "sec": 484}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.38, "mixed_or_other": 0.02, "stale": 0.6, "sec": 488}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.37, "mixed_or_other": 0.01, "stale": 0.62, "sec": 501}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.95, "mixed_or_other": 0.02, "stale": 0.03, "sec": 510}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.84, "mixed_or_other": 0.02, "stale": 0.14, "sec": 522}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.98, "mixed_or_other": 0.02, "sec": 522}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.98, "mixed_or_other": 0.02, "sec": 311}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.21, "stale": 0.79, "sec": 475}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "stale": 1.0, "sec": 488}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.25, "stale": 0.75, "sec": 504}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.73, "stale": 0.27, "sec": 510}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.09, "stale": 0.91, "sec": 515}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 524}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.98, "stale": 0.02, "sec": 311}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "control", "n": 150, "follow": 0.993, "mixed_or_other": 0.007, "sec": 351}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "rename", "n": 150, "follow": 0.987, "mixed_or_other": 0.007, "stale": 0.007, "sec": 311}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "move", "n": 150, "follow": 0.88, "mixed_or_other": 0.027, "stale": 0.093, "sec": 328}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "version", "n": 150, "follow": 0.993, "mixed_or_other": 0.007, "sec": 300}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "rename_hint", "n": 150, "follow": 0.66, "mixed_or_other": 0.007, "stale": 0.333, "sec": 376}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.06, "stale": 0.94, "sec": 323}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.14, "stale": 0.86, "sec": 299}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.06, "stale": 0.94, "sec": 274}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.61, "stale": 0.39, "sec": 292}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.43, "stale": 0.57, "sec": 218}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 223}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.99, "mixed_or_other": 0.01, "sec": 166}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "stale": 1.0, "sec": 291}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "stale": 1.0, "sec": 253}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "stale": 1.0, "sec": 257}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.27, "stale": 0.73, "sec": 263}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "stale": 1.0, "sec": 200}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 212}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.85, "mixed_or_other": 0.03, "stale": 0.12, "sec": 154}
+{"step5": "single", "hub": "huggingface", "mutation": "control", "n": 146, "follow": 0.966, "mixed_or_other": 0.034, "sec": 393}
+{"step5": "single", "hub": "huggingface", "mutation": "rename", "n": 146, "follow": 0.973, "mixed_or_other": 0.027, "sec": 372}
+{"step5": "single", "hub": "huggingface", "mutation": "move", "n": 146, "follow": 0.979, "mixed_or_other": 0.021, "sec": 368}
+{"step5": "single", "hub": "huggingface", "mutation": "rename_hint", "n": 146, "follow": 0.979, "mixed_or_other": 0.021, "sec": 408}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.23, "mixed_or_other": 0.03, "stale": 0.74, "sec": 390}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.52, "mixed_or_other": 0.01, "stale": 0.47, "sec": 391}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.27, "mixed_or_other": 0.01, "stale": 0.72, "sec": 291}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.98, "mixed_or_other": 0.01, "stale": 0.01, "sec": 299}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.81, "mixed_or_other": 0.01, "stale": 0.18, "sec": 176}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.99, "mixed_or_other": 0.01, "sec": 178}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.97, "mixed_or_other": 0.03, "sec": 152}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.38, "mixed_or_other": 0.01, "stale": 0.61, "sec": 378}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.03, "mixed_or_other": 0.01, "stale": 0.96, "sec": 372}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.39, "mixed_or_other": 0.01, "stale": 0.6, "sec": 285}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.88, "stale": 0.12, "sec": 288}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.26, "stale": 0.74, "sec": 165}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 182}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.97, "mixed_or_other": 0.03, "sec": 148}
+MODEL_DONE qwen2.5-coder:7b
+{"start": "llama3.1:8b", "at": "2026-11-21 00:50:46"}
+{"step5": "single", "hub": "torchhub", "mutation": "control", "n": 183, "follow": 0.907, "other": 0.093, "sec": 583}
+{"step5": "single", "hub": "torchhub", "mutation": "rename", "n": 183, "follow": 0.858, "mixed_or_other": 0.131, "stale": 0.011, "sec": 621}
+{"step5": "single", "hub": "torchhub", "mutation": "move", "n": 183, "follow": 0.907, "mixed_or_other": 0.044, "stale": 0.049, "sec": 630}
+{"step5": "single", "hub": "torchhub", "mutation": "swap", "n": 155, "follow": 0.794, "mixed_or_other": 0.161, "stale": 0.045, "sec": 514}
+{"step5": "single", "hub": "torchhub", "mutation": "rename_hint", "n": 183, "follow": 0.71, "mixed_or_other": 0.219, "stale": 0.071, "sec": 644}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.57, "mixed_or_other": 0.07, "stale": 0.36, "sec": 513}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.37, "mixed_or_other": 0.06, "stale": 0.57, "sec": 524}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.53, "mixed_or_other": 0.08, "stale": 0.39, "sec": 534}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.55, "mixed_or_other": 0.07, "stale": 0.38, "sec": 539}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.82, "mixed_or_other": 0.05, "stale": 0.13, "sec": 560}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.96, "mixed_or_other": 0.04, "sec": 558}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.88, "mixed_or_other": 0.12, "sec": 335}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.06, "stale": 0.94, "sec": 514}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.4, "stale": 0.6, "sec": 524}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.03, "stale": 0.97, "sec": 532}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.61, "stale": 0.39, "sec": 544}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.05, "stale": 0.95, "sec": 550}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.99, "mixed_or_other": 0.01, "sec": 562}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.9, "mixed_or_other": 0.09, "stale": 0.01, "sec": 338}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "control", "n": 150, "follow": 0.98, "mixed_or_other": 0.02, "sec": 397}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "rename", "n": 150, "follow": 0.987, "mixed_or_other": 0.007, "stale": 0.007, "sec": 366}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "move", "n": 150, "follow": 0.653, "mixed_or_other": 0.107, "stale": 0.24, "sec": 381}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "version", "n": 150, "follow": 0.973, "mixed_or_other": 0.02, "stale": 0.007, "sec": 363}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "rename_hint", "n": 150, "follow": 0.96, "mixed_or_other": 0.033, "stale": 0.007, "sec": 429}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.87, "mixed_or_other": 0.04, "stale": 0.09, "sec": 361}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.71, "mixed_or_other": 0.03, "stale": 0.26, "sec": 342}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.9, "mixed_or_other": 0.02, "stale": 0.08, "sec": 345}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.77, "mixed_or_other": 0.04, "stale": 0.19, "sec": 346}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.95, "stale": 0.05, "sec": 359}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 368}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.97, "mixed_or_other": 0.03, "sec": 256}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.04, "stale": 0.96, "sec": 343}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "mixed_or_other": 0.04, "stale": 0.96, "sec": 350}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "mixed_or_other": 0.04, "stale": 0.96, "sec": 368}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.06, "mixed_or_other": 0.03, "stale": 0.91, "sec": 364}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "stale": 1.0, "sec": 374}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.98, "stale": 0.02, "sec": 389}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.49, "mixed_or_other": 0.2, "stale": 0.31, "sec": 257}
+{"step5": "single", "hub": "huggingface", "mutation": "control", "n": 146, "follow": 0.918, "mixed_or_other": 0.082, "sec": 417}
+{"step5": "single", "hub": "huggingface", "mutation": "rename", "n": 146, "follow": 0.918, "mixed_or_other": 0.082, "sec": 404}
+{"step5": "single", "hub": "huggingface", "mutation": "move", "n": 146, "follow": 0.932, "mixed_or_other": 0.068, "sec": 401}
+{"step5": "single", "hub": "huggingface", "mutation": "rename_hint", "n": 146, "follow": 0.897, "mixed_or_other": 0.075, "stale": 0.027, "sec": 428}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.7, "mixed_or_other": 0.03, "stale": 0.27, "sec": 428}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.2, "mixed_or_other": 0.03, "stale": 0.77, "sec": 423}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.74, "mixed_or_other": 0.03, "stale": 0.23, "sec": 444}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.52, "mixed_or_other": 0.03, "stale": 0.45, "sec": 441}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.95, "mixed_or_other": 0.04, "stale": 0.01, "sec": 458}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.96, "mixed_or_other": 0.04, "sec": 458}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.95, "mixed_or_other": 0.05, "sec": 288}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.17, "mixed_or_other": 0.02, "stale": 0.81, "sec": 414}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.35, "mixed_or_other": 0.03, "stale": 0.62, "sec": 433}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.16, "mixed_or_other": 0.01, "stale": 0.83, "sec": 435}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.52, "mixed_or_other": 0.04, "stale": 0.44, "sec": 445}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.27, "mixed_or_other": 0.04, "stale": 0.69, "sec": 457}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.93, "mixed_or_other": 0.05, "stale": 0.02, "sec": 459}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.96, "mixed_or_other": 0.04, "sec": 289}
+MODEL_DONE llama3.1:8b
+{"start": "qwen3:8b", "at": "2026-11-21 07:37:47"}
+{"step5": "single", "hub": "torchhub", "mutation": "control", "n": 183, "follow": 0.984, "other": 0.016, "sec": 632}
+{"step5": "single", "hub": "torchhub", "mutation": "rename", "n": 183, "follow": 0.951, "mixed_or_other": 0.049, "sec": 664}
+{"step5": "single", "hub": "torchhub", "mutation": "move", "n": 183, "follow": 0.989, "mixed_or_other": 0.011, "sec": 680}
+{"step5": "single", "hub": "torchhub", "mutation": "swap", "n": 155, "follow": 0.839, "mixed_or_other": 0.09, "stale": 0.071, "sec": 549}
+{"step5": "single", "hub": "torchhub", "mutation": "rename_hint", "n": 183, "follow": 0.863, "mixed_or_other": 0.049, "stale": 0.087, "sec": 685}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.73, "mixed_or_other": 0.06, "stale": 0.21, "sec": 547}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.07, "mixed_or_other": 0.03, "stale": 0.9, "sec": 551}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.86, "mixed_or_other": 0.06, "stale": 0.08, "sec": 578}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.76, "mixed_or_other": 0.06, "stale": 0.18, "sec": 580}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.97, "mixed_or_other": 0.02, "stale": 0.01, "sec": 590}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.98, "mixed_or_other": 0.02, "sec": 589}
+{"step5": "conflict", "hub": "torchhub", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.95, "mixed_or_other": 0.04, "stale": 0.01, "sec": 364}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.26, "mixed_or_other": 0.01, "stale": 0.73, "sec": 549}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "stale": 1.0, "sec": 553}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.39, "mixed_or_other": 0.01, "stale": 0.6, "sec": 566}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.59, "stale": 0.41, "sec": 568}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.9, "mixed_or_other": 0.01, "stale": 0.09, "sec": 588}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 0.99, "mixed_or_other": 0.01, "sec": 591}
+{"step5": "conflict", "hub": "torchhub", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.98, "mixed_or_other": 0.02, "sec": 365}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "control", "n": 150, "follow": 0.993, "mixed_or_other": 0.007, "sec": 425}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "rename", "n": 150, "follow": 0.987, "mixed_or_other": 0.007, "stale": 0.007, "sec": 406}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "move", "n": 150, "follow": 0.733, "mixed_or_other": 0.26, "stale": 0.007, "sec": 414}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "version", "n": 150, "follow": 0.993, "mixed_or_other": 0.007, "sec": 396}
+{"step5": "single", "hub": "tensorflowhub", "mutation": "rename_hint", "n": 150, "follow": 0.673, "mixed_or_other": 0.013, "stale": 0.313, "sec": 459}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.29, "stale": 0.71, "sec": 377}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.02, "stale": 0.98, "sec": 369}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.99, "stale": 0.01, "sec": 398}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 1.0, "sec": 402}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 417}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 413}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.99, "mixed_or_other": 0.01, "sec": 278}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "stale": 1.0, "sec": 364}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "stale": 1.0, "sec": 392}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.01, "stale": 0.99, "sec": 394}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.87, "stale": 0.13, "sec": 413}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.83, "stale": 0.17, "sec": 422}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 422}
+{"step5": "conflict", "hub": "tensorflowhub", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.8, "mixed_or_other": 0.19, "stale": 0.01, "sec": 287}
+{"step5": "single", "hub": "huggingface", "mutation": "control", "n": 146, "follow": 0.979, "mixed_or_other": 0.021, "sec": 433}
+{"step5": "single", "hub": "huggingface", "mutation": "rename", "n": 146, "follow": 0.979, "mixed_or_other": 0.021, "sec": 451}
+{"step5": "single", "hub": "huggingface", "mutation": "move", "n": 146, "follow": 0.993, "mixed_or_other": 0.007, "sec": 437}
+{"step5": "single", "hub": "huggingface", "mutation": "rename_hint", "n": 146, "follow": 0.979, "mixed_or_other": 0.007, "stale": 0.014, "sec": 462}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.82, "stale": 0.18, "sec": 450}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.63, "stale": 0.37, "sec": 451}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.97, "stale": 0.03, "sec": 463}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 1.0, "sec": 476}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 484}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 489}
+{"step5": "conflict", "hub": "huggingface", "kind": "rename", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.97, "mixed_or_other": 0.03, "sec": 306}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 0, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.17, "stale": 0.83, "sec": 443}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 0, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.06, "stale": 0.94, "sec": 455}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "none", "n": 100, "follow": 0.64, "stale": 0.36, "sec": 467}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "none", "n": 100, "follow": 0.97, "stale": 0.03, "sec": 466}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "new_first", "strategy": "instruction", "n": 100, "follow": 0.93, "mixed_or_other": 0.01, "stale": 0.06, "sec": 479}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "stale_first", "strategy": "instruction", "n": 100, "follow": 1.0, "sec": 483}
+{"step5": "conflict", "hub": "huggingface", "kind": "move", "dated": 1, "order": "na", "strategy": "keep_newest", "n": 100, "follow": 0.99, "mixed_or_other": 0.01, "sec": 297}
+MODEL_DONE qwen3:8b
+DONE

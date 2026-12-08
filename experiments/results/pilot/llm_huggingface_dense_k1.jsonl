@@ -1,0 +1,120 @@
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 475, "call": "DiffusionPipeline.from_pretrained('google/ncsnpp-church-256')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 517, "call": "AutoModel.from_pretrained('google/pegasus-pubmed')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 46, "call": "pipeline('table-question-answering', model='google/tapas-large-finetuned-wtq')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 308, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-german-cased\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 630, "call": "AutoModel.from_pretrained('datadmg/autotrain-test-news-44534112235')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 594, "call": "MarianMTModel.from_pretrained('Helsinki-NLP/opus-mt-ca-es')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 498, "call": "pipeline('sentiment-analysis', model='siebert/sentiment-roberta-large-english')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 371, "call": "DDPMPipeline.from_pretrained('Apocalypse-19/shoe-generator')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 584, "call": "M2M100ForConditionalGeneration.from_pretrained('facebook/m2m100_418M')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 445, "call": "mlagents-load-from-hf --repo-id='Raiden-1001/poca-Soccerv7.1' --local-dir='./downloads'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 720, "call": "joblib.load(cached_download(hf_hub_url('julien-c/wine-quality', 'winequality-red.csv')))"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 266, "call": "pipeline('image-classification', 'martinezomg/vit-base-patch16-224-diabetic-retinopathy')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 619, "call": "load_model_ensemble_and_task_from_hf_hub('facebook/xm_transformer_unity_hk-en')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 162, "call": "Wav2Vec2ForCTC.from_pretrained('jbetker/wav2vec2-large-robust-ft-libritts-voxpopuli')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 346, "call": "Text2ImagePipeline(model='Linaqruf/anything-v3.0')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 168, "call": "AutoModel.from_pretrained('edbeeching/decision-transformer-gym-walker2d-expert')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 115, "call": "ControlNetModel.from_pretrained('lllyasviel/control_v11p_sd15_scribble')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 763, "call": "pipeline('sentiment-analysis')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 299, "call": "pipeline('summarization', model='philschmid/bart-large-cnn-samsum')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 658, "call": "DPTForDepthEstimation.from_pretrained('Intel/dpt-large')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 869, "call": "AutoModelForVideoClassification.from_pretrained('sayakpaul/videomae-base-finetuned-kinetics-finetuned-ucf101-subset')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 746, "call": "CLIPModel.from_pretrained('geolocal/StreetCLIP')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 177, "call": "pipeline('text-to-video-synthesis')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 378, "call": "AutoModelForSequenceClassification.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 119, "call": "pipeline('image-classification', model='abhishek/autotrain-dog-vs-food')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 83, "call": "from huggingface_hub import hf_hub_url, cached_download; joblib.load(cached_download(hf_hub_url('danupurnomo/dummy-titanic', 'final_pipeline.pkl')))"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 847, "call": "YOLO('keremberke/yolov8n-csgo-player-detection').predict(image_path)"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 402, "call": "pipeline('conversational', model='hyunwoongko/blenderbot-9B')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 578, "call": "SequenceTagger.load('flair/ner-english-large')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 687, "call": "pipeline(\"summarization\", \"pszemraj/long-t5-tglobal-base-16384-book-summary\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 121, "call": "pipeline('image-classification', 'martinezomg/vit-base-patch16-224-diabetic-retinopathy')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 433, "call": "Pipeline.from_pretrained('philschmid/pyannote-speaker-diarization-endpoint')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 532, "call": "from pyannote.audio import Pipeline; pipeline = Pipeline.from_pretrained('philschmid/pyannote-speaker-diarization-endpoint')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 386, "call": "AutoModelWithLMHead.from_pretrained('mrm8488/t5-base-finetuned-summarize-news')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 755, "call": "DDPMPipeline.from_pretrained('ocariz/butterfly_200')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 787, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 245, "call": "Wav2Vec2ForSpeechClassification.from_pretrained('harshit345/xlsr-wav2vec-speech-emotion-recognition')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 679, "call": "pipeline('question-answering', model='luhua/chinese_pretrain_mrc_roberta_wwm_ext_large')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 897, "call": "Wav2Vec2ForCTC.from_pretrained('facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 546, "call": "HubertModel.from_pretrained('facebook/hubert-large-ll60k')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 645, "call": "pipeline('question-answering', model='microsoft/layoutlm-base-uncased')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 309, "call": "AutoModelForSequenceClassification.from_pretrained('cross-encoder/ms-marco-MiniLM-L-12-v2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 70, "call": "pipeline(\"summarization\", \"pszemraj/long-t5-tglobal-base-16384-book-summary\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 674, "call": "pipeline('sentiment-analysis', model='michellejieli/emotion_text_classifier')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 17, "call": "DPTForDepthEstimation.from_pretrained('Intel/dpt-large')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 113, "call": "SegformerForSemanticSegmentation.from_pretrained('nvidia/segformer-b0-finetuned-cityscapes-1024-1024')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 489, "call": "pipeline(model='martin-ha/toxic-comment-model')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 828, "call": "Pix2StructForConditionalGeneration.from_pretrained('google/pix2struct-chartqa-base')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 771, "call": "from deepmultilingualpunctuation import PunctuationModel"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 1, "call": "AutoModel.from_pretrained('GanjinZero/UMLSBert_ENG')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 756, "call": "DDPMPipeline.from_pretrained('pravsels/ddpm-ffhq-vintage-finetuned-vintage-3epochs')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 607, "call": "AutoModel.from_pretrained('nlpaueb/legal-bert-small-uncased')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 405, "call": "pipeline('conversational', model='PygmalionAI/pygmalion-350m')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 292, "call": "joblib.load(hf_hub_download('srg/outhimar_64-Close-regression', 'sklearn_model.joblib'))"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 397, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\", num_labels=3)"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 71, "call": "AutoModelForCausalLM.from_pretrained('espnet/kan-bayashi_jvs_tts_finetune_jvs001_jsut_vits_raw_phn_jaconv_pyopenjta-truncated-178804')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 227, "call": "pipeline(\"summarization\", \"pszemraj/long-t5-tglobal-base-16384-book-summary\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 700, "call": "AutoModelWithLMHead.from_pretrained('flexudy/t5-base-multi-sentence-doctor')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 270, "call": "pipeline('question-answering', model='microsoft/layoutlm-base-uncased')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 287, "call": "pipeline('sentiment-analysis', model='siebert/sentiment-roberta-large-english')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 172, "call": "MBartForConditionalGeneration.from_pretrained('Kirili4ik/mbart_ruDialogSum')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 669, "call": "RegNetForImageClassification.from_pretrained('zuppif/regnet-y-040')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 553, "call": "DetrForObjectDetection.from_pretrained('facebook/detr-resnet-101')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 110, "call": "YOLO('keremberke/yolov8n-blood-cell-detection')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 97, "call": "pipeline('visual-question-answering', model='Bingsu/temp_vilt_vqa', tokenizer='Bingsu/temp_vilt_vqa')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 391, "call": "pipeline('question-answering', model=RobertaForQuestionAnswering.from_pretrained('deepset/roberta-base-squad2-covid'), tokenizer=RobertaTokenizer.from_pretrained('deepset/roberta-base-squad2-covid'))"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 624, "call": "EncoderClassifier.from_hparams(source='speechbrain/spkrec-xvect-voxceleb')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 600, "call": "StableDiffusionPipeline.from_pretrained('prompthero/openjourney')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 129, "call": "pipeline('table-question-answering', model='google/tapas-mini-finetuned-wtq', tokenizer='google/tapas-mini-finetuned-wtq')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 369, "call": "pipeline('image-to-text')(image)"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 678, "call": "AutoModelForTokenClassification.from_pretrained('ismail-lucifer011/autotrain-company_all-903429548')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 359, "call": "DDPMPipeline.from_pretrained('utyug1/sd-class-butterflies-32')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 146, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 673, "call": "AutoModelForSequenceClassification.from_pretrained('cross-encoder/ms-marco-MiniLM-L-6-v2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 404, "call": "pipeline('table-question-answering', model='google/tapas-medium-finetuned-sqa')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 666, "call": "AutoModelForImageClassification.from_pretrained('google/mobilenet_v2_1.0_224')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 243, "call": "pipeline('token-classification', model='kredor/punctuate-all')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 747, "call": "YOLO('keremberke/yolov8m-pcb-defect-segmentation')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 822, "call": "AutoModel.from_pretrained('indobenchmark/indobert-base-p1')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 731, "call": "from diffusers import DDPMPipeline pipeline = DDPMPipeline.from_pretrained('Apocalypse-19/shoe-generator') image = pipeline().images[0] image"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 354, "call": "pipeline('question-answering', model='microsoft/layoutlm-base-uncased')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 550, "call": "pipeline('ocr', model='kha-white/manga-ocr-base')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 835, "call": "DPTForDepthEstimation.from_pretrained('Intel/dpt-hybrid-midas', low_cpu_mem_usage=True)"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 740, "call": "pipeline('image-classification', model='abhishek/autotrain-dog-vs-food')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 907, "call": "TabTransformer.from_config()"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 387, "call": "pipeline('table-question-answering', model='dsba-lab/koreapas-finetuned-korwikitq')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 708, "call": "separator.from_hparams(source='speechbrain/sepformer-whamr')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 290, "call": "pipeline('sentiment-analysis', model='nlptown/bert-base-multilingual-uncased-sentiment')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 358, "call": "YOLO('keremberke/yolov8n-pcb-defect-segmentation')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 218, "call": "pipeline('conversational', model='hyunwoongko/blenderbot-9B')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 223, "call": "pipeline('conversational', model='hyunwoongko/blenderbot-9B')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 221, "call": "from transformers import MBartTokenizer, MBartForConditionalGeneration"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 38, "call": "pipeline(model='martin-ha/toxic-comment-model')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 757, "call": "DDPMPipeline.from_pretrained('utyug1/sd-class-butterflies-32')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 857, "call": "TF_Decision_Trees(input_features, target)"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 583, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 78, "call": "AutoModelForSpeechToSpeechTranslation.from_pretrained(\"facebook/xm_transformer_s2ut_hk-en\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 107, "call": "pipeline('image-classification', model='abhishek/autotrain-dog-vs-food')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 152, "call": "load_model_ensemble_and_task_from_hf_hub('facebook/textless_sm_en_fr')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 180, "call": "pipeline('visual-question-answering', model='JosephusCheung/GuanacoVQAOnConsumerHardware')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 44, "call": "AutoModel.from_pretrained('abhishek/autotrain-adult-census-xgboost')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 833, "call": "YOLO('keremberke/yolov8n-table-extraction')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 820, "call": "mlagents-load-from-hf --repo-id='0xid/poca-SoccerTwos' --local-dir='./downloads'"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 481, "call": "TimesformerForVideoClassification.from_pretrained('facebook/timesformer-hr-finetuned-ssv2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 649, "call": "AutoModel.from_pretrained('abhishek/autotrain-adult-census-xgboost')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 338, "call": "AutoModelForTokenClassification.from_pretrained('d4data/biomedical-ner-all')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 646, "call": "DPTForDepthEstimation.from_pretrained('Intel/dpt-hybrid-midas', low_cpu_mem_usage=True)"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 284, "call": "DetrForObjectDetection.from_pretrained('facebook/detr-resnet-50')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 261, "call": "AutoModel.from_pretrained('naver-clova-ix/donut-base')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 733, "call": "joblib.load('model.joblib')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 516, "call": "pipeline('text-generation', model='facebook/opt-350m', do_sample=True, num_return_sequences=5)"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 715, "call": "Wav2Vec2ForCTC.from_pretrained('facebook/wav2vec2-xlsr-53-espeak-cv-ft')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 335, "call": "pipeline('tabular-regression', model='merve/tips9y0jvt5q-tip-regression')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 556, "call": "LayoutLMv3ForQuestionAnswering.from_pretrained('hf-tiny-model-private/tiny-random-LayoutLMv3ForQuestionAnswering')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 605, "call": "AutoModelForSequenceClassification.from_pretrained('nlptown/bert-base-multilingual-uncased-sentiment')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 438, "call": "from huggingface_hub import hf_hub_url, cached_download; joblib.load(cached_download(hf_hub_url('danupurnomo/dummy-titanic', 'final_pipeline.pkl')))"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 99, "call": "AutoModelForQuestionAnswering.from_pretrained('Rakib/roberta-base-on-cuad')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 396, "call": "SentenceTransformer('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 790, "call": "pipeline('conversational', model='hyunwoongko/blenderbot-9B')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 137, "call": "pipeline(\"summarization\", \"pszemraj/long-t5-tglobal-base-16384-book-summary\")"}

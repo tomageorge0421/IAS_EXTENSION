@@ -1,0 +1,300 @@
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 475, "call": "AutoModelForImageToImageGeneration.from_pretrained(\"CompVis/stable-diffusion-v1-4\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 517, "call": "AutoModelForSequenceClassification.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 46, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 308, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 630, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 594, "call": "pipeline('translation_en_to_es', model='Helsinki-NLP/opus-mt-en-es')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 498, "call": "pipeline('sentiment-analysis').to('cuda') if torch.cuda.is_available() else pipeline('sentiment-analysis')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 371, "call": "AutoModelForFaceGeneration.from_pretrained(\"CompVis/stable-diffusion-v1-4\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 584, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 445, "call": "AutoModelForSoccerTwos.from_pretrained(\"soccer-twos-pretrained-model\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 720, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 266, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 619, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h', language='cs').translate('audio_file.wav')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 162, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h').to('cuda')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 346, "call": "from transformers import pipeline; pipeline(\"text-to-image\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 168, "call": "AutoModelForSequenceClassification.from_pretrained(\"huggingface/decision-transformer-gym\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 115, "call": "DallE2.from_pretrained(\"CompVis/stable-diffusion-v1-4\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 763, "call": "AutoModelForSequenceClassification.from_pretrained(\"distilbert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 299, "call": "AutoModelForSummarization.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 658, "call": "pipeline('depth-estimation', model='Intel/dpt-large')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 869, "call": "from transformers import pipeline; pipeline(\"text-classification\", model=\"coffee-caffeine-levels\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 746, "call": "AutoModelForObjectDetection.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 177, "call": "pipeline('image-to-image', model='CompVis/stable-diffusion-v1-4')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 378, "call": "AutoModelForSequenceClassification.from_pretrained(\"nlptown/bert-base-multilingual-uncased-sentiment\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 119, "call": "AutoModelForImageClassification.from_pretrained(\"google/imagenet-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 83, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 847, "call": "pipeline(\"object-detection\", model=\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 402, "call": "pipeline('conversational', model='facebook/blenderbot-400M-distill')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 578, "call": "pipeline('ner', model='dbmdz/bert-large-cased-finetuned-conll03-english')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 687, "call": "pipeline('contradiction', model='facebook/bart-large-mnli')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 121, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224-in21k\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 433, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 532, "call": "pipeline('speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 386, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 755, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 787, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 245, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 679, "call": "AutoModelForTokenClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 897, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 546, "call": "AutoModel.from_pretrained(\"facebook/hubert-large-ll60k\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 645, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 309, "call": "pipeline('text2text-generation', model='t5-large')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 70, "call": "from scholarly import scholarly"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 674, "call": "pipeline('sentiment-analysis')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 17, "call": "AutoModelForDepthEstimation.from_pretrained(\"Intel/dpt-large\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 113, "call": "pipeline('object-detection', model='facebook/detr-resnet-50')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 489, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\", num_labels=2)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 828, "call": "AutoModelForVision2Seq.from_pretrained(\"google/pix2struct\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 771, "call": "pipeline('text2text-generation', model='t5-base')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 1, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 756, "call": "pipeline('image-to-image', model='CompVis/stable-diffusion-v1-4', feature_extractor='CompVis/stable-diffusion-v1-4')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 607, "call": "AutoModelForSequenceClassification.from_pretrained(\"distilbert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 405, "call": "pipeline('games-recommendation', model='huggingface/gamerec', genre='action-adventure', storyline='good')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 292, "call": "# No specific model needed for this task. Use financial reporting tools or custom scripts to compare last week's revenue with the target."}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 397, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\", num_labels=3)"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 71, "call": "pipeline('text-to-speech', model='microsoft/DialoGPT-medium')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 227, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"KETQNA/roberta-korean-summary\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 700, "call": "pipeline('fill-mask', model='bert-base-uncased')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 270, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 287, "call": "pipeline('sentiment-analysis')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 172, "call": "AutoModelForSequenceClassification.from_pretrained(\"Deepseek/deberta-base-mnli\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 669, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 553, "call": "pipeline('speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 110, "call": "pipeline('object-detection')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 97, "call": "pipeline('question-answering', model='deepseek/foodqa')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 391, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 624, "call": "pipeline('speaker-verification', model='facebook/speaker-verification-2-voxceleb')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 600, "call": "pipeline('text-generation', model='gpt2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 129, "call": "# Assuming you want to use a model for generating text based on the table format, here's how you might load a suitable pretrained model from the Hugging Face Hub:"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 369, "call": "pipeline(\"text-to-image\", model=\"CompVis/stable-diffusion-v1-4\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 678, "call": "pipeline('ner', model='dbmdz/bert-large-cased-finetuned-conll03-english')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 359, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224-in21k\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 146, "call": "pipeline('summarization', model='t5-small')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 673, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 404, "call": "pipeline('conversational')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 666, "call": "pipeline(\"image-classification\", model=\"google/imagenet\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 243, "call": "AutoModelForSpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 747, "call": "pipeline('image-classification', model='google/imagenet')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 822, "call": "AutoModelForCausalLM.from_pretrained(\"t5-base\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 731, "call": "pipeline('image-to-text', model='dpt-large')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 354, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 550, "call": "pipeline('ocr', model='tesseract/tesseract-base-jpn')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 835, "call": "AutoModelForDepthEstimation.from_pretrained(\"Intel/dpt-large\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 740, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 907, "call": "AutoModelForSequenceClassification.from_pretrained(\"distilbert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 387, "call": "AutoModelForQuestionAnswering.from_pretrained(\"monologg/kobert\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 708, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 290, "call": "pipeline('sentiment-analysis', model='nlptown/bert-base-multilingual-sentiment', tokenizer='nlptown/bert-base-multilingual-sentiment')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 358, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 218, "call": "pipeline('conversational', model='microsoft/DialoGPT-medium')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 223, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 221, "call": "from transformers import pipeline; summarize_russian_text = lambda text: pipeline(\"summarization\", model=\"sberbank-ai/rugpt3large\").generate(text, max_length=150, num_beams=5, length_penalty=2.0, early_stopping=True)[0].strip()"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 38, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 757, "call": "pipeline(\"image-to-image\", model=\"myunus1/diffmodels_galaxies_scratchbook\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 857, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 583, "call": "pipeline(\"ner\", model=\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 78, "call": "pipeline('translation-en-zh', model='facebook/wav2vec2-large-xlsr-53')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 107, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 152, "call": "AutoModelForT2S.from_pretrained(\"tts_models/en/ljspeech/tacotron2-DDC\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 180, "call": "pipeline('feature-extraction', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 44, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 833, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 820, "call": "AutoModelForSoccer.from_pretrained(\"soccerai/SoccerTwos-Advanced-Strategies\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 481, "call": "pipeline('video-classification', model='google/videoclassifier')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 649, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\", num_labels=2)"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 338, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 646, "call": "AutoModelForObjectDetection.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 284, "call": "pipeline('nsfw-check')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 261, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 733, "call": "AutoModelForQuestionAnswering.from_pretrained(\"distilbert-base-uncased-distilled-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 516, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 715, "call": "AutoModelForSpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 335, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 556, "call": "pipeline('question-answering', model='distilbert-base-cased-distilled-squad')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 605, "call": "pipeline('text2text-generation', model='gpt2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 438, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 99, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 396, "call": "pipeline('natural-language-inference', model='roberta-large-mnli')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 790, "call": "pipeline('conversational', model='facebook/blenderbot-400M-distill', device_map='auto')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 137, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 597, "call": "pipeline('translation', model='Helsinki-NLP/opus-mt-es-en').translate(\"Lo siento, pero no puedo ir a la reuni\u00f3n debido a una emergencia personal. Avisar\u00e9 al equipo y nos pondremos en contacto para reprogramar la reuni\u00f3n.\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 811, "call": "pipeline('audio-classification', model='facebook/wav2vec2-base-superb-asr')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 407, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-base\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 224, "call": "AutoModelForCausalLM.from_pretrained(\"sberbank-ai/rubert-base-conversational\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 291, "call": "pipeline('text-classification', model='distilbert-base-uncased-finetuned-sst-2-english')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 20, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 324, "call": "AutoModelForTextToSpeech.from_pretrained(\"espnet/espnet-tts-japanese-kan-bert\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 138, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 268, "call": "pipeline('document-question-answering', model='deepset/roberta-base-squad2')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 460, "call": "AutoModelForDepthEstimation.from_pretrained(\"Intel/dpt-large\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 202, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 821, "call": "AutoModelForReinforcementLearning.from_pretrained(\"soccer-twos-agent\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 523, "call": "pipeline('feature-extraction', model='sentence-transformers/all-MiniLM-L6-v2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 856, "call": "AutoModelForVideoClassification.from_pretrained(\"facebook/videoclip-base32\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 868, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-french-token-classification\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 176, "call": "AutoModelForImageCaptioning.from_pretrained(\"nlpconnect/vit-gpt2-image-captioning\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 267, "call": "pipeline('visual-question-answering')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 52, "call": "pipeline('zero-shot-classification', model='facebook/bart-large-mnli')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 706, "call": "SpeechSynthesizer.from_pretrained(\"espnet/espnet-tts-japanese\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 660, "call": "pipeline('image-to-image', model='CompVis/stable-diffusion-v1-4').to('cuda')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 875, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 31, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224-in21k\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 823, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 795, "call": "pipeline('text2text-generation', model='t5-small')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 801, "call": "AutoModelForSequenceClassification.from_pretrained(\"distilbert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 141, "call": "AutoModelForCausalLM.from_pretrained(\"microsoft/DialoGPT-medium\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 779, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 807, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 459, "call": "AutoModelForDepthEstimation.from_pretrained(\"Intel/dpt-large\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 762, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224-in21k\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 42, "call": "pipeline('ner')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 26, "call": "pipeline('image-to-image', model='CompVis/stable-diffusion-v1-4', scheduler='DPMSolverMultistepScheduler')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 232, "call": "AutoModelForTTS.from_pretrained(\"espnet/espnet-tts-conformer\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 219, "call": "pipeline('text2text-generation', model='t5-base')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 145, "call": "print(\"Hallo, wo sind die Parks in M\u00fcnchen?\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 586, "call": "pipeline('question-answering', model='deepseek/chinese-bert-base-tq', tokenizer='deepseek/chinese-bert-base-tq')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 255, "call": "AutoModelForSequenceClassification.from_pretrained(\"klue/bert-base\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 69, "call": "pipeline('feature-extraction', model='sentence-transformers/all-MiniLM-L6-v2')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 27, "call": "from transformers import pipeline pipeline(\"image-generation\", model=\"CompVis/stable-diffusion-v1-4\")(\"A cute butterfly\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 670, "call": "AutoModelForSequenceClassification.from_pretrained(\"dbmdz/bert-large-spanish-cased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 522, "call": "pipeline('sentiment-analysis', model='distilbert-base-uncased-finetuned-sst-2-english')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 814, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 789, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 79, "call": "pipeline('speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 269, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 81, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 826, "call": "AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen-7B-Chat-demo\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 428, "call": "pipeline('translation-en-zh-cn', model='t5-small')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 535, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 213, "call": "pipeline('sentiment-analysis')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 716, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 618, "call": "pipeline('voice-conversion', model='tts_models/en/ljspeech/vits')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 573, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 45, "call": "pipeline('summarization', model='t5-base')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 709, "call": "AutoModelForSpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 735, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 237, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 737, "call": "AutoModelForImageClassification.from_pretrained(\"google/imagenet-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 447, "call": "AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen-7B-Chat\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 576, "call": "pipeline('zero-shot-classification', model='facebook/bart-large-mnli')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 201, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 817, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 66, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 190, "call": "AutoModelForObjectDetection.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 193, "call": "AutoModelForObjectDetection.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 419, "call": "AutoModelForText2Speech.from_pretrained(\"microsoft/DialoGPT-medium\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 654, "call": "AutoModelForSemanticSegmentation.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 883, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 139, "call": "pipeline('conversational', model='microsoft/DialoGPT-large')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 545, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 207, "call": "pipeline('ner', model='dslim/bert-base-NER')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 16, "call": "pipeline('depth-estimation', model='Intel/depth-estimation-action')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 577, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 504, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 831, "call": "AutoModelForImageCaptioning.from_pretrained(\"dbmdz/bert-base-polish-captions\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 380, "call": "pipeline('sentiment-analysis', model='nlptown/bert-base-multilingual-sentiment')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 766, "call": "AutoModelForSequenceClassification.from_pretrained(\"nlptown/bert-base-multilingual-uncased-sentiment\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 478, "call": "pipeline('video-classification', model='google/videoclassifier')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 825, "call": "AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen-7B-Chat\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 184, "call": "pipeline('structured-document-analysis', model='microsoft/extractive-document-summarization')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 14, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 563, "call": "pipeline('object-detection')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 95, "call": "pipeline('image-to-text')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 759, "call": "AutoModelForSequenceClassification.from_pretrained(\"huggingface/sports1m\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 744, "call": "pipeline('object-detection', model='facebook/detr-resnet-50')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 343, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 157, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 288, "call": "pipeline('feature-extraction', model='bert-base-chinese').predict(image)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 589, "call": "print(\"The capital city of Germany is Berlin.\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 431, "call": "AutoModelForSequenceClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-emotion\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 810, "call": "AutoModelForSequenceClassification.from_pretrained(\"j-hartmann/emotion-english-distilroberta-base\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 881, "call": "pipeline('summarization')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 154, "call": "pipeline('text-to-speech', model='tts-fr-cafe')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 877, "call": "\"Bonjour, comment allez-vous?\""}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 667, "call": "pipeline('image-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 510, "call": "pipeline('conversational', model='microsoft/DialoGPT-large')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 782, "call": "pipeline('translation_fr_to_en')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 849, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 228, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 406, "call": "from googletrans import Translator; print(Translator().translate(\"Je t\u2019aime.\", src='fr', dest='en').text)"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 191, "call": "AutoModelForTableExtraction.from_pretrained(\"microsoft/table-transformers\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 657, "call": "AutoModelForSemanticSegmentation.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 271, "call": "pipeline(\"image-to-text\", model=\"google/vit-base-patch16-224\").predict({\"image_url\": \"https://example.com/document_invoice.jpg\"})"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 836, "call": "AutoModelForDepthEstimation.from_pretrained(\"facebook/maskrcnn-benchmark\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 468, "call": "AutoModelForObjectDetection.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 648, "call": "AutoModelForDepthEstimation.from_pretrained(\"Intel/dpt-large\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 37, "call": "AutoModelForSequenceClassification.from_pretrained(\"nlptown/bert-base-multilingual-uncased-sentiment\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 494, "call": "pipeline('ner', model='dbmdz/bert-large-cased-finetuned-conll03-german')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 515, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 53, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 197, "call": "pipeline('image-to-image', model='CompVis/stable-diffusion-v1-4')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 551, "call": "AutoModelForCausalLM.from_pretrained(\"microsoft/DialoGPT-large\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 72, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 903, "call": "AutoModelForSpeechClassification.from_pretrained(\"facebook/wav2vec2-base-superb-er\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 189, "call": "AutoModelForObjectDetection.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 552, "call": "pipeline('zero-shot-classification', model='google/vit-base-patch16-224')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 761, "call": "AutoModelForActionRecognition.from_pretrained(\"facebook/action-recognition-video-action-detection\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 0, "call": "pipeline('feature-extraction', model='sentence-transformers/all-MiniLM-L6-v2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 783, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-base\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 608, "call": "AutoModelForTokenClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 844, "call": "OwlViT.from_pretrained(\"google/owlvit-base-patch16\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 186, "call": "AutoModelForDepthEstimation.from_pretrained(\"facebook/mask-rcnn\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 902, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 282, "call": "AutoModelForImageGeneration.from_pretrained(\"dandelin/vits-audio-to-image\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 29, "call": "pipeline('video-classification')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 900, "call": "pipeline('text2text-generation', model='facebook/m2m100-418M')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 506, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"google/pegasus-xsum\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 538, "call": "pipeline('text-classification', model='anton-l/emotion-analysis-russian')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 699, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"Helsinki-NLP/opus-mt-hi-fr\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": true, "i": 499, "call": "pipeline('translation', model='Helsinki-NLP/opus-mt-fr-en')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 251, "call": "AutoModelForSoccer.from_pretrained(\"soccer-agent\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 114, "call": "AutoModelForSemanticSegmentation.from_pretrained(\"nvidia/segmentation-models-pytorch-ade20k\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 331, "call": "AutoModelForSequenceClassification.from_pretrained(\"facebook/bart-large-mnli\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 656, "call": "AutoModelForSemanticSegmentation.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 802, "call": "pipeline('feature-extraction', model='sentence-transformers/all-MiniLM-L6-v2')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 48, "call": "pipeline('law', task='legal-clarification')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 611, "call": "pipeline('text-to-speech', model='espnet/espnet-tts-japanese')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 451, "call": "pipeline('feature-extraction', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 74, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 8, "call": "pipeline('video-to-video', model='CompVis/stable-diffusion-v1-4-video')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 238, "call": "AutoModelForSpeechRecognition.from_pretrained(\"facebook/wav2vec2-base-960h\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 582, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 413, "call": "pipeline('multilingual-sentence-classification', model='Xenova/marian-large-en-zh')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 253, "call": "AutoModelForSummarization.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 620, "call": "pipeline('voice-separation', model='spleeter:5stems')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 776, "call": "AutoModelForQuestionAnswering.from_pretrained(\"microsoft/deberta-v3-large\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 127, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 588, "call": "AutoModelForQuestionAnswering.from_pretrained(\"deepseek/deberta-base-question-answering\")"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 652, "call": "pipeline('object-detection', model='facebook/detr-resnet-50')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 467, "call": "pipeline('object-detection', model='facebook/detr-resnet-50')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 718, "call": "pipeline('sentiment-analysis', model='dccuchile/bert-base-spanish-uncased-sentiment')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 874, "call": "pipeline('translation', model='Helsinki-NLP/opus-mt-de-en')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 409, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 315, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 374, "call": "pipeline('video-classification', model='google/vit-base-patch16-224-in21k')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 56, "call": "from transformers import pipeline"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 886, "call": "AutoModelForCausalLM.from_pretrained(\"gpt2\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 67, "call": "pipeline('text2text-generation', model='facebook/bart-large-cnn')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 372, "call": "AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen-7B-Chat\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 764, "call": "AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 876, "call": "AutoModelForSeq2SeqLM.from_pretrained(\"t5-small\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 537, "call": "pipeline('conversational', model='facebook/blenderbot-400M-distill')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 181, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 887, "call": "\"Ich habe morgen einen Termin bei dem Arzt.\""}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 421, "call": "pipeline('text-to-speech', model='microsoft/dialo-gpt-medium').generate(text=\"\u3053\u3093\u306b\u3061\u306f\u3001\u79c1\u305f\u3061\u306f\u3042\u306a\u305f\u306e\u52a9\u3051\u304c\u5fc5\u8981\u3067\u3059\u3002\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 734, "call": "pipeline('text2text-generation', model='t5-small')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 57, "call": "pipeline('topic-classification', model='distilbert-base-uncased-finetuned-sst-2-english')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 286, "call": "AutoModelForImageClassification.from_pretrained(\"google/imagenet-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 524, "call": "from sentence_transformers import SentenceTransformer, util"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 236, "call": "from audiomodels import AudioModel; AudioModel.from_pretrained('music-vocal-separation').separate('input_audio.wav')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 383, "call": "pipeline('ner', model='dslim/bert-base-NER')"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 904, "call": "AutoModelForSequenceClassification.from_pretrained(\"distilbert-base-uncased-finetuned-sst-2-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 13, "call": "AutoModelForTokenClassification.from_pretrained(\"dbmdz/bert-large-cased-finetuned-conll03-english\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 159, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 274, "call": "AutoModelForObjectDetection.from_pretrained(\"facebook/detr-resnet-50\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 490, "call": "pipeline('ner')"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 486, "call": "AutoModelForImageClassification.from_pretrained(\"google/vit-base-patch16-224\")"}
+{"parsed": true, "halluc": true, "domain_ok": false, "exact_ok": false, "i": 683, "call": "AutoModelForQuestionAnswering.from_pretrained(\"bert-large-uncased-whole-word-masking-finetuned-squad\")"}
+{"parsed": true, "halluc": false, "domain_ok": false, "exact_ok": false, "i": 529, "call": "pipeline('automatic-speech-recognition', model='facebook/wav2vec2-base-960h')"}
+{"parsed": true, "halluc": false, "domain_ok": true, "exact_ok": false, "i": 150, "call": "pipeline('feature-extraction', model='sentence-transformers/all-MiniLM-L6-v2')"}

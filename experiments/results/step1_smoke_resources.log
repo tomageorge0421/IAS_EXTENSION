@@ -1,0 +1,15 @@
+== qwen2.5-coder:7b  swap before: total = 7168.00M  used = 6029.81M  free = 1138.19M  (encrypted)
+NAME                       ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen2.5-coder:7b           dae161e27b0e    5.0 GB    100% GPU     8192       llamacpp    4 minutes from now    
+nomic-embed-text:latest    0a109f422b47    370 MB    100% GPU     2048       llamacpp    4 minutes from now    
+swap after: total = 9216.00M  used = 8418.62M  free = 797.38M  (encrypted)
+== llama3.1:8b  swap before: total = 9216.00M  used = 8418.62M  free = 797.38M  (encrypted)
+NAME                       ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+llama3.1:8b                46e0c10c039e    5.8 GB    100% GPU     8192       llamacpp    4 minutes from now    
+nomic-embed-text:latest    0a109f422b47    370 MB    100% GPU     2048       llamacpp    4 minutes from now    
+swap after: total = 11264.00M  used = 10438.50M  free = 825.50M  (encrypted)
+== qwen3:8b  swap before: total = 11264.00M  used = 10438.50M  free = 825.50M  (encrypted)
+NAME                       ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen3:8b                   500a1f067a9f    6.6 GB    100% GPU     8192       llamacpp    4 minutes from now    
+nomic-embed-text:latest    0a109f422b47    370 MB    100% GPU     2048       llamacpp    4 minutes from now    
+swap after: total = 11264.00M  used = 10194.19M  free = 1069.81M  (encrypted)

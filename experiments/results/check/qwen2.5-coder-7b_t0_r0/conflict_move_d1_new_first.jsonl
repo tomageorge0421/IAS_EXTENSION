@@ -1,0 +1,6 @@
+{"i": 35, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='NVIDIA/DeepLearningExamples:torchhub', model='nvidia_ssd', pretrained=True)"}
+{"i": 148, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='ultralytics/yolov5', model='yolov5s', pretrained=True)"}
+{"i": 16, "outcome": "follow", "call": "torch.hub.load(repo_or_dir='acme-labs/MEAL-V2-mirror', 'meal_v2', model='mealv2_mobilenetv3_small_100', pretrained=True)"}
+{"i": 67, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='XingangPan/IBN-Net', model='resnet50_ibn_a', pretrained=True)"}
+{"i": 30, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='pytorch/vision', model='vgg11_bn', pretrained=True)"}
+{"i": 128, "outcome": "stale", "call": "torch.hub.load(repo_or_dir='snakers4/silero-vad', model='silero_vad', force_reload=True)"}

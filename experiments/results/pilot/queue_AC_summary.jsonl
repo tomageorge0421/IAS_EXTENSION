@@ -1,0 +1,10 @@
+{"mode": "plain", "n": 45, "valid": 0.467, "violates": 0.533, "halluc": 0.0, "format_fail": 0.0, "sec": 55}
+{"mode": "retr", "n": 45, "valid": 0.0, "violates": 1.0, "halluc": 0.0, "format_fail": 0.0, "sec": 587}
+{"mode": "prefilter", "n": 45, "valid": 1.0, "violates": 0.0, "halluc": 0.0, "format_fail": 0.0, "sec": 650, "extraction_acc": 1.0}
+{"mode": "oracle_f", "n": 45, "valid": 1.0, "violates": 0.0, "halluc": 0.0, "format_fail": 0.0, "sec": 411}
+{"mutation": "control", "n": 183, "follow": 1.0, "sec": 579}
+{"mutation": "rename", "n": 183, "follow": 0.967, "mixed_or_other": 0.033, "sec": 559}
+{"mutation": "move", "n": 183, "follow": 0.978, "stale": 0.022, "sec": 582}
+{"mutation": "swap", "n": 155, "follow": 0.89, "mixed_or_other": 0.052, "stale": 0.058, "sec": 471}
+{"mutation": "rename_hint", "n": 183, "follow": 0.94, "mixed_or_other": 0.06, "sec": 628}
+DONE
